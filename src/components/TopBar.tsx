@@ -34,9 +34,9 @@ export default function TopBar() {
           <div className="flex h-full items-center">
             {/* Contact Area */}
             <div className="relative flex h-full items-center gap-7 bg-[#a57952] pl-16 pr-8 before:absolute before:-left-[28px] before:top-0 before:h-full before:w-[58px] before:-skew-x-[32deg] before:bg-[#a57952]">
-              <a href="mailto:info@moduragroup.in" className="group flex items-center gap-2.5 text-[12px] font-medium text-white/90 transition-colors hover:text-white">
+              <a href="mailto:info@mvnlengineering.in" className="group flex items-center gap-2.5 text-[12px] font-medium text-white/90 transition-colors hover:text-white">
                 <FiMail className="text-[16px]" />
-                <span>info@moduragroup.in</span>
+                <span>info@mvnlengineering.in</span>
               </a>
 
               <span className="h-4 w-px bg-white/25" />

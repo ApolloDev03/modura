@@ -241,6 +241,8 @@ function cleanDescription(
 <div
   className="relative mt-6 aspect-[3/2] w-full overflow-hidden bg-modura-light sm:mt-8 lg:mt-10"
 >
+
+
   <Image
     src={
       service.imageUrl || ""
@@ -248,6 +250,7 @@ function cleanDescription(
     alt={service.title}
     fill
     priority
+    unoptimized
     sizes="(max-width: 1536px) 100vw, 1440px"
     className="object-contain object-center transition-transform duration-[1400ms] hover:scale-[1.025]"
   />

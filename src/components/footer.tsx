@@ -137,6 +137,7 @@ export default function Footer() {
               alt="MVNL Engineering"
               fill
               sizes="240px"
+              unoptimized
               className="object-contain object-left"
             />
           </Link>
@@ -239,14 +240,14 @@ export default function Footer() {
             className="space-y-5 font-body text-sm text-modura-gray-600"
           >
             <a
-              href="mailto:info@mvnengineering.com"
+              href="mailto:info@mvnlengineering.in"
               className="flex min-w-0 items-start gap-3 transition-colors duration-300 hover:text-modura-secondary"
             >
               <span className="contact-icon shrink-0">
                 <Mail size={16} />
               </span>
               <span className="min-w-0 break-all leading-7">
-                info@mvnengineering.com
+                info@mvnlengineering.in
               </span>
             </a>
             <a

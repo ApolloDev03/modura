@@ -319,6 +319,7 @@ export default function Header() {
                                 src={logo}
                                 alt="Modura Design Group"
                                 fill
+                                unoptimized
                                 priority
                                 className="object-contain"
                             />

@@ -310,7 +310,7 @@ export default function BlogDetail() {
                   priority
                   unoptimized
                   sizes="100vw"
-                  className="object-cover transition-transform duration-1000 hover:scale-[1.02]"
+                  className=" transition-transform duration-1000 hover:scale-[1.02]"
                 />
               )}
 

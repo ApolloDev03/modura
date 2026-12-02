@@ -341,7 +341,7 @@
 //                     />
 //                   }
 //                   label="Email Us"
-//                   title="info@mvnengineering.com"
+//                   title="info@mvnlengineering.in"
 //                   description="Send us your project requirements"
 //                 />
 //                 <ContactItem
@@ -1109,7 +1109,7 @@ export default function ContactClient() {
                     />
                   }
                   label="Email Us"
-                  title="info@mvnengineering.com"
+                  title="info@mvnlengineering.in"
                   description="Send us your project requirements"
                 />
                 <ContactItem
