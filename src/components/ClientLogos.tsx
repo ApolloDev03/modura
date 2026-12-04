@@ -59,7 +59,7 @@ export default function ClientLogoSlider({
           h-[300px]
           w-[300px]
           rounded-full
-          bg-modura-light
+          bg-MVNL-light
           opacity-40
           blur-3xl
         "
@@ -99,14 +99,14 @@ export default function ClientLogoSlider({
               font-bold
               uppercase
               tracking-[5px]
-              text-modura-secondary
+              text-MVNL-secondary
             "
           >
             <DraftingCompass
               size={20}
               strokeWidth={1.5}
               className="
-                text-modura-secondary
+                text-MVNL-secondary
               "
             />
 
@@ -122,7 +122,7 @@ export default function ClientLogoSlider({
               text-lg
 lg:text-5xl
               font-semibold
-              text-modura-primary
+              text-MVNL-primary
             
             "
           >
@@ -131,7 +131,7 @@ lg:text-5xl
             <span
               className="
                 ml-2
-                text-modura-secondary
+                text-MVNL-secondary
               "
             >
               Global Brands
@@ -191,7 +191,7 @@ lg:text-5xl
                       justify-center
                       overflow-hidden
                       border
-                      border-modura-gray-200
+                      border-MVNL-gray-200
                       bg-white
                       shadow-sm
                       transition-all
@@ -210,7 +210,7 @@ lg:text-5xl
                         border-l-[25px]
                         border-t-[25px]
                         border-l-transparent
-                        border-t-modura-primary-light
+                        border-t-MVNL-primary-light
                       "
                     />
 

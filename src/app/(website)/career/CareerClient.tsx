@@ -91,7 +91,7 @@
 //               {/* LEFT */}
 //               <div>
 //                 <div
-//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //                 >
 //                   <BriefcaseBusiness
 //                     size={18}
@@ -101,10 +101,10 @@
 //                 </div>
 //                 <h1
 //                   className="mt-6 font-heading text-lg
-// lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-xl lg:text-[90px] [overflow-wrap:anywhere]"
+// lg:text-5xl font-semibold uppercase leading-[0.95] text-MVNL-primary  md:text-xl lg:text-[90px] [overflow-wrap:anywhere]"
 //                 >
 //                   Build{" "}
-//                   <span className="text-modura-secondary">
+//                   <span className="text-MVNL-secondary">
 //                     Your
 //                   </span>
 //                   <br />
@@ -114,24 +114,24 @@
 //               {/* RIGHT */}
 //               <div className="min-w-0 lg:pl-12">
 //                 <div
-//                   className="min-w-0 border-l-2 border-modura-secondary pl-4 sm:pl-7"
+//                   className="min-w-0 border-l-2 border-MVNL-secondary pl-4 sm:pl-7"
 //                 >
 //                   <span
-//                     className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                     className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //                   >
 //                     Join Our Team
 //                   </span>
 //                   <p
-//                     className="mt-5 max-w-xl font-body text-base leading-7 text-modura-gray-600"
+//                     className="mt-5 max-w-xl font-body text-base leading-7 text-MVNL-gray-600"
 //                   >
-//                     At Modura Design Group, our people are at
+//                     At MVNL Architectural and Structural Engineering, our people are at
 //                     the heart of everything we create. We bring
 //                     together architects, engineers, BIM
 //                     specialists and project professionals to
 //                     deliver precise and innovative solutions.
 //                   </p>
 //                   <p
-//                     className="mt-5 max-w-xl font-body text-base leading-7 text-modura-gray-600"
+//                     className="mt-5 max-w-xl font-body text-base leading-7 text-MVNL-gray-600"
 //                   >
 //                     If you are passionate about design,
 //                     engineering and technology, explore our
@@ -152,7 +152,7 @@
 //         {/* =================================================
 //             WHY JOIN
 //         \================================================= */}
-//         <section className="bg-modura-primary">
+//         <section className="bg-MVNL-primary">
 //           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
 //             <div className="grid grid-cols-1 md:grid-cols-3">
 //               <CareerFeature
@@ -178,7 +178,7 @@
 //         \================================================= */}
 //         <section
 //           id="openings"
-//           className="scroll-mt-24 bg-modura-off-white py-10 sm:py-14 md:py-20"
+//           className="scroll-mt-24 bg-MVNL-off-white py-10 sm:py-14 md:py-20"
 //         >
 //           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
 //             {/* HEADER */}
@@ -187,7 +187,7 @@
 //             >
 //               <div>
 //                 <div
-//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //                 >
 //                   <FileText
 //                     size={18}
@@ -196,17 +196,17 @@
 //                   <span>Opportunities</span>
 //                 </div>
 //                 <h2
-//                   className="mt-5 break-words  font-heading text-[clamp(32px,8.5vw,48px)] font-semibold uppercase leading-[0.98] text-modura-primary text-lg
+//                   className="mt-5 break-words  font-heading text-[clamp(32px,8.5vw,48px)] font-semibold uppercase leading-[0.98] text-MVNL-primary text-lg
 // lg:text-5xl"
 //                 >
 //                   Current
-//                   <span className="ml-3 text-modura-secondary">
+//                   <span className="ml-3 text-MVNL-secondary">
 //                     Openings
 //                   </span>
 //                 </h2>
 //               </div>
 //               <p
-//                 className="max-w-md font-body text-base leading-7 text-modura-gray-600"
+//                 className="max-w-md font-body text-base leading-7 text-MVNL-gray-600"
 //               >
 //                 Explore our current opportunities and find
 //                 the role that matches your experience, skills
@@ -216,14 +216,14 @@
 //             {/* JOB LIST */}
 //             {loading ? (
 //               <div
-//                 className="border border-modura-gray-200 bg-white px-6 py-16 text-center"
+//                 className="border border-MVNL-gray-200 bg-white px-6 py-16 text-center"
 //               >
 //                 <div className="flex flex-col items-center">
 //                   <div
-//                     className="h-8 w-8 animate-spin border-2 border-modura-gray-200 border-t-modura-secondary"
+//                     className="h-8 w-8 animate-spin border-2 border-MVNL-gray-200 border-t-MVNL-secondary"
 //                   />
 //                   <p
-//                     className="mt-5 font-body text-sm text-modura-gray-500"
+//                     className="mt-5 font-body text-sm text-MVNL-gray-500"
 //                   >
 //                     Loading current openings...
 //                   </p>
@@ -231,15 +231,15 @@
 //               </div>
 //             ) : careers.length === 0 ? (
 //               <div
-//                 className="border border-modura-gray-200 bg-white px-6 py-16 text-center"
+//                 className="border border-MVNL-gray-200 bg-white px-6 py-16 text-center"
 //               >
 //                 <FileText
 //                   size={35}
 //                   strokeWidth={1.5}
-//                   className="mx-auto text-modura-secondary"
+//                   className="mx-auto text-MVNL-secondary"
 //                 />
 //                 <p
-//                   className="mt-5 font-body text-sm text-modura-gray-500"
+//                   className="mt-5 font-body text-sm text-MVNL-gray-500"
 //                 >
 //                   No current openings available.
 //                 </p>
@@ -270,22 +270,22 @@
 //               {/* LEFT */}
 //               <div>
 //                 <div
-//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                   className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //                 >
 //                   <Send size={17} />
 //                   <span>Start Your Journey</span>
 //                 </div>
 //                 <h2
-//                   className="mt-5 font-heading text-[clamp(36px,9vw,60px)] font-semibold uppercase leading-[0.95] text-modura-primary sm:text-6xl md:text-7xl"
+//                   className="mt-5 font-heading text-[clamp(36px,9vw,60px)] font-semibold uppercase leading-[0.95] text-MVNL-primary sm:text-6xl md:text-7xl"
 //                 >
 //                   Apply
 //                   <br />
-//                   <span className="text-modura-secondary">
+//                   <span className="text-MVNL-secondary">
 //                     Now.
 //                   </span>
 //                 </h2>
 //                 <p
-//                   className="mt-6 max-w-sm font-body text-base leading-7 text-modura-gray-600"
+//                   className="mt-6 max-w-sm font-body text-base leading-7 text-MVNL-gray-600"
 //                 >
 //                   Don't see the right opening? Send us your
 //                   profile and we will consider you for future
@@ -325,18 +325,18 @@
 //     : [];
 //   return (
 //     <article
-//       className="group overflow-hidden border border-modura-gray-200 bg-white transition-all duration-500 hover:border-modura-secondary hover:shadow-xl"
+//       className="group overflow-hidden border border-MVNL-gray-200 bg-white transition-all duration-500 hover:border-MVNL-secondary hover:shadow-xl"
 //     >
 //       {/* TOP HEADER */}
 //       <div
-//         className="border-b border-modura-gray-200 px-4 py-6 sm:px-6 sm:py-7 md:px-10 md:py-8"
+//         className="border-b border-MVNL-gray-200 px-4 py-6 sm:px-6 sm:py-7 md:px-10 md:py-8"
 //       >
 //         <div
 //           className="flex min-w-0 flex-col gap-4 sm:gap-5 md:flex-row md:items-center"
 //         >
 //           {/* ICON */}
 //           <div
-//             className="flex h-14 w-14 shrink-0 items-center justify-center border border-modura-secondary bg-modura-off-white text-modura-secondary transition-all duration-300 group-hover:bg-modura-secondary group-hover:text-white"
+//             className="flex h-14 w-14 shrink-0 items-center justify-center border border-MVNL-secondary bg-MVNL-off-white text-MVNL-secondary transition-all duration-300 group-hover:bg-MVNL-secondary group-hover:text-white"
 //           >
 //             <BriefcaseBusiness
 //               size={24}
@@ -346,12 +346,12 @@
 //           {/* TITLE */}
 //           <div className="min-w-0 flex-1">
 //             <h3
-//               className="break-words font-heading text-xl font-semibold uppercase leading-tight text-modura-secondary sm:text-2xl lg:text-2xl"
+//               className="break-words font-heading text-xl font-semibold uppercase leading-tight text-MVNL-secondary sm:text-2xl lg:text-2xl"
 //             >
 //               {job.jobTitle}
 //             </h3>
 //             <div
-//               className="mt-3 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2 font-body text-[11px] font-semibold uppercase tracking-[1.5px] text-modura-gray-400"
+//               className="mt-3 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2 font-body text-[11px] font-semibold uppercase tracking-[1.5px] text-MVNL-gray-400"
 //             >
 //               <span>
 //                 {job.department}
@@ -368,7 +368,7 @@
 //           </div>
 //           {/* LOCATION */}
 //           <div
-//             className="flex min-w-0 items-center gap-2 break-words font-body text-sm text-modura-gray-500"
+//             className="flex min-w-0 items-center gap-2 break-words font-body text-sm text-MVNL-gray-500"
 //           >
 //             <MapPin size={16} />
 //             <span>
@@ -385,7 +385,7 @@
 //         <div>
 //           {/* DESCRIPTION */}
 //           <div
-//             className="career-description min-w-0 max-w-full break-words [overflow-wrap:anywhere] [&_*]:max-w-full [&_img]:h-auto [&_img]:max-w-full [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_pre]:max-w-full [&_pre]:overflow-x-auto font-body text-sm leading-7 text-modura-gray-600 sm:text-base sm:leading-8"
+//             className="career-description min-w-0 max-w-full break-words [overflow-wrap:anywhere] [&_*]:max-w-full [&_img]:h-auto [&_img]:max-w-full [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_pre]:max-w-full [&_pre]:overflow-x-auto font-body text-sm leading-7 text-MVNL-gray-600 sm:text-base sm:leading-8"
 //             dangerouslySetInnerHTML={{
 //               __html: job.description || "",
 //             }}
@@ -399,7 +399,7 @@
 //           )}
 //           {/* INFORMATION */}
 //           <div
-//             className="mt-7 grid min-w-0 grid-cols-1 gap-4 border-t border-modura-gray-200 pt-6 min-[400px]:grid-cols-2 xl:grid-cols-4"
+//             className="mt-7 grid min-w-0 grid-cols-1 gap-4 border-t border-MVNL-gray-200 pt-6 min-[400px]:grid-cols-2 xl:grid-cols-4"
 //           >
 //             <InfoItem
 //               title="Experience"
@@ -427,24 +427,24 @@
 //         </div>
 //         {/* RIGHT APPLY */}
 //         <div
-//           className="min-w-0 border-t border-modura-gray-200 pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
+//           className="min-w-0 border-t border-MVNL-gray-200 pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
 //         >
 //           <span
-//             className="font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary"
+//             className="font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary"
 //           >
 //             Interested?
 //           </span>
 //           <h4
-//             className="mt-4 break-words font-heading text-[clamp(25px,6vw,30px)] font-semibold uppercase leading-[1] text-modura-primary"
+//             className="mt-4 break-words font-heading text-[clamp(25px,6vw,30px)] font-semibold uppercase leading-[1] text-MVNL-primary"
 //           >
 //             Apply For
 //             <br />
-//             <span className="text-modura-secondary">
+//             <span className="text-MVNL-secondary">
 //               This Role
 //             </span>
 //           </h4>
 //           <p
-//             className="mt-5 font-body text-base leading-7 text-modura-gray-600"
+//             className="mt-5 font-body text-base leading-7 text-MVNL-gray-600"
 //           >
 //             Take the next step in your career and become
 //             part of our growing team.
@@ -473,7 +473,7 @@
 //   return (
 //     <div className="mt-9">
 //       <h4
-//         className="font-heading text-xl font-semibold uppercase text-modura-primary"
+//         className="font-heading text-xl font-semibold uppercase text-MVNL-primary"
 //       >
 //         {title}
 //       </h4>
@@ -481,10 +481,10 @@
 //         {items.map((item, index) => (
 //           <div
 //             key={`${item}-${index}`}
-//             className="flex items-start gap-4 font-body text-base leading-7 text-modura-gray-600"
+//             className="flex items-start gap-4 font-body text-base leading-7 text-MVNL-gray-600"
 //           >
 //             <span
-//               className="mt-[9px] h-2 w-2 shrink-0 bg-modura-secondary"
+//               className="mt-[9px] h-2 w-2 shrink-0 bg-MVNL-secondary"
 //             />
 //             <span>
 //               {item}
@@ -508,12 +508,12 @@
 //   return (
 //     <div>
 //       <span
-//         className="block font-body text-[10px] font-bold uppercase tracking-[2px] text-modura-secondary"
+//         className="block font-body text-[10px] font-bold uppercase tracking-[2px] text-MVNL-secondary"
 //       >
 //         {title}
 //       </span>
 //       <p
-//         className="mt-2 break-words font-body text-sm leading-6 text-modura-gray-600 sm:text-base sm:leading-7"
+//         className="mt-2 break-words font-body text-sm leading-6 text-MVNL-gray-600 sm:text-base sm:leading-7"
 //       >
 //         {value}
 //       </p>
@@ -540,7 +540,7 @@
 //         <Icon
 //           size={26}
 //           strokeWidth={1.5}
-//           className="text-modura-secondary"
+//           className="text-MVNL-secondary"
 //         />
        
 //       </div>
@@ -893,7 +893,7 @@
 //     <form
 //       onSubmit={handleSubmit}
 //       noValidate
-//       className="min-w-0 w-full border-t-2 border-modura-primary pt-6 sm:pt-8"
+//       className="min-w-0 w-full border-t-2 border-MVNL-primary pt-6 sm:pt-8"
 //     >
 //       {/* SUBMIT ERROR */}
 //       {errors.submit && (
@@ -907,10 +907,10 @@
 //         {/* POSITION */}
 //         <div className="md:col-span-2">
 //           <label
-//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
 //           >
 //             Position
-//             <span className="ml-1 text-modura-secondary">
+//             <span className="ml-1 text-MVNL-secondary">
 //               *
 //             </span>
 //           </label>
@@ -926,14 +926,14 @@
 //               px-1
 //               font-body
 //               text-base
-//               text-modura-primary
+//               text-MVNL-primary
 //               outline-none
 //               ${
 //                 errors.careerId
 //                   ? "border-red-400"
-//                   : "border-modura-gray-200"
+//                   : "border-MVNL-gray-200"
 //               }
-//               focus:border-modura-secondary
+//               focus:border-MVNL-secondary
 //             `}
 //           >
 //             <option value="">
@@ -1046,10 +1046,10 @@
 //         {/* COVER LETTER */}
 //         <div className="md:col-span-2">
 //           <label
-//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
 //           >
 //             Cover Letter
-//             <span className="ml-1 text-modura-secondary">
+//             <span className="ml-1 text-MVNL-secondary">
 //               *
 //             </span>
 //           </label>
@@ -1069,14 +1069,14 @@
 //               font-body
 //               text-base
 //               leading-7
-//               text-modura-primary
+//               text-MVNL-primary
 //               outline-none
-//               placeholder:text-modura-gray-400
-//               focus:border-modura-secondary
+//               placeholder:text-MVNL-gray-400
+//               focus:border-MVNL-secondary
 //               ${
 //                 errors.coverLetter
 //                   ? "border-red-400"
-//                   : "border-modura-gray-200"
+//                   : "border-MVNL-gray-200"
 //               }
 //             `}
 //           />
@@ -1089,10 +1089,10 @@
 //         {/* RESUME */}
 //         <div className="md:col-span-1">
 //           <label
-//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+//             className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
 //           >
 //             Upload Resume
-//             <span className="ml-1 text-modura-secondary">
+//             <span className="ml-1 text-MVNL-secondary">
 //               *
 //             </span>
 //           </label>
@@ -1108,12 +1108,12 @@
 //               py-5
 //               transition-all
 //               duration-300
-//               hover:border-modura-secondary
-//               hover:bg-modura-off-white
+//               hover:border-MVNL-secondary
+//               hover:bg-MVNL-off-white
 //               ${
 //                 errors.resume
 //                   ? "border-red-400"
-//                   : "border-modura-gray-300"
+//                   : "border-MVNL-gray-300"
 //               }
 //             `}
 //           >
@@ -1121,10 +1121,10 @@
 //               <FileText
 //                 size={22}
 //                 strokeWidth={1.5}
-//                 className="shrink-0 text-modura-secondary"
+//                 className="shrink-0 text-MVNL-secondary"
 //               />
 //               <span
-//                 className="min-w-0 truncate font-body text-sm text-modura-gray-500"
+//                 className="min-w-0 truncate font-body text-sm text-MVNL-gray-500"
 //               >
 //                 {resume
 //                   ? resume.name
@@ -1133,7 +1133,7 @@
 //             </div>
 //             <ArrowUpRight
 //               size={19}
-//               className="shrink-0 text-modura-primary"
+//               className="shrink-0 text-MVNL-primary"
 //             />
 //             <input
 //               type="file"
@@ -1150,7 +1150,7 @@
 //             </p>
 //           )}
 //           <p
-//             className="mt-2 font-body text-[12px] leading-5 text-modura-gray-700"
+//             className="mt-2 font-body text-[12px] leading-5 text-MVNL-gray-700"
 //           >
 //             Accepted formats: PDF, DOC, DOCX —
 //             Maximum file size 2MB
@@ -1162,7 +1162,7 @@
 //         <button
 //           type="submit"
 //           disabled={loading}
-//           className="group relative inline-flex h-[52px] items-center justify-center gap-4 overflow-hidden bg-modura-primary px-7 font-body text-[12px] font-bold uppercase tracking-[2px] text-white transition-all duration-300 hover:bg-modura-secondary disabled:cursor-not-allowed disabled:opacity-60"
+//           className="group relative inline-flex h-[52px] items-center justify-center gap-4 overflow-hidden bg-MVNL-primary px-7 font-body text-[12px] font-bold uppercase tracking-[2px] text-white transition-all duration-300 hover:bg-MVNL-secondary disabled:cursor-not-allowed disabled:opacity-60"
 //         >
 //           {loading
 //             ? "Submitting..."
@@ -1209,11 +1209,11 @@
 //   return (
 //     <div>
 //       <label
-//         className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+//         className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
 //       >
 //         {label}
 //         {required && (
-//           <span className="ml-1 text-modura-secondary">
+//           <span className="ml-1 text-MVNL-secondary">
 //             *
 //           </span>
 //         )}
@@ -1232,15 +1232,15 @@
 //           px-1
 //           font-body
 //           text-base
-//           text-modura-primary
+//           text-MVNL-primary
 //           outline-none
 //           transition-colors
-//           placeholder:text-modura-gray-400
-//           focus:border-modura-secondary
+//           placeholder:text-MVNL-gray-400
+//           focus:border-MVNL-secondary
 //           ${
 //             error
 //               ? "border-red-400"
-//               : "border-modura-gray-200"
+//               : "border-MVNL-gray-200"
 //           }
 //         `}
 //       />
@@ -1373,7 +1373,7 @@ export default function CareerSection() {
               {/* LEFT */}
               <div>
                 <div
-                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                 >
                   <BriefcaseBusiness
                     size={18}
@@ -1383,10 +1383,10 @@ export default function CareerSection() {
                 </div>
                 <h1
                   className="mt-6 font-heading text-lg
-lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-xl lg:text-[90px] [overflow-wrap:anywhere]"
+lg:text-5xl font-semibold uppercase leading-[0.95] text-MVNL-primary  md:text-xl lg:text-[90px] [overflow-wrap:anywhere]"
                 >
                   Build{" "}
-                  <span className="text-modura-secondary">
+                  <span className="text-MVNL-secondary">
                     Your
                   </span>
                   <br />
@@ -1396,24 +1396,24 @@ lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-
               {/* RIGHT */}
               <div className="min-w-0 lg:pl-12">
                 <div
-                  className="min-w-0 border-l-2 border-modura-secondary pl-4 sm:pl-7"
+                  className="min-w-0 border-l-2 border-MVNL-secondary pl-4 sm:pl-7"
                 >
                   <span
-                    className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                    className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                   >
                     Join Our Team
                   </span>
                   <p
-                    className="mt-5 max-w-xl font-body text-base leading-7 text-modura-gray-600"
+                    className="mt-5 max-w-xl font-body text-base leading-7 text-MVNL-gray-600"
                   >
-                    At Modura Design Group, our people are at
+                    At MVNL Architectural and Structural Engineering, our people are at
                     the heart of everything we create. We bring
                     together architects, engineers, BIM
                     specialists and project professionals to
                     deliver precise and innovative solutions.
                   </p>
                   <p
-                    className="mt-5 max-w-xl font-body text-base leading-7 text-modura-gray-600"
+                    className="mt-5 max-w-xl font-body text-base leading-7 text-MVNL-gray-600"
                   >
                     If you are passionate about design,
                     engineering and technology, explore our
@@ -1434,7 +1434,7 @@ lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-
         {/* =================================================
             WHY JOIN
         \================================================= */}
-        <section className="bg-modura-primary">
+        <section className="bg-MVNL-primary">
           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
             <div className="grid grid-cols-1 md:grid-cols-3">
               <CareerFeature
@@ -1460,7 +1460,7 @@ lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-
         \================================================= */}
         <section
           id="openings"
-          className="scroll-mt-24 bg-modura-off-white py-10 sm:py-14 md:py-20"
+          className="scroll-mt-24 bg-MVNL-off-white py-10 sm:py-14 md:py-20"
         >
           <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10">
             {/* HEADER */}
@@ -1469,7 +1469,7 @@ lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-
             >
               <div>
                 <div
-                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                 >
                   <FileText
                     size={18}
@@ -1478,17 +1478,17 @@ lg:text-5xl font-semibold uppercase leading-[0.95] text-modura-primary  md:text-
                   <span>Opportunities</span>
                 </div>
                 <h2
-                  className="mt-5 break-words  font-heading text-[clamp(32px,8.5vw,48px)] font-semibold uppercase leading-[0.98] text-modura-primary text-lg
+                  className="mt-5 break-words  font-heading text-[clamp(32px,8.5vw,48px)] font-semibold uppercase leading-[0.98] text-MVNL-primary text-lg
 lg:text-5xl"
                 >
                   Current
-                  <span className="ml-3 text-modura-secondary">
+                  <span className="ml-3 text-MVNL-secondary">
                     Openings
                   </span>
                 </h2>
               </div>
               <p
-                className="max-w-md font-body text-base leading-7 text-modura-gray-600"
+                className="max-w-md font-body text-base leading-7 text-MVNL-gray-600"
               >
                 Explore our current opportunities and find
                 the role that matches your experience, skills
@@ -1498,14 +1498,14 @@ lg:text-5xl"
             {/* JOB LIST */}
             {loading ? (
               <div
-                className="border border-modura-gray-200 bg-white px-6 py-16 text-center"
+                className="border border-MVNL-gray-200 bg-white px-6 py-16 text-center"
               >
                 <div className="flex flex-col items-center">
                   <div
-                    className="h-8 w-8 animate-spin border-2 border-modura-gray-200 border-t-modura-secondary"
+                    className="h-8 w-8 animate-spin border-2 border-MVNL-gray-200 border-t-MVNL-secondary"
                   />
                   <p
-                    className="mt-5 font-body text-sm text-modura-gray-500"
+                    className="mt-5 font-body text-sm text-MVNL-gray-500"
                   >
                     Loading current openings...
                   </p>
@@ -1513,15 +1513,15 @@ lg:text-5xl"
               </div>
             ) : careers.length === 0 ? (
               <div
-                className="border border-modura-gray-200 bg-white px-6 py-16 text-center"
+                className="border border-MVNL-gray-200 bg-white px-6 py-16 text-center"
               >
                 <FileText
                   size={35}
                   strokeWidth={1.5}
-                  className="mx-auto text-modura-secondary"
+                  className="mx-auto text-MVNL-secondary"
                 />
                 <p
-                  className="mt-5 font-body text-sm text-modura-gray-500"
+                  className="mt-5 font-body text-sm text-MVNL-gray-500"
                 >
                   No current openings available.
                 </p>
@@ -1552,22 +1552,22 @@ lg:text-5xl"
               {/* LEFT */}
               <div>
                 <div
-                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                 >
                   <Send size={17} />
                   <span>Start Your Journey</span>
                 </div>
                 <h2
-                  className="mt-5 font-heading text-[clamp(36px,9vw,60px)] font-semibold uppercase leading-[0.95] text-modura-primary sm:text-6xl md:text-7xl"
+                  className="mt-5 font-heading text-[clamp(36px,9vw,60px)] font-semibold uppercase leading-[0.95] text-MVNL-primary sm:text-6xl md:text-7xl"
                 >
                   Apply
                   <br />
-                  <span className="text-modura-secondary">
+                  <span className="text-MVNL-secondary">
                     Now.
                   </span>
                 </h2>
                 <p
-                  className="mt-6 max-w-sm font-body text-base leading-7 text-modura-gray-600"
+                  className="mt-6 max-w-sm font-body text-base leading-7 text-MVNL-gray-600"
                 >
                   Don't see the right opening? Send us your
                   profile and we will consider you for future
@@ -1607,18 +1607,18 @@ function JobCard({
     : [];
   return (
     <article
-      className="group overflow-hidden border border-modura-gray-200 bg-white transition-all duration-500 hover:border-modura-secondary hover:shadow-xl"
+      className="group overflow-hidden border border-MVNL-gray-200 bg-white transition-all duration-500 hover:border-MVNL-secondary hover:shadow-xl"
     >
       {/* TOP HEADER */}
       <div
-        className="border-b border-modura-gray-200 px-4 py-6 sm:px-6 sm:py-7 md:px-10 md:py-8"
+        className="border-b border-MVNL-gray-200 px-4 py-6 sm:px-6 sm:py-7 md:px-10 md:py-8"
       >
         <div
           className="flex min-w-0 flex-col gap-4 sm:gap-5 md:flex-row md:items-center"
         >
           {/* ICON */}
           <div
-            className="flex h-14 w-14 shrink-0 items-center justify-center border border-modura-secondary bg-modura-off-white text-modura-secondary transition-all duration-300 group-hover:bg-modura-secondary group-hover:text-white"
+            className="flex h-14 w-14 shrink-0 items-center justify-center border border-MVNL-secondary bg-MVNL-off-white text-MVNL-secondary transition-all duration-300 group-hover:bg-MVNL-secondary group-hover:text-white"
           >
             <BriefcaseBusiness
               size={24}
@@ -1628,12 +1628,12 @@ function JobCard({
           {/* TITLE */}
           <div className="min-w-0 flex-1">
             <h3
-              className="break-words font-heading text-xl font-semibold uppercase leading-tight text-modura-secondary sm:text-2xl lg:text-2xl"
+              className="break-words font-heading text-xl font-semibold uppercase leading-tight text-MVNL-secondary sm:text-2xl lg:text-2xl"
             >
               {job.jobTitle}
             </h3>
             <div
-              className="mt-3 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2 font-body text-[11px] font-semibold uppercase tracking-[1.5px] text-modura-gray-400"
+              className="mt-3 flex min-w-0 flex-wrap items-center gap-x-3 gap-y-2 font-body text-[11px] font-semibold uppercase tracking-[1.5px] text-MVNL-gray-400"
             >
               <span>
                 {job.department}
@@ -1650,7 +1650,7 @@ function JobCard({
           </div>
           {/* LOCATION */}
           <div
-            className="flex min-w-0 items-center gap-2 break-words font-body text-sm text-modura-gray-500"
+            className="flex min-w-0 items-center gap-2 break-words font-body text-sm text-MVNL-gray-500"
           >
             <MapPin size={16} />
             <span>
@@ -1667,7 +1667,7 @@ function JobCard({
         <div>
           {/* DESCRIPTION */}
           <div
-            className="career-description min-w-0 max-w-full break-words [overflow-wrap:anywhere] [&_*]:max-w-full [&_img]:h-auto [&_img]:max-w-full [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_pre]:max-w-full [&_pre]:overflow-x-auto font-body text-sm leading-7 text-modura-gray-600 sm:text-base sm:leading-8"
+            className="career-description min-w-0 max-w-full break-words [overflow-wrap:anywhere] [&_*]:max-w-full [&_img]:h-auto [&_img]:max-w-full [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_pre]:max-w-full [&_pre]:overflow-x-auto font-body text-sm leading-7 text-MVNL-gray-600 sm:text-base sm:leading-8"
             dangerouslySetInnerHTML={{
               __html: job.description || "",
             }}
@@ -1681,7 +1681,7 @@ function JobCard({
           )}
           {/* INFORMATION */}
           <div
-            className="mt-7 grid min-w-0 grid-cols-1 gap-4 border-t border-modura-gray-200 pt-6 min-[400px]:grid-cols-2 xl:grid-cols-4"
+            className="mt-7 grid min-w-0 grid-cols-1 gap-4 border-t border-MVNL-gray-200 pt-6 min-[400px]:grid-cols-2 xl:grid-cols-4"
           >
             <InfoItem
               title="Experience"
@@ -1709,24 +1709,24 @@ function JobCard({
         </div>
         {/* RIGHT APPLY */}
         <div
-          className="min-w-0 border-t border-modura-gray-200 pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
+          className="min-w-0 border-t border-MVNL-gray-200 pt-6 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0"
         >
           <span
-            className="font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary"
+            className="font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary"
           >
             Interested?
           </span>
           <h4
-            className="mt-4 break-words font-heading text-[clamp(25px,6vw,30px)] font-semibold uppercase leading-[1] text-modura-primary"
+            className="mt-4 break-words font-heading text-[clamp(25px,6vw,30px)] font-semibold uppercase leading-[1] text-MVNL-primary"
           >
             Apply For
             <br />
-            <span className="text-modura-secondary">
+            <span className="text-MVNL-secondary">
               This Role
             </span>
           </h4>
           <p
-            className="mt-5 font-body text-base leading-7 text-modura-gray-600"
+            className="mt-5 font-body text-base leading-7 text-MVNL-gray-600"
           >
             Take the next step in your career and become
             part of our growing team.
@@ -1755,7 +1755,7 @@ function JobList({
   return (
     <div className="mt-9">
       <h4
-        className="font-heading text-xl font-semibold uppercase text-modura-primary"
+        className="font-heading text-xl font-semibold uppercase text-MVNL-primary"
       >
         {title}
       </h4>
@@ -1763,10 +1763,10 @@ function JobList({
         {items.map((item, index) => (
           <div
             key={`${item}-${index}`}
-            className="flex items-start gap-4 font-body text-base leading-7 text-modura-gray-600"
+            className="flex items-start gap-4 font-body text-base leading-7 text-MVNL-gray-600"
           >
             <span
-              className="mt-[9px] h-2 w-2 shrink-0 bg-modura-secondary"
+              className="mt-[9px] h-2 w-2 shrink-0 bg-MVNL-secondary"
             />
             <span>
               {item}
@@ -1790,12 +1790,12 @@ function InfoItem({
   return (
     <div>
       <span
-        className="block font-body text-[10px] font-bold uppercase tracking-[2px] text-modura-secondary"
+        className="block font-body text-[10px] font-bold uppercase tracking-[2px] text-MVNL-secondary"
       >
         {title}
       </span>
       <p
-        className="mt-2 break-words font-body text-sm leading-6 text-modura-gray-600 sm:text-base sm:leading-7"
+        className="mt-2 break-words font-body text-sm leading-6 text-MVNL-gray-600 sm:text-base sm:leading-7"
       >
         {value}
       </p>
@@ -1822,7 +1822,7 @@ function CareerFeature({
         <Icon
           size={26}
           strokeWidth={1.5}
-          className="text-modura-secondary"
+          className="text-MVNL-secondary"
         />
        
       </div>
@@ -2197,7 +2197,7 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="min-w-0 w-full border-t-2 border-modura-primary pt-6 sm:pt-8"
+      className="min-w-0 w-full border-t-2 border-MVNL-primary pt-6 sm:pt-8"
     >
       {/* SUBMIT ERROR */}
       {errors.submit && (
@@ -2211,10 +2211,10 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
         {/* POSITION */}
         <div className="md:col-span-2">
           <label
-            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
           >
             Position
-            <span className="ml-1 text-modura-secondary">
+            <span className="ml-1 text-MVNL-secondary">
               *
             </span>
           </label>
@@ -2230,14 +2230,14 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
               px-1
               font-body
               text-base
-              text-modura-primary
+              text-MVNL-primary
               outline-none
               ${
                 errors.careerId
                   ? "border-red-400"
-                  : "border-modura-gray-200"
+                  : "border-MVNL-gray-200"
               }
-              focus:border-modura-secondary
+              focus:border-MVNL-secondary
             `}
           >
             <option value="">
@@ -2350,10 +2350,10 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
         {/* COVER LETTER */}
         <div className="md:col-span-2">
           <label
-            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
           >
             Cover Letter
-            <span className="ml-1 text-modura-secondary">
+            <span className="ml-1 text-MVNL-secondary">
               *
             </span>
           </label>
@@ -2373,14 +2373,14 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
               font-body
               text-base
               leading-7
-              text-modura-primary
+              text-MVNL-primary
               outline-none
-              placeholder:text-modura-gray-400
-              focus:border-modura-secondary
+              placeholder:text-MVNL-gray-400
+              focus:border-MVNL-secondary
               ${
                 errors.coverLetter
                   ? "border-red-400"
-                  : "border-modura-gray-200"
+                  : "border-MVNL-gray-200"
               }
             `}
           />
@@ -2393,10 +2393,10 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
         {/* RESUME */}
         <div className="md:col-span-1">
           <label
-            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+            className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
           >
             Upload Resume
-            <span className="ml-1 text-modura-secondary">
+            <span className="ml-1 text-MVNL-secondary">
               *
             </span>
           </label>
@@ -2412,12 +2412,12 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
               py-5
               transition-all
               duration-300
-              hover:border-modura-secondary
-              hover:bg-modura-off-white
+              hover:border-MVNL-secondary
+              hover:bg-MVNL-off-white
               ${
                 errors.resume
                   ? "border-red-400"
-                  : "border-modura-gray-300"
+                  : "border-MVNL-gray-300"
               }
             `}
           >
@@ -2425,10 +2425,10 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
               <FileText
                 size={22}
                 strokeWidth={1.5}
-                className="shrink-0 text-modura-secondary"
+                className="shrink-0 text-MVNL-secondary"
               />
               <span
-                className="min-w-0 truncate font-body text-sm text-modura-gray-500"
+                className="min-w-0 truncate font-body text-sm text-MVNL-gray-500"
               >
                 {resume
                   ? resume.name
@@ -2437,7 +2437,7 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
             </div>
             <ArrowUpRight
               size={19}
-              className="shrink-0 text-modura-primary"
+              className="shrink-0 text-MVNL-primary"
             />
             <input
               type="file"
@@ -2454,7 +2454,7 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
             </p>
           )}
           <p
-            className="mt-2 font-body text-[12px] leading-5 text-modura-gray-700"
+            className="mt-2 font-body text-[12px] leading-5 text-MVNL-gray-700"
           >
             Accepted formats: PDF, DOC, DOCX —
             Maximum file size 2MB
@@ -2464,13 +2464,13 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
       <div className="">
         <label
           htmlFor="career-captcha"
-          className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+          className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
         >
-          Security Verification <span className="text-modura-secondary">*</span>
+          Security Verification <span className="text-MVNL-secondary">*</span>
         </label>
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
-          <div className="flex h-14 min-w-[145px] items-center justify-center bg-modura-primary px-6 font-heading text-xl font-semibold tracking-[2px] text-white" aria-label="Solve the addition question">
-            {captcha.num1} <span className="mx-3 text-modura-secondary">+</span> {captcha.num2} <span className="ml-3 text-white/60">=</span>
+          <div className="flex h-14 min-w-[145px] items-center justify-center bg-MVNL-primary px-6 font-heading text-xl font-semibold tracking-[2px] text-white" aria-label="Solve the addition question">
+            {captcha.num1} <span className="mx-3 text-MVNL-secondary">+</span> {captcha.num2} <span className="ml-3 text-white/60">=</span>
           </div>
           <input
             id="career-captcha"
@@ -2486,13 +2486,13 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
             placeholder="Enter answer"
             aria-invalid={Boolean(errors.captcha)}
             aria-describedby={errors.captcha ? "career-captcha-error" : undefined}
-            className={`h-14 w-full max-w-xs border-b-2 bg-transparent px-3 font-body text-base text-modura-primary outline-none placeholder:text-modura-gray-400 focus:border-modura-secondary ${errors.captcha ? "border-red-400" : "border-modura-gray-200"}`}
+            className={`h-14 w-full max-w-xs border-b-2 bg-transparent px-3 font-body text-base text-MVNL-primary outline-none placeholder:text-MVNL-gray-400 focus:border-MVNL-secondary ${errors.captcha ? "border-red-400" : "border-MVNL-gray-200"}`}
           />
           <button
             type="button"
             onClick={refreshCaptcha}
             aria-label="Refresh CAPTCHA"
-            className="flex h-14 w-14 shrink-0 items-center justify-center border border-modura-secondary text-modura-secondary transition-colors hover:bg-modura-secondary hover:text-white"
+            className="flex h-14 w-14 shrink-0 items-center justify-center border border-MVNL-secondary text-MVNL-secondary transition-colors hover:bg-MVNL-secondary hover:text-white"
           >
             <RefreshCw size={19} />
           </button>
@@ -2507,7 +2507,7 @@ const cleanValue = name === "phone" ? value.replace(/\D/g, "").slice(0, 10) : va
         <button
           type="submit"
           disabled={loading}
-          className="group relative inline-flex h-[52px] items-center justify-center gap-4 overflow-hidden bg-modura-primary px-7 font-body text-[12px] font-bold uppercase tracking-[2px] text-white transition-all duration-300 hover:bg-modura-secondary disabled:cursor-not-allowed disabled:opacity-60"
+          className="group relative inline-flex h-[52px] items-center justify-center gap-4 overflow-hidden bg-MVNL-primary px-7 font-body text-[12px] font-bold uppercase tracking-[2px] text-white transition-all duration-300 hover:bg-MVNL-secondary disabled:cursor-not-allowed disabled:opacity-60"
         >
           {loading
             ? "Submitting..."
@@ -2554,11 +2554,11 @@ function FormField({
   return (
     <div>
       <label
-        className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-gray-500"
+        className="mb-3 block font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-gray-500"
       >
         {label}
         {required && (
-          <span className="ml-1 text-modura-secondary">
+          <span className="ml-1 text-MVNL-secondary">
             *
           </span>
         )}
@@ -2577,15 +2577,15 @@ function FormField({
           px-1
           font-body
           text-base
-          text-modura-primary
+          text-MVNL-primary
           outline-none
           transition-colors
-          placeholder:text-modura-gray-400
-          focus:border-modura-secondary
+          placeholder:text-MVNL-gray-400
+          focus:border-MVNL-secondary
           ${
             error
               ? "border-red-400"
-              : "border-modura-gray-200"
+              : "border-MVNL-gray-200"
           }
         `}
       />

@@ -300,7 +300,7 @@ export default function Header() {
     };
     return (
         <header
-            className="sticky top-0 z-[100] border-b border-modura-gray-200 bg-modura-white shadow-[0_4px_20px_rgba(11,29,51,0.06)]"
+            className="sticky top-0 z-[100] border-b border-MVNL-gray-200 bg-MVNL-white shadow-[0_4px_20px_rgba(11,29,51,0.06)]"
         >
             <div
                 className="mx-auto max-w-[1440px] px-5 xl:px-8 2xl:px-10"
@@ -317,7 +317,7 @@ export default function Header() {
                         >
                             <Image
                                 src={logo}
-                                alt="Modura Design Group"
+                                alt="MVNL Architectural and Structural Engineering"
                                 fill
                                 unoptimized
                                 priority
@@ -339,7 +339,7 @@ export default function Header() {
                             >
                                 <DropdownTopLine />
                                 <div
-                                    className="overflow-hidden border border-modura-gray-200 bg-modura-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
+                                    className="overflow-hidden border border-MVNL-gray-200 bg-MVNL-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
                                 >
                                     <div className="px-5 pb-5">
                                         <div
@@ -383,21 +383,21 @@ export default function Header() {
                             >
                                 <DropdownTopLine />
                                 <div
-                                    className="grid grid-cols-[275px_375px] overflow-hidden border border-modura-gray-200 bg-modura-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
+                                    className="grid grid-cols-[275px_375px] overflow-hidden border border-MVNL-gray-200 bg-MVNL-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
                                 >
                                     <div
-                                        className="border-r border-modura-secondary bg-modura-primary-light p-4"
+                                        className="border-r border-MVNL-secondary bg-MVNL-primary-light p-4"
                                     >
                                         <div
                                             className="mb-4 px-3"
                                         >
                                             <span
-                                                className="text-[12px] font-bold uppercase tracking-[0.2em] text-modura-secondary-light"
+                                                className="text-[12px] font-bold uppercase tracking-[0.2em] text-MVNL-secondary-light"
                                             >
                                                 Our Categories
                                             </span>
                                             <h3
-                                                className="mt-1 text-[21px] font-semibold text-modura-white"
+                                                className="mt-1 text-[21px] font-semibold text-MVNL-white"
                                             >
                                                 Services
                                             </h3>
@@ -407,13 +407,13 @@ export default function Header() {
                                         >
                                             {loadingCategories ? (
                                                 <div
-                                                    className="px-4 py-6 text-[11px] text-modura-gray-300"
+                                                    className="px-4 py-6 text-[11px] text-MVNL-gray-300"
                                                 >
                                                     Loading categories...
                                                 </div>
                                             ) : categories.length === 0 ? (
                                                 <div
-                                                    className="px-4 py-6 text-[11px] text-modura-gray-300"
+                                                    className="px-4 py-6 text-[11px] text-MVNL-gray-300"
                                                 >
                                                     No categories found.
                                                 </div>
@@ -442,13 +442,13 @@ export default function Header() {
                                                                         index
                                                                     )
                                                                 }
-                                                                className={`group/servicecategory relative flex w-full items-center justify-between overflow-hidden px-4 py-[8px] text-left text-[11.5px] transition-all duration-300 ${ active ? "bg-modura-white font-semibold text-modura-primary shadow-[0_5px_18px_rgba(11,29,51,0.06)]" : "text-modura-gray-200 hover:bg-modura-primary hover:text-modura-white" }`}
+                                                                className={`group/servicecategory relative flex w-full items-center justify-between overflow-hidden px-4 py-[8px] text-left text-[11.5px] transition-all duration-300 ${ active ? "bg-MVNL-white font-semibold text-MVNL-primary shadow-[0_5px_18px_rgba(11,29,51,0.06)]" : "text-MVNL-gray-200 hover:bg-MVNL-primary hover:text-MVNL-white" }`}
                                                             >
                                                                 <span
-                                                                    className={`absolute left-0 top-1/2 w-[3px] -translate-y-1/2 bg-modura-primary transition-all duration-300 ${ active ? "h-[60%]" : "h-0 group-hover/servicecategory:h-[60%]" }`}
+                                                                    className={`absolute left-0 top-1/2 w-[3px] -translate-y-1/2 bg-MVNL-primary transition-all duration-300 ${ active ? "h-[60%]" : "h-0 group-hover/servicecategory:h-[60%]" }`}
                                                                 />
                                                                 <span
-                                                                    className={`absolute bottom-0 left-0 h-px bg-modura-secondary transition-all duration-500 ${ active ? "w-full" : "w-0 group-hover/servicecategory:w-full" }`}
+                                                                    className={`absolute bottom-0 left-0 h-px bg-MVNL-secondary transition-all duration-500 ${ active ? "w-full" : "w-0 group-hover/servicecategory:w-full" }`}
                                                                 />
                                                                 <span
                                                                     className={`relative transition-transform duration-300 ${ active ? "translate-x-2" : "group-hover/servicecategory:translate-x-2" }`}
@@ -458,7 +458,7 @@ export default function Header() {
                                                                     }
                                                                 </span>
                                                                 <span
-                                                                    className={`flex h-6 w-6 items-center justify-center border transition-all duration-300 ${ active ? "translate-x-0 border-modura-primary text-modura-primary opacity-100" : "translate-x-2 border-transparent text-modura-secondary opacity-0 group-hover/servicecategory:translate-x-0 group-hover/servicecategory:border-modura-primary group-hover/servicecategory:text-modura-primary group-hover/servicecategory:opacity-100" }`}
+                                                                    className={`flex h-6 w-6 items-center justify-center border transition-all duration-300 ${ active ? "translate-x-0 border-MVNL-primary text-MVNL-primary opacity-100" : "translate-x-2 border-transparent text-MVNL-secondary opacity-0 group-hover/servicecategory:translate-x-0 group-hover/servicecategory:border-MVNL-primary group-hover/servicecategory:text-MVNL-primary group-hover/servicecategory:opacity-100" }`}
                                                                 >
                                                                     <FiChevronRight />
                                                                 </span>
@@ -477,12 +477,12 @@ export default function Header() {
                                         >
                                             <div>
                                                 <span
-                                                    className="text-[12px] font-bold uppercase tracking-[0.2em] text-modura-secondary"
+                                                    className="text-[12px] font-bold uppercase tracking-[0.2em] text-MVNL-secondary"
                                                 >
                                                     Selected Services
                                                 </span>
                                                 <h3
-                                                    className="mt-2 max-w-[300px] text-[21px] font-semibold leading-[1.25] text-modura-primary"
+                                                    className="mt-2 max-w-[300px] text-[21px] font-semibold leading-[1.25] text-MVNL-primary"
                                                 >
                                                     {
                                                         selectedCategory?.name ||
@@ -496,10 +496,10 @@ export default function Header() {
                                                         ? `/services/${selectedCategory.slug}`
                                                         : "/services"
                                                 }
-                                                className="group/viewcategory relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden border border-modura-primary text-modura-primary transition-colors duration-300 hover:text-modura-white"
+                                                className="group/viewcategory relative flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden border border-MVNL-primary text-MVNL-primary transition-colors duration-300 hover:text-MVNL-white"
                                             >
                                                 <span
-                                                    className="absolute inset-0 origin-bottom scale-y-0 bg-modura-primary transition-transform duration-300 group-hover/viewcategory:scale-y-100"
+                                                    className="absolute inset-0 origin-bottom scale-y-0 bg-MVNL-primary transition-transform duration-300 group-hover/viewcategory:scale-y-100"
                                                 />
                                                 <FiArrowUpRight
                                                     className="relative z-10 transition-transform duration-300 group-hover/viewcategory:rotate-45"
@@ -507,17 +507,17 @@ export default function Header() {
                                             </Link>
                                         </div>
                                         <div
-                                            className="mt-5 border-t border-modura-gray-200"
+                                            className="mt-5 border-t border-MVNL-gray-200"
                                         >
                                             {loadingServices ? (
                                                 <div
-                                                    className="py-7 text-center text-[11px] text-modura-gray-500"
+                                                    className="py-7 text-center text-[11px] text-MVNL-gray-500"
                                                 >
                                                     Loading services...
                                                 </div>
                                             ) : services.length === 0 ? (
                                                 <div
-                                                    className="py-7 text-center text-[11px] text-modura-gray-500"
+                                                    className="py-7 text-center text-[11px] text-MVNL-gray-500"
                                                 >
                                                     No services available.
                                                 </div>
@@ -529,23 +529,23 @@ export default function Header() {
                                                                 service.id
                                                             }
                                                             href={`/servicedetail/${service.slug}`}
-                                                            className="group/subservice relative flex min-h-[48px] items-center justify-between overflow-hidden border-b border-modura-gray-200 px-1"
+                                                            className="group/subservice relative flex min-h-[48px] items-center justify-between overflow-hidden border-b border-MVNL-gray-200 px-1"
                                                         >
                                                             <span
-                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-modura-primary transition-all duration-300 group-hover/subservice:h-[26px]"
+                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-MVNL-primary transition-all duration-300 group-hover/subservice:h-[26px]"
                                                             />
                                                             <span
-                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-modura-primary transition-all duration-500 group-hover/subservice:w-full"
+                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-MVNL-primary transition-all duration-500 group-hover/subservice:w-full"
                                                             />
                                                             <span
-                                                                className="relative text-[12px] font-medium text-modura-gray-700 transition-all duration-300 group-hover/subservice:translate-x-3 group-hover/subservice:font-semibold group-hover/subservice:text-modura-primary"
+                                                                className="relative text-[12px] font-medium text-MVNL-gray-700 transition-all duration-300 group-hover/subservice:translate-x-3 group-hover/subservice:font-semibold group-hover/subservice:text-MVNL-primary"
                                                             >
                                                                 {
                                                                     service.title
                                                                 }
                                                             </span>
                                                             <span
-                                                                className="relative flex h-7 w-7 translate-x-3 items-center justify-center border border-transparent text-modura-secondary opacity-0 transition-all duration-300 group-hover/subservice:translate-x-0 group-hover/subservice:rotate-[-45deg] group-hover/subservice:border-modura-primary group-hover/subservice:text-modura-primary group-hover/subservice:opacity-100"
+                                                                className="relative flex h-7 w-7 translate-x-3 items-center justify-center border border-transparent text-MVNL-secondary opacity-0 transition-all duration-300 group-hover/subservice:translate-x-0 group-hover/subservice:rotate-[-45deg] group-hover/subservice:border-MVNL-primary group-hover/subservice:text-MVNL-primary group-hover/subservice:opacity-100"
                                                             >
                                                                 <FiArrowRight />
                                                             </span>
@@ -569,7 +569,7 @@ export default function Header() {
                             >
                                 <DropdownTopLine />
                                 <div
-                                    className="overflow-hidden border border-modura-gray-200 bg-modura-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
+                                    className="overflow-hidden border border-MVNL-gray-200 bg-MVNL-white shadow-[0_24px_70px_rgba(11,29,51,0.18)]"
                                 >
                                     <div className="px-5 pb-5">
                                         <div
@@ -577,13 +577,13 @@ export default function Header() {
                                         >
                                             {loadingSoftware ? (
                                                 <div
-                                                    className="px-3 py-6 text-[11px] text-modura-gray-500"
+                                                    className="px-3 py-6 text-[11px] text-MVNL-gray-500"
                                                 >
                                                     Loading...
                                                 </div>
                                             ) : softwareExpertise.length === 0 ? (
                                                 <div
-                                                    className="px-3 py-6 text-[11px] text-modura-gray-500"
+                                                    className="px-3 py-6 text-[11px] text-MVNL-gray-500"
                                                 >
                                                     No software found.
                                                 </div>
@@ -595,16 +595,16 @@ export default function Header() {
                                                                 software.id
                                                             }
                                                             href={`/softwareexpertise/${software.slug}`}
-                                                            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-modura-gray-200 px-3"
+                                                            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-MVNL-gray-200 px-3"
                                                         >
                                                             <span
-                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-modura-primary transition-all duration-300 group-hover/item:h-[32px]"
+                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-MVNL-primary transition-all duration-300 group-hover/item:h-[32px]"
                                                             />
                                                             <span
-                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-modura-secondary transition-all duration-500 group-hover/item:w-full"
+                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover/item:w-full"
                                                             />
                                                             <span
-                                                                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-modura-gray-200 text-[18px] text-modura-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-modura-primary"
+                                                                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-MVNL-gray-200 text-[18px] text-MVNL-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-MVNL-primary"
                                                             >
                                                                 <PiBlueprint
                                                                     size={18}
@@ -614,20 +614,20 @@ export default function Header() {
                                                                 className="relative flex-1 transition-transform duration-300 group-hover/item:translate-x-2"
                                                             >
                                                                 <span
-                                                                    className="block text-[12px] font-semibold text-modura-primary"
+                                                                    className="block text-[12px] font-semibold text-MVNL-primary"
                                                                 >
                                                                     {
                                                                         software.name
                                                                     }
                                                                 </span>
                                                                 <span
-                                                                    className="mt-[2px] block text-[10px] text-modura-gray-500"
+                                                                    className="mt-[2px] block text-[10px] text-MVNL-gray-500"
                                                                 >
                                                                     Software Expertise
                                                                 </span>
                                                             </span>
                                                             <FiArrowUpRight
-                                                                className="relative translate-x-3 text-[14px] text-modura-primary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
+                                                                className="relative translate-x-3 text-[14px] text-MVNL-primary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
                                                             />
                                                         </Link>
                                                     )
@@ -649,7 +649,7 @@ export default function Header() {
                             >
                                 <DropdownTopLine />
                                 <div
-                                    className="relative overflow-visible border border-modura-gray-200 bg-modura-white shadow-[0_20px_60px_rgba(11,29,51,0.15)]"
+                                    className="relative overflow-visible border border-MVNL-gray-200 bg-MVNL-white shadow-[0_20px_60px_rgba(11,29,51,0.15)]"
                                 >
                                     <div
                                         ref={portfolioScrollRef}
@@ -657,13 +657,13 @@ export default function Header() {
                                     >
                                         {loadingPortfolio ? (
                                             <div
-                                                className="px-5 py-7 text-[11px] text-modura-gray-500"
+                                                className="px-5 py-7 text-[11px] text-MVNL-gray-500"
                                             >
                                                 Loading portfolio...
                                             </div>
                                         ) : portfolioCategories.length === 0 ? (
                                             <div
-                                                className="px-5 py-7 text-[11px] text-modura-gray-500"
+                                                className="px-5 py-7 text-[11px] text-MVNL-gray-500"
                                             >
                                                 No portfolio categories found.
                                             </div>
@@ -676,30 +676,30 @@ export default function Header() {
                                                     >
                                                         <Link
                                                             href={`/portfolio/${item.slug}`}
-                                                            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-modura-gray-200 px-3"
+                                                            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-MVNL-gray-200 px-3"
                                                         >
                                                             <span
-                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-modura-primary transition-all duration-300 group-hover/item:h-7"
+                                                                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-MVNL-primary transition-all duration-300 group-hover/item:h-7"
                                                             />
                                                             <span
-                                                                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-modura-gray-200 text-[18px] text-modura-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-modura-primary"
+                                                                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-MVNL-gray-200 text-[18px] text-MVNL-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-MVNL-primary"
                                                             >
                                                                 <PiBuildings
                                                                     size={17}
                                                                 />
                                                             </span>
                                                             <span
-                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-modura-secondary transition-all duration-500 group-hover/item:w-full"
+                                                                className="absolute bottom-0 left-0 h-[2px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover/item:w-full"
                                                             />
                                                             <span
-                                                                className="relative flex-1 text-[12px] font-semibold text-modura-primary transition-transform duration-300 group-hover/item:translate-x-2"
+                                                                className="relative flex-1 text-[12px] font-semibold text-MVNL-primary transition-transform duration-300 group-hover/item:translate-x-2"
                                                             >
                                                                 {
                                                                     item.name
                                                                 }
                                                             </span>
                                                             <FiArrowUpRight
-                                                                className="text-[14px] text-modura-secondary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
+                                                                className="text-[14px] text-MVNL-secondary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
                                                             />
                                                         </Link>
                                                     </div>
@@ -733,7 +733,7 @@ export default function Header() {
                                     !mobileMenu
                                 )
                             }
-                            className="flex h-11 w-11 items-center justify-center border border-modura-gray-200 text-[21px] text-modura-primary lg:hidden"
+                            className="flex h-11 w-11 items-center justify-center border border-MVNL-gray-200 text-[21px] text-MVNL-primary lg:hidden"
                         >
                             {mobileMenu ? (
                                 <FiX />
@@ -745,7 +745,7 @@ export default function Header() {
                 </div>
             </div>
             <div
-                className={`overflow-y-auto bg-modura-white transition-all duration-500 lg:hidden ${ mobileMenu ? "max-h-[calc(100vh-100px)] border-t border-modura-gray-200 opacity-100" : "max-h-0 opacity-0" }`}
+                className={`overflow-y-auto bg-MVNL-white transition-all duration-500 lg:hidden ${ mobileMenu ? "max-h-[calc(100vh-100px)] border-t border-MVNL-gray-200 opacity-100" : "max-h-0 opacity-0" }`}
             >
                 <div className="px-5 pb-6">
                     <MobileLink
@@ -790,10 +790,10 @@ export default function Header() {
                                                 false
                                             )
                                         }
-                                        className="flex min-h-[48px] items-center gap-3 border-b border-modura-gray-200 px-4 text-[12px] font-medium text-modura-gray-700"
+                                        className="flex min-h-[48px] items-center gap-3 border-b border-MVNL-gray-200 px-4 text-[12px] font-medium text-MVNL-gray-700"
                                     >
                                         <Icon
-                                            className="text-[17px] text-modura-primary"
+                                            className="text-[17px] text-MVNL-primary"
                                         />
                                         {
                                             item.title
@@ -818,11 +818,11 @@ export default function Header() {
                     {mobileSection ===
                         "services" && (
                         <div
-                            className="bg-modura-light"
+                            className="bg-MVNL-light"
                         >
                             {loadingCategories ? (
                                 <div
-                                    className="px-4 py-5 text-[11px] text-modura-gray-500"
+                                    className="px-4 py-5 text-[11px] text-MVNL-gray-500"
                                 >
                                     Loading categories...
                                 </div>
@@ -846,7 +846,7 @@ export default function Header() {
                                                 key={
                                                     category.id
                                                 }
-                                                className="border-b border-modura-gray-200"
+                                                className="border-b border-MVNL-gray-200"
                                             >
                                                 <button
                                                     type="button"
@@ -856,7 +856,7 @@ export default function Header() {
                                                             category.slug
                                                         )
                                                     }
-                                                    className="flex w-full items-center justify-between px-4 py-4 text-left text-[12px] font-semibold text-modura-primary"
+                                                    className="flex w-full items-center justify-between px-4 py-4 text-left text-[12px] font-semibold text-MVNL-primary"
                                                 >
                                                     {
                                                         category.name
@@ -866,12 +866,12 @@ export default function Header() {
                                                     />
                                                 </button>
                                                 <div
-                                                    className={`overflow-hidden bg-modura-white transition-all duration-300 ${ open ? "max-h-[500px]" : "max-h-0" }`}
+                                                    className={`overflow-hidden bg-MVNL-white transition-all duration-300 ${ open ? "max-h-[500px]" : "max-h-0" }`}
                                                 >
                                                     {loadingServices &&
                                                     open ? (
                                                         <div
-                                                            className="px-6 py-5 text-[11px] text-modura-gray-500"
+                                                            className="px-6 py-5 text-[11px] text-MVNL-gray-500"
                                                         >
                                                             Loading services...
                                                         </div>
@@ -892,10 +892,10 @@ export default function Header() {
                                                                                 false
                                                                             )
                                                                         }
-                                                                        className="flex min-h-[44px] items-center gap-3 border-b border-modura-gray-100 px-6 text-[11px] text-modura-gray-600"
+                                                                        className="flex min-h-[44px] items-center gap-3 border-b border-MVNL-gray-100 px-6 text-[11px] text-MVNL-gray-600"
                                                                     >
                                                                         <span
-                                                                            className="h-px w-3 bg-modura-secondary"
+                                                                            className="h-px w-3 bg-MVNL-secondary"
                                                                         />
                                                                         {
                                                                             service.title
@@ -905,7 +905,7 @@ export default function Header() {
                                                             )
                                                         ) : (
                                                             <div
-                                                                className="px-6 py-5 text-[11px] text-modura-gray-500"
+                                                                className="px-6 py-5 text-[11px] text-MVNL-gray-500"
                                                             >
                                                                 No services available.
                                                             </div>
@@ -949,21 +949,21 @@ export default function Header() {
                                             false
                                         )
                                     }
-                                    className="flex items-center gap-3 border-b border-modura-gray-200 px-4 py-3"
+                                    className="flex items-center gap-3 border-b border-MVNL-gray-200 px-4 py-3"
                                 >
                                     <PiBlueprint
-                                        className="text-[18px] text-modura-primary"
+                                        className="text-[18px] text-MVNL-primary"
                                     />
                                     <div>
                                         <span
-                                            className="block text-[12px] font-semibold text-modura-primary"
+                                            className="block text-[12px] font-semibold text-MVNL-primary"
                                         >
                                             {
                                                 software.name
                                             }
                                         </span>
                                         <span
-                                            className="block text-[10px] text-modura-gray-500"
+                                            className="block text-[10px] text-MVNL-gray-500"
                                         >
                                             Software Expertise
                                         </span>
@@ -1002,10 +1002,10 @@ export default function Header() {
                                             false
                                         )
                                     }
-                                    className="flex min-h-[48px] items-center gap-3 border-b border-modura-gray-200 px-4 text-[12px] font-medium text-modura-gray-700"
+                                    className="flex min-h-[48px] items-center gap-3 border-b border-MVNL-gray-200 px-4 text-[12px] font-medium text-MVNL-gray-700"
                                 >
                                     <PiBuildings
-                                        className="text-[17px] text-modura-primary"
+                                        className="text-[17px] text-MVNL-primary"
                                     />
                                     <span className="flex-1">
                                         {
@@ -1013,7 +1013,7 @@ export default function Header() {
                                         }
                                     </span>
                                     <FiArrowUpRight
-                                        className="text-[14px] text-modura-secondary"
+                                        className="text-[14px] text-MVNL-secondary"
                                     />
                                 </Link>
                             )
@@ -1038,7 +1038,7 @@ export default function Header() {
                         onClick={() =>
                             setMobileMenu(false)
                         }
-                        className="mt-5 flex h-[52px] items-center justify-between bg-modura-primary px-5 text-[11px] font-bold uppercase tracking-[0.08em] text-modura-white"
+                        className="mt-5 flex h-[52px] items-center justify-between bg-MVNL-primary px-5 text-[11px] font-bold uppercase tracking-[0.08em] text-MVNL-white"
                     >
                         Get In Touch
                         <FiArrowUpRight />
@@ -1058,16 +1058,16 @@ function DesktopLink({
     return (
         <Link
             href={href}
-            className="group/nav relative flex h-full items-center px-3 text-[14px] font-semibold text-modura-gray-800 transition-colors duration-300 hover:text-modura-primary xl:px-4"
+            className="group/nav relative flex h-full items-center px-3 text-[14px] font-semibold text-MVNL-gray-800 transition-colors duration-300 hover:text-MVNL-primary xl:px-4"
         >
             <span className="relative z-10">
                 {title}
             </span>
             <span
-                className="absolute bottom-[29px] left-4 h-[2px] w-0 bg-modura-primary transition-all duration-500 group-hover/nav:w-[26px]"
+                className="absolute bottom-[29px] left-4 h-[2px] w-0 bg-MVNL-primary transition-all duration-500 group-hover/nav:w-[26px]"
             />
             <span
-                className="absolute bottom-[25px] left-4 h-px w-0 bg-modura-secondary transition-all delay-75 duration-500 group-hover/nav:w-[15px]"
+                className="absolute bottom-[25px] left-4 h-px w-0 bg-MVNL-secondary transition-all delay-75 duration-500 group-hover/nav:w-[15px]"
             />
         </Link>
     );
@@ -1080,19 +1080,19 @@ function DesktopDropdownTrigger({
     return (
         <button
             type="button"
-            className="group/trigger relative flex h-full items-center gap-[6px] bg-transparent px-3 text-[14px] font-semibold text-modura-gray-800 transition-colors duration-300 hover:text-modura-primary xl:px-4"
+            className="group/trigger relative flex h-full items-center gap-[6px] bg-transparent px-3 text-[14px] font-semibold text-MVNL-gray-800 transition-colors duration-300 hover:text-MVNL-primary xl:px-4"
         >
             <span>
                 {title}
             </span>
             <FiChevronDown
-                className="text-[12px] text-modura-secondary transition-all duration-300 group-hover/trigger:translate-y-[2px] group-hover/trigger:rotate-180 group-hover/trigger:text-modura-primary"
+                className="text-[12px] text-MVNL-secondary transition-all duration-300 group-hover/trigger:translate-y-[2px] group-hover/trigger:rotate-180 group-hover/trigger:text-MVNL-primary"
             />
             <span
-                className="absolute bottom-[29px] left-4 h-[2px] w-0 bg-modura-primary transition-all duration-500 group-hover/trigger:w-[26px]"
+                className="absolute bottom-[29px] left-4 h-[2px] w-0 bg-MVNL-primary transition-all duration-500 group-hover/trigger:w-[26px]"
             />
             <span
-                className="absolute bottom-[25px] left-4 h-px w-0 bg-modura-secondary transition-all delay-75 duration-500 group-hover/trigger:w-[15px]"
+                className="absolute bottom-[25px] left-4 h-px w-0 bg-MVNL-secondary transition-all delay-75 duration-500 group-hover/trigger:w-[15px]"
             />
         </button>
     );
@@ -1103,7 +1103,7 @@ function DropdownTopLine() {
             className="relative h-[5px] w-full overflow-hidden"
         >
             <span
-                className="absolute inset-y-0 left-1/2 w-full -translate-x-1/2 bg-modura-primary"
+                className="absolute inset-y-0 left-1/2 w-full -translate-x-1/2 bg-MVNL-primary"
             />
         </div>
     );
@@ -1122,40 +1122,40 @@ function AnimatedIconItem({
     return (
         <Link
             href={href}
-            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-modura-gray-200 px-3"
+            className="group/item relative flex min-h-[68px] items-center overflow-hidden border-b border-MVNL-gray-200 px-3"
         >
             <span
-                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-modura-primary transition-all duration-300 group-hover/item:h-[32px]"
+                className="absolute left-0 top-1/2 h-0 w-[3px] -translate-y-1/2 bg-MVNL-primary transition-all duration-300 group-hover/item:h-[32px]"
             />
             <span
-                className="absolute bottom-0 left-0 h-[2px] w-0 bg-modura-secondary transition-all duration-500 group-hover/item:w-full"
+                className="absolute bottom-0 left-0 h-[2px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover/item:w-full"
             />
             <span
-                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-modura-gray-200 text-[18px] text-modura-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-modura-primary"
+                className="relative mr-3 flex h-9 w-9 shrink-0 items-center justify-center border border-MVNL-gray-200 text-[18px] text-MVNL-primary transition-all duration-300 group-hover/item:translate-x-2 group-hover/item:border-MVNL-primary"
             >
                 {icon}
                 <span
-                    className="absolute -right-[1px] -top-[1px] h-[7px] w-[7px] border-r-2 border-t-2 border-transparent transition-all duration-300 group-hover/item:border-modura-primary"
+                    className="absolute -right-[1px] -top-[1px] h-[7px] w-[7px] border-r-2 border-t-2 border-transparent transition-all duration-300 group-hover/item:border-MVNL-primary"
                 />
             </span>
             <span
                 className="relative flex-1 transition-transform duration-300 group-hover/item:translate-x-2"
             >
                 <span
-                    className="block text-[12px] font-semibold text-modura-primary"
+                    className="block text-[12px] font-semibold text-MVNL-primary"
                 >
                     {title}
                 </span>
                 {subtitle && (
                     <span
-                        className="mt-[2px] block text-[10px] text-modura-gray-500"
+                        className="mt-[2px] block text-[10px] text-MVNL-gray-500"
                     >
                         {subtitle}
                     </span>
                 )}
             </span>
             <FiArrowUpRight
-                className="relative translate-x-3 text-[14px] text-modura-primary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
+                className="relative translate-x-3 text-[14px] text-MVNL-primary opacity-0 transition-all duration-300 group-hover/item:translate-x-0 group-hover/item:opacity-100"
             />
         </Link>
     );
@@ -1173,7 +1173,7 @@ function MobileLink({
         <Link
             href={href}
             onClick={close}
-            className="flex min-h-[56px] items-center border-b border-modura-gray-200 text-[14px] font-semibold text-modura-primary"
+            className="flex min-h-[56px] items-center border-b border-MVNL-gray-200 text-[14px] font-semibold text-MVNL-primary"
         >
             {title}
         </Link>
@@ -1192,7 +1192,7 @@ function MobileButton({
         <button
             type="button"
             onClick={onClick}
-            className="flex min-h-[56px] w-full items-center justify-between border-b border-modura-gray-200 text-left text-[14px] font-semibold text-modura-primary"
+            className="flex min-h-[56px] w-full items-center justify-between border-b border-MVNL-gray-200 text-left text-[14px] font-semibold text-MVNL-primary"
         >
             {title}
             <FiChevronDown
@@ -1210,7 +1210,7 @@ function MobileContent({
 }) {
     return (
         <div
-            className={`overflow-hidden bg-modura-light transition-all duration-500 ${ open ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0" }`}
+            className={`overflow-hidden bg-MVNL-light transition-all duration-500 ${ open ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0" }`}
         >
             {children}
         </div>

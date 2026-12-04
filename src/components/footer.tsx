@@ -17,7 +17,7 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "",
+    href: "https://www.instagram.com/mvnlengineering",
     icon: BsInstagram,
   },
   {
@@ -96,7 +96,7 @@ export default function Footer() {
   return (
     <footer
       ref={footerRef}
-      className="relative w-full overflow-hidden bg-white text-modura-primary"
+      className="relative w-full overflow-hidden bg-white text-MVNL-primary"
     >
       <div
         className="pointer-events-none absolute left-0 top-0 h-[22px] w-full overflow-hidden sm:h-[28px] lg:h-[35px]"
@@ -117,7 +117,7 @@ export default function Footer() {
               L0,0
               Z
             "
-            fill="var(--modura-secondary)"
+            fill="var(--MVNL-secondary)"
           />
         </svg>
       </div>
@@ -142,7 +142,7 @@ export default function Footer() {
             />
           </Link>
           <p
-            className="mt-4 max-w-sm font-body text-sm leading-7 text-modura-gray-600 sm:mt-5"
+            className="mt-4 max-w-sm font-body text-sm leading-7 text-MVNL-gray-600 sm:mt-5"
           >
             Delivering innovative and reliable
             engineering solutions through advanced
@@ -186,20 +186,20 @@ export default function Footer() {
           </div>
         </div>
         <div
-          className="footer-item min-w-0 border-modura-border pl-0 sm:border-l sm:pl-6 lg:col-span-3 lg:pl-6 xl:pl-8"
+          className="footer-item min-w-0 border-MVNL-border pl-0 sm:border-l sm:pl-6 lg:col-span-3 lg:pl-6 xl:pl-8"
         >
           <h3 className="font-heading text-xl font-bold">
             SERVICES
           </h3>
           <div className="footer-title-line" />
           <ul
-            className="space-y-3 font-body text-sm text-modura-gray-600 lg:space-y-4"
+            className="space-y-3 font-body text-sm text-MVNL-gray-600 lg:space-y-4"
           >
             {services.slice(0,6).map((service) => (
             <li key={service.id}>
               <Link
                 href={`/servicedetail/${encodeURIComponent(service.slug)}`}
-                className="footer-link inline-block break-words transition-colors duration-300 hover:text-modura-secondary"
+                className="footer-link inline-block break-words transition-colors duration-300 hover:text-MVNL-secondary"
               >
                 {service.title}
               </Link>
@@ -208,20 +208,20 @@ export default function Footer() {
           </ul>
         </div>
         <div
-          className="footer-item min-w-0 border-modura-border pl-0 sm:border-l sm:pl-6 lg:col-span-2 lg:pl-6 xl:pl-8"
+          className="footer-item min-w-0 border-MVNL-border pl-0 sm:border-l sm:pl-6 lg:col-span-2 lg:pl-6 xl:pl-8"
         >
           <h3 className="font-heading text-xl font-bold">
             COMPANY
           </h3>
           <div className="footer-title-line" />
           <ul
-            className="space-y-3 font-body text-sm text-modura-gray-600 lg:space-y-4"
+            className="space-y-3 font-body text-sm text-MVNL-gray-600 lg:space-y-4"
           >
             {companyLinks.map((item) => (
               <li key={item.title}>
                 <Link
                   href={item.href}
-                  className="footer-link inline-block transition-colors duration-300 hover:text-modura-secondary"
+                  className="footer-link inline-block transition-colors duration-300 hover:text-MVNL-secondary"
                 >
                   {item.title}
                 </Link>
@@ -230,18 +230,18 @@ export default function Footer() {
           </ul>
         </div>
         <div
-          className="footer-item min-w-0 border-modura-border pl-0 sm:border-l sm:pl-6 lg:col-span-3 lg:pl-6 xl:pl-8"
+          className="footer-item min-w-0 border-MVNL-border pl-0 sm:border-l sm:pl-6 lg:col-span-3 lg:pl-6 xl:pl-8"
         >
           <h3 className="font-heading text-xl font-bold">
             CONTACT
           </h3>
           <div className="footer-title-line" />
           <div
-            className="space-y-5 font-body text-sm text-modura-gray-600"
+            className="space-y-5 font-body text-sm text-MVNL-gray-600"
           >
             <a
               href="mailto:info@mvnlengineering.in"
-              className="flex min-w-0 items-start gap-3 transition-colors duration-300 hover:text-modura-secondary"
+              className="flex min-w-0 items-start gap-3 transition-colors duration-300 hover:text-MVNL-secondary"
             >
               <span className="contact-icon shrink-0">
                 <Mail size={16} />
@@ -252,7 +252,7 @@ export default function Footer() {
             </a>
             <a
               href="tel:+919879860886"
-              className="flex min-w-0 items-center gap-3 transition-colors duration-300 hover:text-modura-secondary"
+              className="flex min-w-0 items-center gap-3 transition-colors duration-300 hover:text-MVNL-secondary"
             >
               <span className="contact-icon shrink-0">
                 <Phone size={16} />
@@ -279,13 +279,13 @@ export default function Footer() {
         </div>
       </div>
       <div
-        className="relative z-10 border-t border-modura-border"
+        className="relative z-10 border-t border-MVNL-border"
       >
         <div
           className="mx-auto flex w-full max-w-full items-center justify-center px-4 py-5 text-center md:px-6 lg:px-10 2xl:px-16"
         >
           <p
-            className="font-body text-xs leading-6 text-modura-gray-600 sm:text-sm"
+            className="font-body text-xs leading-6 text-MVNL-gray-600 sm:text-sm"
           >
             © {new Date().getFullYear()} MVNL Engineering.
             All Rights Reserved.

@@ -7,42 +7,42 @@
   ======================================== */
 
 
-  --modura-primary: #111111;
-  --modura-primary-light: #2b2b2b;
-  --modura-primary-dark: #000000;
+  --MVNL-primary: #111111;
+  --MVNL-primary-light: #2b2b2b;
+  --MVNL-primary-dark: #000000;
 
 
-  --modura-secondary: #f58220;
-  --modura-secondary-light: #ffb300;
-  --modura-secondary-dark: #d95f00;
+  --MVNL-secondary: #f58220;
+  --MVNL-secondary-light: #ffb300;
+  --MVNL-secondary-dark: #d95f00;
 
 
   /* Base */
 
-  --modura-white: #ffffff;
-  --modura-black: #0a0a0a;
+  --MVNL-white: #ffffff;
+  --MVNL-black: #0a0a0a;
 
 
   /* Background */
 
-  --modura-off-white: #fafafa;
-  --modura-light: #f3f3f3;
+  --MVNL-off-white: #fafafa;
+  --MVNL-light: #f3f3f3;
 
 
   /* Gray scale */
 
-  --modura-gray-100: #f5f5f5;
-  --modura-gray-200: #e8e8e8;
-  --modura-gray-300: #d1d1d1;
-  --modura-gray-400: #a3a3a3;
-  --modura-gray-500: #737373;
-  --modura-gray-600: #525252;
-  --modura-gray-700: #262626;
+  --MVNL-gray-100: #f5f5f5;
+  --MVNL-gray-200: #e8e8e8;
+  --MVNL-gray-300: #d1d1d1;
+  --MVNL-gray-400: #a3a3a3;
+  --MVNL-gray-500: #737373;
+  --MVNL-gray-600: #525252;
+  --MVNL-gray-700: #262626;
 
 
   /* Borders */
 
-  --modura-border: #dddddd;
+  --MVNL-border: #dddddd;
 
 
   /* Fonts */
@@ -55,37 +55,37 @@
 @theme inline {
   /* Primary */
 
-  --color-modura-primary: var(--modura-primary);
-  --color-modura-primary-light: var(--modura-primary-light);
-  --color-modura-primary-dark: var(--modura-primary-dark);
+  --color-MVNL-primary: var(--MVNL-primary);
+  --color-MVNL-primary-light: var(--MVNL-primary-light);
+  --color-MVNL-primary-dark: var(--MVNL-primary-dark);
 
   /* Secondary */
 
-  --color-modura-secondary: var(--modura-secondary);
-  --color-modura-secondary-light: var(--modura-secondary-light);
-  --color-modura-secondary-dark: var(--modura-secondary-dark);
+  --color-MVNL-secondary: var(--MVNL-secondary);
+  --color-MVNL-secondary-light: var(--MVNL-secondary-light);
+  --color-MVNL-secondary-dark: var(--MVNL-secondary-dark);
 
   /* Base */
 
-  --color-modura-white: var(--modura-white);
-  --color-modura-black: var(--modura-black);
+  --color-MVNL-white: var(--MVNL-white);
+  --color-MVNL-black: var(--MVNL-black);
 
   /* Background */
 
-  --color-modura-off-white: var(--modura-off-white);
-  --color-modura-light: var(--modura-light);
+  --color-MVNL-off-white: var(--MVNL-off-white);
+  --color-MVNL-light: var(--MVNL-light);
 
   /* Gray */
 
-  --color-modura-gray-100: var(--modura-gray-100);
-  --color-modura-gray-200: var(--modura-gray-200);
-  --color-modura-gray-300: var(--modura-gray-300);
-  --color-modura-gray-400: var(--modura-gray-400);
-  --color-modura-gray-500: var(--modura-gray-500);
-  --color-modura-gray-600: var(--modura-gray-600);
-  --color-modura-gray-700: var(--modura-gray-700);
+  --color-MVNL-gray-100: var(--MVNL-gray-100);
+  --color-MVNL-gray-200: var(--MVNL-gray-200);
+  --color-MVNL-gray-300: var(--MVNL-gray-300);
+  --color-MVNL-gray-400: var(--MVNL-gray-400);
+  --color-MVNL-gray-500: var(--MVNL-gray-500);
+  --color-MVNL-gray-600: var(--MVNL-gray-600);
+  --color-MVNL-gray-700: var(--MVNL-gray-700);
 
-  --color-modura-border: var(--modura-border);
+  --color-MVNL-border: var(--MVNL-border);
 
   /* Fonts */
 
@@ -103,8 +103,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--modura-white);
-  color: var(--modura-black);
+  background: var(--MVNL-white);
+  color: var(--MVNL-black);
   font-family: var(--font-body), sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -825,7 +825,7 @@ clip-path:polygon(
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  color: var(--modura-gray-600);
+  color: var(--MVNL-gray-600);
   overflow-wrap: break-word;
   word-break: normal;
 }
@@ -838,7 +838,7 @@ clip-path:polygon(
   font-family: var(--font-body);
   font-size: 20px;
   line-height: 1.8;
-  color: var(--modura-primary);
+  color: var(--MVNL-primary);
 }
 
 /* PARAGRAPHS */
@@ -863,7 +863,7 @@ clip-path:polygon(
   line-height: 1.05;
   font-weight: 700;
   letter-spacing: -0.045em;
-  color: var(--modura-primary);
+  color: var(--MVNL-primary);
   overflow-wrap: anywhere;
 }
 
@@ -875,7 +875,7 @@ clip-path:polygon(
   font-size: 27px;
   line-height: 1.2;
   font-weight: 700;
-  color: var(--modura-primary);
+  color: var(--MVNL-primary);
   overflow-wrap: anywhere;
 }
 
@@ -883,11 +883,11 @@ clip-path:polygon(
 
 .service-content strong {
   font-weight: 700;
-  color: var(--modura-primary);
+  color: var(--MVNL-primary);
 }
 
 .service-content span {
-  color: var(--modura-secondary);
+  color: var(--MVNL-secondary);
 }
 
 /* LIST */
@@ -922,7 +922,7 @@ clip-path:polygon(
   top: 25px;
   width: 10px;
   height: 1px;
-  background: var(--modura-secondary);
+  background: var(--MVNL-secondary);
 }
 
 /* CONTENT BANNER */
@@ -936,7 +936,7 @@ clip-path:polygon(
   max-width: 1150px;
   margin: 35px 0;
   padding: 28px 32px;
-  background: var(--modura-primary);
+  background: var(--MVNL-primary);
 }
 
 .service-content .content-banner span {
@@ -944,7 +944,7 @@ clip-path:polygon(
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.3em;
-  color: var(--modura-secondary);
+  color: var(--MVNL-secondary);
 }
 
 .service-content .content-banner strong {
@@ -962,7 +962,7 @@ clip-path:polygon(
   max-width: 1100px;
   margin: 35px 0;
   padding: 30px;
-  border-top: 1px solid var(--modura-secondary);
+  border-top: 1px solid var(--MVNL-secondary);
   border-bottom: 1px solid rgba(89, 106, 121, 0.2);
   background: white;
 }
@@ -982,11 +982,11 @@ clip-path:polygon(
   font-family: var(--font-heading);
   font-size: 25px;
   line-height: 1.5;
-  color: var(--modura-primary);
+  color: var(--MVNL-primary);
 }
 
 .service-content .content-quote strong {
-  color: var(--modura-secondary);
+  color: var(--MVNL-secondary);
 }
 
 /* MEDIA & EMBEDDED CONTENT */

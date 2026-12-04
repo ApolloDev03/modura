@@ -45,26 +45,26 @@ export default function Industries() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden bg-modura-off-white py-5 lg:py-16">
+    <section className="relative overflow-hidden bg-MVNL-off-white py-5 lg:py-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="grid items-center gap-16 lg:grid-cols-[400px_1fr]">
           <div>
-            <div className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-modura-secondary">
-              <DraftingCompass size={20} strokeWidth={1.5} className="text-modura-secondary" />
+            <div className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-MVNL-secondary">
+              <DraftingCompass size={20} strokeWidth={1.5} className="text-MVNL-secondary" />
               <span>OUR EXPERTISE</span>
             </div>
 
-            <h2 className="mt-4 font-heading text-lg font-semibold text-modura-primary lg:text-5xl">
+            <h2 className="mt-4 font-heading text-lg font-semibold text-MVNL-primary lg:text-5xl">
               Industries
-              <span className="block text-modura-secondary">We Serve</span>
+              <span className="block text-MVNL-secondary">We Serve</span>
             </h2>
 
-            <p className="mt-8 max-w-sm font-body leading-7 text-modura-gray-600">
+            <p className="mt-8 max-w-sm font-body leading-7 text-MVNL-gray-600">
               Delivering innovative and sustainable engineering solutions across diverse industries worldwide.
             </p>
 
             <div className="scrollbar-hide relative mt-12 h-[520px] space-y-4 overflow-y-auto pr-4">
-              <div className="absolute bottom-5 left-7 top-5 w-px bg-modura-border" />
+              <div className="absolute bottom-5 left-7 top-5 w-px bg-MVNL-border" />
 
               {industries.map((item, index) => {
                 const Icon = icons[index];
@@ -74,9 +74,9 @@ export default function Industries() {
                     key={index}
                     onClick={() => setActive(index)}
                     whileHover={{ x: 8 }}
-                    className={`relative z-10 flex w-full items-center gap-5 rounded-full px-6 py-5 transition-all duration-500 ${active === index ? "bg-modura-primary text-white shadow-xl" : "text-modura-primary hover:bg-white"}`}
+                    className={`relative z-10 flex w-full items-center gap-5 rounded-full px-6 py-5 transition-all duration-500 ${active === index ? "bg-MVNL-primary text-white shadow-xl" : "text-MVNL-primary hover:bg-white"}`}
                   >
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-full border ${active === index ? "border-[#c49a45] bg-[#c49a45]" : "border-modura-border bg-white"}`}>
+                    <div className={`flex h-12 w-12 items-center justify-center rounded-full border ${active === index ? "border-[#c49a45] bg-[#c49a45]" : "border-MVNL-border bg-white"}`}>
                       <Icon size={22} />
                     </div>
 
@@ -122,7 +122,7 @@ export default function Industries() {
                   className="absolute inset-0"
                 >
                   <Image src={industries[active].image} alt={industries[active].title} fill sizes="370px" className="object-cover" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-modura-primary/90 via-modura-primary/30 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-MVNL-primary/90 via-MVNL-primary/30 to-transparent" />
                 </motion.div>
               </AnimatePresence>
 

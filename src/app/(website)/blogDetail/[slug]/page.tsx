@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { fetchDetailSeo, detailMetadata, detailSchemas } from "@/lib/detailSeo";
+import { fetchDetailSeo, detailMetadata } from "@/lib/detailSeo";
 import BlogClient from "./BlogClient";
 
 export const dynamic = "force-dynamic";
@@ -17,17 +17,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { slug } = await params;
-  const item = await seoData(slug);
-  const schemas = detailSchemas(item);
   return (
     <>
-      {schemas.map((schema, index) => (
-        <script
-          key={`detail-schema-${index}`}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
-        />
-      ))}
       <BlogClient />
     </>
   );

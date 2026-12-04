@@ -12,7 +12,7 @@ import BlogSection from "../../components/BlogSection";
 
 import api from "@/lib/api";
 import { apiUrl } from "./config";
-import { buildPageMetadata, extractJsonLd, getPageSeo } from "@/lib/pageSeo";
+import { buildPageMetadata, getPageSeo } from "@/lib/pageSeo";
 
 
 // Always generate fresh server HTML and metadata.
@@ -52,26 +52,10 @@ export default async function Home() {
     );
   }
 
-  const seoData =
-    seo.status === "fulfilled" ? seo.value : null;
-
-  const jsonLd = extractJsonLd(seoData);
 
   return (
     <>
       {/* SERVER-RENDERED STRUCTURED DATA */}
-      {jsonLd.map((schema, index) => (
-        <script
-          key={`home-schema-${index}`}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(
-              /</g,
-              "\\u003c"
-            ),
-          }}
-        />
-      ))}
 
       <Hero />
 

@@ -20,6 +20,7 @@ export type SeoPageKey =
   | "software-expertise"
   | "portfolio"
   | "career"
+  | "inquiry"
   | "blog";
 
 type SeoData = {
@@ -47,6 +48,7 @@ const PAGE_PATHS: Record<SeoPageKey, string> = {
   "software-expertise": "/softwareexpertise",
   portfolio: "/portfolio",
   career: "/career",
+  inquiry :"inquiry",
   blog: "/blog",
 };
 

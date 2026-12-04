@@ -215,7 +215,7 @@
 //     }
 //   };
 //   return (
-//     <main className="min-h-screen bg-modura-off-white">
+//     <main className="min-h-screen bg-MVNL-off-white">
 //       {toast && (
 //         <div
 //           className="fixed right-5 top-5 z-[9999] w-[calc(100%-40px)] max-w-[420px] animate-[slideIn_.35s_ease-out]"
@@ -247,14 +247,14 @@
 //                     ? "Thank You"
 //                     : "Something Went Wrong"}
 //                 </p>
-//                 <p className="mt-1 font-body text-sm leading-6 text-modura-primary">
+//                 <p className="mt-1 font-body text-sm leading-6 text-MVNL-primary">
 //                   {toast.message}
 //                 </p>
 //               </div>
 //               <button
 //                 type="button"
 //                 onClick={() => setToast(null)}
-//                 className="text-modura-gray-400 transition hover:text-modura-primary"
+//                 className="text-MVNL-gray-400 transition hover:text-MVNL-primary"
 //               >
 //                 <X size={16} />
 //               </button>
@@ -267,20 +267,20 @@
 //       )}
 //       <Breadcrumb title="Contact" />
 //       <section
-//         className="relative overflow-hidden bg-modura-off-white py-14 lg:py-20"
+//         className="relative overflow-hidden bg-MVNL-off-white py-14 lg:py-20"
 //       >
 //         <div className="pointer-events-none absolute inset-0 opacity-40">
 //           <div
-//             className="absolute right-[12%] top-0 h-full w-px bg-modura-primary/5"
+//             className="absolute right-[12%] top-0 h-full w-px bg-MVNL-primary/5"
 //           />
 //           <div
-//             className="absolute right-[30%] top-0 h-full w-px bg-modura-primary/5"
+//             className="absolute right-[30%] top-0 h-full w-px bg-MVNL-primary/5"
 //           />
 //           <div
-//             className="absolute left-0 top-[35%] h-px w-full bg-modura-primary/5"
+//             className="absolute left-0 top-[35%] h-px w-full bg-MVNL-primary/5"
 //           />
 //           <div
-//             className="absolute left-0 top-[70%] h-px w-full bg-modura-primary/5"
+//             className="absolute left-0 top-[70%] h-px w-full bg-MVNL-primary/5"
 //           />
 //         </div>
 //         <div className="relative z-10 mx-auto w-full max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
@@ -288,20 +288,20 @@
 //             className="overflow-hidden bg-white shadow-[0_25px_80px_rgba(6,19,34,0.10)] lg:grid lg:grid-cols-[minmax(300px,350px)_minmax(0,1fr)]"
 //           >
 //             <aside
-//               className="relative overflow-hidden bg-modura-primary p-8 text-white lg:p-10"
+//               className="relative overflow-hidden bg-MVNL-primary p-8 text-white lg:p-10"
 //             >
 //               <div
 //                 className="absolute -right-24 -top-24 h-64 w-64 rounded-full border border-white/10"
 //               />
 //               <div
-//                 className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full border border-modura-secondary/20"
+//                 className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full border border-MVNL-secondary/20"
 //               />
 //               <div className="relative z-10">
 //                 <div className="mb-8">
 //                   <div className="flex items-center gap-3">
-//                     <span className="h-px w-8 bg-modura-secondary" />
+//                     <span className="h-px w-8 bg-MVNL-secondary" />
 //                     <span
-//                       className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                       className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //                     >
 //                       Contact Information
 //                     </span>
@@ -310,7 +310,7 @@
 //                     className="mt-5 font-heading text-4xl font-semibold uppercase leading-[0.9]"
 //                   >
 //                     Talk To
-//                     <span className="block text-modura-secondary">
+//                     <span className="block text-MVNL-secondary">
 //                       Our Team
 //                     </span>
 //                   </h2>
@@ -368,7 +368,7 @@
 //                   last
 //                 />
 //                 <div className="mt-7 border-t border-white/10 pt-6">
-//                   <p className="mb-4 font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary">
+//                   <p className="mb-4 font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary">
 //                     Connect With Us
 //                   </p>
 //                   <div className="flex flex-wrap items-center gap-3">
@@ -377,7 +377,7 @@
 //                       target="_blank"
 //                       rel="noopener noreferrer"
 //                       aria-label="MVNL Engineering on LinkedIn"
-//                       className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-modura-secondary hover:bg-modura-secondary"
+//                       className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-MVNL-secondary hover:bg-MVNL-secondary"
 //                     >
 //                       <LiaLinkedin size={22} />
 //                     </a>
@@ -386,7 +386,7 @@
 //                       target="_blank"
 //                       rel="noopener noreferrer"
 //                       aria-label="MVNL Engineering on Facebook"
-//                       className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-modura-secondary hover:bg-modura-secondary"
+//                       className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-MVNL-secondary hover:bg-MVNL-secondary"
 //                     >
 //                       <FaFacebookF size={17} />
 //                     </a>
@@ -407,7 +407,7 @@
 //               <div className="mb-10">
 //                 <div className="flex items-center gap-3">
 //                   <span
-//                     className="flex h-10 w-10 items-center justify-center bg-modura-secondary text-modura-primary"
+//                     className="flex h-10 w-10 items-center justify-center bg-MVNL-secondary text-MVNL-primary"
 //                   >
 //                     <Send
 //                       size={17}
@@ -416,19 +416,19 @@
 //                   </span>
 //                   <div>
 //                     <span
-//                       className="font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary"
+//                       className="font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary"
 //                     >
 //                       Project Inquiry
 //                     </span>
 //                     <h3
-//                       className="mt-1 font-heading text-3xl font-semibold uppercase text-modura-primary"
+//                       className="mt-1 font-heading text-3xl font-semibold uppercase text-MVNL-primary"
 //                     >
 //                       Start A Conversation
 //                     </h3>
 //                   </div>
 //                 </div>
 //                 <p
-//                   className="mt-5 max-w-2xl font-body text-sm leading-7 text-modura-gray-500"
+//                   className="mt-5 max-w-2xl font-body text-sm leading-7 text-MVNL-gray-500"
 //                 >
 //                   Share your project requirements with
 //                   us. All fields are required so our team
@@ -493,15 +493,15 @@
 //                 />
 //                 <div>
 //                   <label
-//                     className="mb-2 flex items-center justify-between font-body text-xs font-semibold uppercase tracking-[1px] text-modura-gray-600"
+//                     className="mb-2 flex items-center justify-between font-body text-xs font-semibold uppercase tracking-[1px] text-MVNL-gray-600"
 //                   >
 //                     <span>
 //                       Project Details
-//                       <span className="ml-1 text-modura-secondary">
+//                       <span className="ml-1 text-MVNL-secondary">
 //                         *
 //                       </span>
 //                     </span>
-//                     <span className="text-[9px] font-normal tracking-[1px] text-modura-gray-400">
+//                     <span className="text-[9px] font-normal tracking-[1px] text-MVNL-gray-400">
 //                       {formData.projectDetails.length} / 2000
 //                     </span>
 //                   </label>
@@ -513,7 +513,7 @@
 //                     value={formData.projectDetails}
 //                     onChange={handleChange}
 //                     placeholder="Please describe your project, requirements or scope of work..."
-//                     className={`w-full resize-none border bg-modura-off-white p-5 font-body text-sm leading-7 text-modura-primary outline-none transition-all placeholder:text-modura-gray-400 focus:bg-white ${ errors.projectDetails ? "border-red-400" : "border-modura-gray-200 focus:border-modura-secondary" }`}
+//                     className={`w-full resize-none border bg-MVNL-off-white p-5 font-body text-sm leading-7 text-MVNL-primary outline-none transition-all placeholder:text-MVNL-gray-400 focus:bg-white ${ errors.projectDetails ? "border-red-400" : "border-MVNL-gray-200 focus:border-MVNL-secondary" }`}
 //                   />
 //                   {errors.projectDetails && (
 //                     <p className="mt-2 font-body text-xs text-red-500">
@@ -522,18 +522,18 @@
 //                   )}
 //                 </div>
 //                 <div
-//                   className="flex flex-col gap-5 border-t border-modura-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between"
+//                   className="flex flex-col gap-5 border-t border-MVNL-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between"
 //                 >
 //                   <button
 //                     type="button"
 //                     onClick={() =>
 //                       setCaptcha((prev) => !prev)
 //                     }
-//                     className="flex min-h-[64px] w-full items-center justify-between border border-modura-gray-200 bg-modura-off-white px-4 py-3 text-left outline-none transition-all hover:border-modura-secondary sm:w-[310px]"
+//                     className="flex min-h-[64px] w-full items-center justify-between border border-MVNL-gray-200 bg-MVNL-off-white px-4 py-3 text-left outline-none transition-all hover:border-MVNL-secondary sm:w-[310px]"
 //                   >
 //                     <div className="flex items-center gap-3">
 //                       <span
-//                         className={`flex h-7 w-7 shrink-0 items-center justify-center border transition-all duration-300 ${ captcha ? "border-modura-secondary bg-modura-secondary" : "border-modura-gray-300 bg-white" }`}
+//                         className={`flex h-7 w-7 shrink-0 items-center justify-center border transition-all duration-300 ${ captcha ? "border-MVNL-secondary bg-MVNL-secondary" : "border-MVNL-gray-300 bg-white" }`}
 //                       >
 //                         {captcha && (
 //                           <Check
@@ -544,26 +544,26 @@
 //                         )}
 //                       </span>
 //                       <span
-//                         className="font-body text-xs font-medium text-modura-primary"
+//                         className="font-body text-xs font-medium text-MVNL-primary"
 //                       >
 //                         I'm not a robot
 //                       </span>
 //                     </div>
 //                     <div className="flex flex-col items-center">
 //                       <div
-//                         className="flex h-7 w-7 items-center justify-center border border-modura-gray-200 bg-white"
+//                         className="flex h-7 w-7 items-center justify-center border border-MVNL-gray-200 bg-white"
 //                       >
 //                         <Check
 //                           size={13}
 //                           className={
 //                             captcha
-//                               ? "text-modura-secondary"
-//                               : "text-modura-gray-300"
+//                               ? "text-MVNL-secondary"
+//                               : "text-MVNL-gray-300"
 //                           }
 //                         />
 //                       </div>
 //                       <span
-//                         className="mt-1 font-body text-[7px] uppercase tracking-[1px] text-modura-gray-400"
+//                         className="mt-1 font-body text-[7px] uppercase tracking-[1px] text-MVNL-gray-400"
 //                       >
 //                         CAPTCHA
 //                       </span>
@@ -572,11 +572,11 @@
 //                   <button
 //                     type="submit"
 //                     disabled={loading}
-//                     className={`group relative flex h-14 w-full items-center justify-between overflow-hidden px-7 font-body text-xs font-bold uppercase tracking-[2.5px] transition-all duration-500 sm:w-[230px] ${ captcha && !loading ? "cursor-pointer bg-modura-primary text-white hover:bg-modura-secondary" : "cursor-not-allowed bg-modura-gray-200 text-modura-gray-400" }`}
+//                     className={`group relative flex h-14 w-full items-center justify-between overflow-hidden px-7 font-body text-xs font-bold uppercase tracking-[2.5px] transition-all duration-500 sm:w-[230px] ${ captcha && !loading ? "cursor-pointer bg-MVNL-primary text-white hover:bg-MVNL-secondary" : "cursor-not-allowed bg-MVNL-gray-200 text-MVNL-gray-400" }`}
 //                   >
 //                     {captcha && !loading && (
 //                       <span
-//                         className="absolute inset-0 translate-x-[-100%] bg-modura-secondary transition-transform duration-500 group-hover:translate-x-0"
+//                         className="absolute inset-0 translate-x-[-100%] bg-MVNL-secondary transition-transform duration-500 group-hover:translate-x-0"
 //                       />
 //                     )}
 //                     <span className="relative z-10">
@@ -587,7 +587,7 @@
 //                           : "Send Inquiry"}
 //                     </span>
 //                     <span
-//                       className={`relative z-10 flex h-9 w-9 items-center justify-center transition-all duration-500 ${ captcha && !loading ? "bg-modura-secondary text-modura-primary group-hover:bg-modura-primary group-hover:text-white" : "bg-modura-gray-300 text-modura-gray-400" }`}
+//                       className={`relative z-10 flex h-9 w-9 items-center justify-center transition-all duration-500 ${ captcha && !loading ? "bg-MVNL-secondary text-MVNL-primary group-hover:bg-MVNL-primary group-hover:text-white" : "bg-MVNL-gray-300 text-MVNL-gray-400" }`}
 //                     >
 //                       <ArrowRight
 //                         size={17}
@@ -601,7 +601,7 @@
 //           </div>
 //         </div>
 //       </section>
-//       <section className="relative bg-modura-primary">
+//       <section className="relative bg-MVNL-primary">
 //         <div className="grid lg:grid-cols-[1.5fr_.7fr]">
 //           <div
 //             className="relative h-[400px] overflow-hidden lg:h-[500px]"
@@ -614,7 +614,7 @@
 //               referrerPolicy="no-referrer-when-downgrade"
 //             />
 //             <div
-//               className="pointer-events-none absolute inset-0 bg-modura-primary/5"
+//               className="pointer-events-none absolute inset-0 bg-MVNL-primary/5"
 //             />
 //           </div>
 //           <div
@@ -625,7 +625,7 @@
 //             />
 //             <div className="relative z-10">
 //               <span
-//                 className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+//                 className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
 //               >
 //                 Our Location
 //               </span>
@@ -633,14 +633,14 @@
 //                 className="mt-5 font-heading text-5xl font-semibold uppercase leading-[0.85] sm:text-6xl"
 //               >
 //                 Ahmedabad
-//                 <span className="mt-2 block text-modura-secondary">
+//                 <span className="mt-2 block text-MVNL-secondary">
 //                   India
 //                 </span>
 //               </h2>
 //               <div className="my-7 h-px w-full bg-white/10" />
 //               <div className="flex items-start gap-4">
 //                 <div
-//                   className="flex h-12 w-12 shrink-0 items-center justify-center bg-modura-secondary text-modura-primary"
+//                   className="flex h-12 w-12 shrink-0 items-center justify-center bg-MVNL-secondary text-MVNL-primary"
 //                 >
 //                   <MapPin size={21} />
 //                 </div>
@@ -679,14 +679,14 @@
 //       className={`relative flex gap-4 py-5 ${ !last ? "border-b border-white/10" : "" }`}
 //     >
 //       <div
-//         className="flex h-11 w-11 shrink-0 items-center justify-center border border-modura-secondary/50 text-modura-secondary"
+//         className="flex h-11 w-11 shrink-0 items-center justify-center border border-MVNL-secondary/50 text-MVNL-secondary"
 //       >
 //         {icon}
 //       </div>
 //       <div className="min-w-0">
 //         <div className="mb-1 flex items-center gap-2">
 //           <span
-//             className="font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-secondary"
+//             className="font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-secondary"
 //           >
 //             {label}
 //           </span>
@@ -729,11 +729,11 @@
 //   return (
 //     <div>
 //       <label
-//         className="mb-2 block font-body text-xs font-semibold uppercase tracking-[1px] text-modura-gray-600"
+//         className="mb-2 block font-body text-xs font-semibold uppercase tracking-[1px] text-MVNL-gray-600"
 //       >
 //         {label}
 //         {required && (
-//           <span className="ml-1 text-modura-secondary">
+//           <span className="ml-1 text-MVNL-secondary">
 //             *
 //           </span>
 //         )}
@@ -745,7 +745,7 @@
 //         value={value}
 //         onChange={onChange}
 //         required={required}
-//         className={`h-14 w-full border bg-modura-off-white px-5 font-body text-sm text-modura-primary outline-none transition-all placeholder:text-modura-gray-400 focus:bg-white ${ error ? "border-red-400 focus:border-red-500" : "border-modura-gray-200 focus:border-modura-secondary" }`}
+//         className={`h-14 w-full border bg-MVNL-off-white px-5 font-body text-sm text-MVNL-primary outline-none transition-all placeholder:text-MVNL-gray-400 focus:bg-white ${ error ? "border-red-400 focus:border-red-500" : "border-MVNL-gray-200 focus:border-MVNL-secondary" }`}
 //       />
 //       {error && (
 //         <p className="mt-2 font-body text-xs text-red-500">
@@ -983,7 +983,7 @@ export default function ContactClient() {
     }
   };
   return (
-    <main className="min-h-screen bg-modura-off-white">
+    <main className="min-h-screen bg-MVNL-off-white">
       {toast && (
         <div
           className="fixed right-5 top-5 z-[9999] w-[calc(100%-40px)] max-w-[420px] animate-[slideIn_.35s_ease-out]"
@@ -1015,14 +1015,14 @@ export default function ContactClient() {
                     ? "Thank You"
                     : "Something Went Wrong"}
                 </p>
-                <p className="mt-1 font-body text-sm leading-6 text-modura-primary">
+                <p className="mt-1 font-body text-sm leading-6 text-MVNL-primary">
                   {toast.message}
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setToast(null)}
-                className="text-modura-gray-400 transition hover:text-modura-primary"
+                className="text-MVNL-gray-400 transition hover:text-MVNL-primary"
               >
                 <X size={16} />
               </button>
@@ -1035,20 +1035,20 @@ export default function ContactClient() {
       )}
       <Breadcrumb title="Contact" />
       <section
-        className="relative overflow-hidden bg-modura-off-white py-14 lg:py-20"
+        className="relative overflow-hidden bg-MVNL-off-white py-14 lg:py-20"
       >
         <div className="pointer-events-none absolute inset-0 opacity-40">
           <div
-            className="absolute right-[12%] top-0 h-full w-px bg-modura-primary/5"
+            className="absolute right-[12%] top-0 h-full w-px bg-MVNL-primary/5"
           />
           <div
-            className="absolute right-[30%] top-0 h-full w-px bg-modura-primary/5"
+            className="absolute right-[30%] top-0 h-full w-px bg-MVNL-primary/5"
           />
           <div
-            className="absolute left-0 top-[35%] h-px w-full bg-modura-primary/5"
+            className="absolute left-0 top-[35%] h-px w-full bg-MVNL-primary/5"
           />
           <div
-            className="absolute left-0 top-[70%] h-px w-full bg-modura-primary/5"
+            className="absolute left-0 top-[70%] h-px w-full bg-MVNL-primary/5"
           />
         </div>
         <div className="relative z-10 mx-auto w-full max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
@@ -1056,20 +1056,20 @@ export default function ContactClient() {
             className="overflow-hidden bg-white shadow-[0_25px_80px_rgba(6,19,34,0.10)] lg:grid lg:grid-cols-[minmax(300px,350px)_minmax(0,1fr)]"
           >
             <aside
-              className="relative overflow-hidden bg-modura-primary p-8 text-white lg:p-10"
+              className="relative overflow-hidden bg-MVNL-primary p-8 text-white lg:p-10"
             >
               <div
                 className="absolute -right-24 -top-24 h-64 w-64 rounded-full border border-white/10"
               />
               <div
-                className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full border border-modura-secondary/20"
+                className="absolute -bottom-32 -left-32 h-80 w-80 rounded-full border border-MVNL-secondary/20"
               />
               <div className="relative z-10">
                 <div className="mb-8">
                   <div className="flex items-center gap-3">
-                    <span className="h-px w-8 bg-modura-secondary" />
+                    <span className="h-px w-8 bg-MVNL-secondary" />
                     <span
-                      className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                      className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                     >
                       Contact Information
                     </span>
@@ -1078,7 +1078,7 @@ export default function ContactClient() {
                     className="mt-5 font-heading text-4xl font-semibold uppercase leading-[0.9]"
                   >
                     Talk To
-                    <span className="block text-modura-secondary">
+                    <span className="block text-MVNL-secondary">
                       Our Team
                     </span>
                   </h2>
@@ -1136,7 +1136,7 @@ export default function ContactClient() {
                   last
                 />
                 <div className="mt-7 border-t border-white/10 pt-6">
-                  <p className="mb-4 font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary">
+                  <p className="mb-4 font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary">
                     Connect With Us
                   </p>
                   <div className="flex flex-wrap items-center gap-3">
@@ -1145,7 +1145,7 @@ export default function ContactClient() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="MVNL Engineering on LinkedIn"
-                      className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-modura-secondary hover:bg-modura-secondary"
+                      className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-MVNL-secondary hover:bg-MVNL-secondary"
                     >
                       <LiaLinkedin size={22} />
                     </a>
@@ -1154,7 +1154,7 @@ export default function ContactClient() {
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="MVNL Engineering on Facebook"
-                      className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-modura-secondary hover:bg-modura-secondary"
+                      className="flex h-11 w-11 items-center justify-center border border-white/20 text-white transition-colors hover:border-MVNL-secondary hover:bg-MVNL-secondary"
                     >
                       <FaFacebookF size={17} />
                     </a>
@@ -1175,7 +1175,7 @@ export default function ContactClient() {
               <div className="mb-10">
                 <div className="flex items-center gap-3">
                   <span
-                    className="flex h-10 w-10 items-center justify-center bg-modura-secondary text-modura-primary"
+                    className="flex h-10 w-10 items-center justify-center bg-MVNL-secondary text-MVNL-primary"
                   >
                     <Send
                       size={17}
@@ -1184,19 +1184,19 @@ export default function ContactClient() {
                   </span>
                   <div>
                     <span
-                      className="font-body text-[10px] font-bold uppercase tracking-[3px] text-modura-secondary"
+                      className="font-body text-[10px] font-bold uppercase tracking-[3px] text-MVNL-secondary"
                     >
                       Project Inquiry
                     </span>
                     <h3
-                      className="mt-1 font-heading text-3xl font-semibold uppercase text-modura-primary"
+                      className="mt-1 font-heading text-3xl font-semibold uppercase text-MVNL-primary"
                     >
                       Start A Conversation
                     </h3>
                   </div>
                 </div>
                 <p
-                  className="mt-5 max-w-2xl font-body text-sm leading-7 text-modura-gray-500"
+                  className="mt-5 max-w-2xl font-body text-sm leading-7 text-MVNL-gray-500"
                 >
                   Share your project requirements with
                   us. All fields are required so our team
@@ -1261,15 +1261,15 @@ export default function ContactClient() {
                 />
                 <div>
                   <label
-                    className="mb-2 flex items-center justify-between font-body text-xs font-semibold uppercase tracking-[1px] text-modura-gray-600"
+                    className="mb-2 flex items-center justify-between font-body text-xs font-semibold uppercase tracking-[1px] text-MVNL-gray-600"
                   >
                     <span>
                       Project Details
-                      <span className="ml-1 text-modura-secondary">
+                      <span className="ml-1 text-MVNL-secondary">
                         *
                       </span>
                     </span>
-                    <span className="text-[9px] font-normal tracking-[1px] text-modura-gray-400">
+                    <span className="text-[9px] font-normal tracking-[1px] text-MVNL-gray-400">
                       {formData.projectDetails.length} / 2000
                     </span>
                   </label>
@@ -1281,7 +1281,7 @@ export default function ContactClient() {
                     value={formData.projectDetails}
                     onChange={handleChange}
                     placeholder="Please describe your project, requirements or scope of work..."
-                    className={`w-full resize-none border bg-modura-off-white p-5 font-body text-sm leading-7 text-modura-primary outline-none transition-all placeholder:text-modura-gray-400 focus:bg-white ${ errors.projectDetails ? "border-red-400" : "border-modura-gray-200 focus:border-modura-secondary" }`}
+                    className={`w-full resize-none border bg-MVNL-off-white p-5 font-body text-sm leading-7 text-MVNL-primary outline-none transition-all placeholder:text-MVNL-gray-400 focus:bg-white ${ errors.projectDetails ? "border-red-400" : "border-MVNL-gray-200 focus:border-MVNL-secondary" }`}
                   />
                   {errors.projectDetails && (
                     <p className="mt-2 font-body text-xs text-red-500">
@@ -1290,13 +1290,13 @@ export default function ContactClient() {
                   )}
                 </div>
                 <div
-                  className="flex flex-col gap-5 border-t border-modura-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between"
+                  className="flex flex-col gap-5 border-t border-MVNL-gray-200 pt-6 sm:flex-row sm:items-center sm:justify-between"
                 >
                   <div className="w-full sm:flex-1">                   
                     <div className="flex flex-wrap items-center gap-3">
-                      <div className="flex h-14 shrink-0 items-center justify-center bg-modura-primary px-5 font-heading text-xl font-semibold tracking-[2px] text-white">
+                      <div className="flex h-14 shrink-0 items-center justify-center bg-MVNL-primary px-5 font-heading text-xl font-semibold tracking-[2px] text-white">
                         {captchaNumbers.num1}
-                        <span className="mx-3 text-modura-secondary">+</span>
+                        <span className="mx-3 text-MVNL-secondary">+</span>
                         {captchaNumbers.num2}
                         <span className="ml-3 text-white/70">=</span>
                       </div>
@@ -1311,13 +1311,13 @@ export default function ContactClient() {
                          
                         }}
                         placeholder="Answer"
-                        className="h-14 min-w-0 w-28 flex-1 border bg-modura-off-white px-4 font-body text-sm text-modura-primary outline-none focus:bg-white border-modura-gray-200 focus:border-modura-secondary"
+                        className="h-14 min-w-0 w-28 flex-1 border bg-MVNL-off-white px-4 font-body text-sm text-MVNL-primary outline-none focus:bg-white border-MVNL-gray-200 focus:border-MVNL-secondary"
                       />
                       <button
                         type="button"
                         onClick={refreshCaptcha}
                         aria-label="Refresh CAPTCHA"
-                        className="flex h-14 w-14 shrink-0 items-center justify-center border border-modura-secondary text-modura-secondary transition-colors hover:bg-modura-secondary hover:text-white"
+                        className="flex h-14 w-14 shrink-0 items-center justify-center border border-MVNL-secondary text-MVNL-secondary transition-colors hover:bg-MVNL-secondary hover:text-white"
                       >
                         <RefreshCw size={18} />
                       </button>
@@ -1327,11 +1327,11 @@ export default function ContactClient() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className={`group relative flex h-14 w-full items-center justify-between overflow-hidden px-7 font-body text-xs font-bold uppercase tracking-[2.5px] transition-all duration-500 sm:w-[230px] ${ !loading ? "cursor-pointer bg-modura-primary text-white hover:bg-modura-secondary" : "cursor-not-allowed bg-modura-gray-200 text-modura-gray-400" }`}
+                    className={`group relative flex h-14 w-full items-center justify-between overflow-hidden px-7 font-body text-xs font-bold uppercase tracking-[2.5px] transition-all duration-500 sm:w-[230px] ${ !loading ? "cursor-pointer bg-MVNL-primary text-white hover:bg-MVNL-secondary" : "cursor-not-allowed bg-MVNL-gray-200 text-MVNL-gray-400" }`}
                   >
                     {!loading && (
                       <span
-                        className="absolute inset-0 translate-x-[-100%] bg-modura-secondary transition-transform duration-500 group-hover:translate-x-0"
+                        className="absolute inset-0 translate-x-[-100%] bg-MVNL-secondary transition-transform duration-500 group-hover:translate-x-0"
                       />
                     )}
                     <span className="relative z-10">
@@ -1342,7 +1342,7 @@ export default function ContactClient() {
                           : "Send Inquiry"}
                     </span>
                     <span
-                      className={`relative z-10 flex h-9 w-9 items-center justify-center transition-all duration-500 ${ !loading ? "bg-modura-secondary text-modura-primary group-hover:bg-modura-primary group-hover:text-white" : "bg-modura-gray-300 text-modura-gray-400" }`}
+                      className={`relative z-10 flex h-9 w-9 items-center justify-center transition-all duration-500 ${ !loading ? "bg-MVNL-secondary text-MVNL-primary group-hover:bg-MVNL-primary group-hover:text-white" : "bg-MVNL-gray-300 text-MVNL-gray-400" }`}
                     >
                       <ArrowRight
                         size={17}
@@ -1356,7 +1356,7 @@ export default function ContactClient() {
           </div>
         </div>
       </section>
-      <section className="relative bg-modura-primary">
+      <section className="relative bg-MVNL-primary">
         <div className="grid lg:grid-cols-[1.5fr_.7fr]">
           <div
             className="relative h-[400px] overflow-hidden lg:h-[500px]"
@@ -1369,7 +1369,7 @@ export default function ContactClient() {
               referrerPolicy="no-referrer-when-downgrade"
             />
             <div
-              className="pointer-events-none absolute inset-0 bg-modura-primary/5"
+              className="pointer-events-none absolute inset-0 bg-MVNL-primary/5"
             />
           </div>
           <div
@@ -1380,7 +1380,7 @@ export default function ContactClient() {
             />
             <div className="relative z-10">
               <span
-                className="font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                className="font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
               >
                 Our Location
               </span>
@@ -1388,14 +1388,14 @@ export default function ContactClient() {
                 className="mt-5 font-heading text-5xl font-semibold uppercase leading-[0.85] sm:text-6xl"
               >
                 Ahmedabad
-                <span className="mt-2 block text-modura-secondary">
+                <span className="mt-2 block text-MVNL-secondary">
                   India
                 </span>
               </h2>
               <div className="my-7 h-px w-full bg-white/10" />
               <div className="flex items-start gap-4">
                 <div
-                  className="flex h-12 w-12 shrink-0 items-center justify-center bg-modura-secondary text-modura-primary"
+                  className="flex h-12 w-12 shrink-0 items-center justify-center bg-MVNL-secondary text-MVNL-primary"
                 >
                   <MapPin size={21} />
                 </div>
@@ -1434,14 +1434,14 @@ function ContactItem({
       className={`relative flex gap-4 py-5 ${ !last ? "border-b border-white/10" : "" }`}
     >
       <div
-        className="flex h-11 w-11 shrink-0 items-center justify-center border border-modura-secondary/50 text-modura-secondary"
+        className="flex h-11 w-11 shrink-0 items-center justify-center border border-MVNL-secondary/50 text-MVNL-secondary"
       >
         {icon}
       </div>
       <div className="min-w-0">
         <div className="mb-1 flex items-center gap-2">
           <span
-            className="font-body text-[13px] font-bold uppercase tracking-[2px] text-modura-secondary"
+            className="font-body text-[13px] font-bold uppercase tracking-[2px] text-MVNL-secondary"
           >
             {label}
           </span>
@@ -1484,11 +1484,11 @@ function InputField({
   return (
     <div>
       <label
-        className="mb-2 block font-body text-xs font-semibold uppercase tracking-[1px] text-modura-gray-600"
+        className="mb-2 block font-body text-xs font-semibold uppercase tracking-[1px] text-MVNL-gray-600"
       >
         {label}
         {required && (
-          <span className="ml-1 text-modura-secondary">
+          <span className="ml-1 text-MVNL-secondary">
             *
           </span>
         )}
@@ -1500,7 +1500,7 @@ function InputField({
         value={value}
         onChange={onChange}
         required={required}
-        className={`h-14 w-full border bg-modura-off-white px-5 font-body text-sm text-modura-primary outline-none transition-all placeholder:text-modura-gray-400 focus:bg-white ${ error ? "border-red-400 focus:border-red-500" : "border-modura-gray-200 focus:border-modura-secondary" }`}
+        className={`h-14 w-full border bg-MVNL-off-white px-5 font-body text-sm text-MVNL-primary outline-none transition-all placeholder:text-MVNL-gray-400 focus:bg-white ${ error ? "border-red-400 focus:border-red-500" : "border-MVNL-gray-200 focus:border-MVNL-secondary" }`}
       />
       {error && (
         <p className="mt-2 font-body text-xs text-red-500">

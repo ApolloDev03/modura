@@ -86,27 +86,27 @@ export default function Testimonials({
         <div className="testimonial-content min-w-0">
           {/* LABEL */}
           <div
-            className="flex items-center gap-2.5 font-body text-[10px] font-bold uppercase tracking-[2px] text-modura-secondary sm:gap-3 sm:text-xs sm:tracking-[4px] lg:tracking-[5px]"
+            className="flex items-center gap-2.5 font-body text-[10px] font-bold uppercase tracking-[2px] text-MVNL-secondary sm:gap-3 sm:text-xs sm:tracking-[4px] lg:tracking-[5px]"
           >
             <DraftingCompass
               size={20}
               strokeWidth={1.5}
-              className="shrink-0 text-modura-secondary"
+              className="shrink-0 text-MVNL-secondary"
             />
             <span>Testimonials</span>
           </div>
           {/* HEADING */}
           <h2
-            className="mt-4 max-w-xl break-words font-heading text-[36px] font-semibold leading-[1.05] text-modura-primary min-[400px]:text-[42px] text-lg lg:text-5xl"
+            className="mt-4 max-w-xl break-words font-heading text-[36px] font-semibold leading-[1.05] text-MVNL-primary min-[400px]:text-[42px] text-lg lg:text-5xl"
           >
             Trusted By
-            <span className="ml-2 text-modura-secondary">
+            <span className="ml-2 text-MVNL-secondary">
               Industry Leaders
             </span>
           </h2>
           {/* DESCRIPTION */}
           <p
-            className="mt-5 max-w-md font-body text-sm leading-7 text-modura-gray-600 sm:mt-6 sm:text-base sm:leading-8"
+            className="mt-5 max-w-md font-body text-sm leading-7 text-MVNL-gray-600 sm:mt-6 sm:text-base sm:leading-8"
           >
             Our commitment to precision,
             innovation and quality has helped
@@ -137,18 +137,18 @@ export default function Testimonials({
             {testimonials.map((item) => (
               <SwiperSlide key={item.id} className="!h-auto">
                 <div
-                  className="testimonial-card relative flex h-full min-h-[280px] min-w-0 flex-col overflow-hidden border border-modura-gray-200 bg-modura-off-white p-5 pb-0 sm:min-h-[310px] sm:p-7 sm:pb-0 lg:p-8 lg:pb-0 xl:p-10 xl:pb-0"
+                  className="testimonial-card relative flex h-full min-h-[280px] min-w-0 flex-col overflow-hidden border border-MVNL-gray-200 bg-MVNL-off-white p-5 pb-0 sm:min-h-[310px] sm:p-7 sm:pb-0 lg:p-8 lg:pb-0 xl:p-10 xl:pb-0"
                 >
                   {/* QUOTE */}
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute right-4 top-2 font-heading text-6xl leading-none text-modura-secondary/20 sm:right-7 sm:top-4 sm:text-8xl"
+                    className="pointer-events-none absolute right-4 top-2 font-heading text-6xl leading-none text-MVNL-secondary/20 sm:right-7 sm:top-4 sm:text-8xl"
                   >
                     &ldquo;
                   </div>
                   {/* TESTIMONIAL TEXT */}
                   <p
-                    className="relative z-10 whitespace-normal break-words font-body text-sm leading-7 text-modura-gray-600 sm:text-base sm:leading-8 xl:text-lg"
+                    className="relative z-10 whitespace-normal break-words font-body text-sm leading-7 text-MVNL-gray-600 sm:text-base sm:leading-8 xl:text-lg"
                   >
                     {item.testimonial}
                   </p>
@@ -158,7 +158,7 @@ export default function Testimonials({
                   >
                     {/* CLIENT PHOTO */}
                     <div
-                      className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border-2 border-modura-secondary sm:h-16 sm:w-16"
+                      className="relative h-12 w-12 shrink-0 overflow-hidden rounded-full border-2 border-MVNL-secondary sm:h-16 sm:w-16"
                     >
                       {item.photoUrl || item.photo ? (
                         <Image
@@ -170,7 +170,7 @@ export default function Testimonials({
                           className="object-cover"
                         />
                       ) : (
-                        <div className="flex h-full w-full items-center justify-center bg-modura-primary font-heading text-xl font-semibold text-white">
+                        <div className="flex h-full w-full items-center justify-center bg-MVNL-primary font-heading text-xl font-semibold text-white">
                           {item.clientName?.charAt(0)?.toUpperCase() || "M"}
                         </div>
                       )}
@@ -178,12 +178,12 @@ export default function Testimonials({
                     {/* NAME AND DESIGNATION */}
                     <div className="min-w-0 flex-1">
                       <h4
-                        className="break-words font-heading text-lg font-semibold leading-tight text-modura-primary sm:text-xl xl:text-2xl"
+                        className="break-words font-heading text-lg font-semibold leading-tight text-MVNL-primary sm:text-xl xl:text-2xl"
                       >
                         {item.clientName}
                       </h4>
                       <p
-                        className="mt-1 break-words font-body text-[10px] uppercase leading-5 tracking-[1px] text-modura-secondary sm:text-xs sm:tracking-[2px]"
+                        className="mt-1 break-words font-body text-[10px] uppercase leading-5 tracking-[1px] text-MVNL-secondary sm:text-xs sm:tracking-[2px]"
                       >
                         {item.designation}
                       </p>
@@ -193,7 +193,7 @@ export default function Testimonials({
                   <div className="mt-auto flex justify-end pt-6">
                     {item.company && (
                       <div
-                        className="max-w-full break-words bg-modura-primary px-4 py-3 text-right font-body text-[10px] uppercase leading-5 tracking-[1px] text-white sm:px-6 sm:text-xs sm:tracking-[2px]"
+                        className="max-w-full break-words bg-MVNL-primary px-4 py-3 text-right font-body text-[10px] uppercase leading-5 tracking-[1px] text-white sm:px-6 sm:text-xs sm:tracking-[2px]"
                       >
                         {item.company}
                       </div>

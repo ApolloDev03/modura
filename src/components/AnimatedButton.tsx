@@ -341,7 +341,7 @@ export default function AnimatedButton({
                 items-center
                 overflow-hidden
 
-                bg-modura-primary
+                bg-MVNL-primary
 
                 ${className}
             `}
@@ -361,7 +361,7 @@ export default function AnimatedButton({
                     origin-left
                     scale-x-0
 
-                    bg-modura-secondary-dark
+                    bg-MVNL-secondary-dark
                 "
             />
 
@@ -422,7 +422,7 @@ export default function AnimatedButton({
                         uppercase
                         tracking-[0.09em]
 
-                        text-modura-white
+                        text-MVNL-white
                     "
                 >
                     {title.split("").map((letter, index) => (
@@ -459,7 +459,7 @@ export default function AnimatedButton({
                         uppercase
                         tracking-[0.09em]
 
-                        text-modura-white
+                        text-MVNL-white
                     "
                 >
                     {title.split("").map((letter, index) => (
@@ -504,7 +504,7 @@ export default function AnimatedButton({
                     overflow-hidden
 
                     border-l
-                    border-modura-secondary-dark
+                    border-MVNL-secondary-dark
                 "
             >
                 {/* ORIGINAL ARROW */}
@@ -516,7 +516,7 @@ export default function AnimatedButton({
                         absolute
 
                         text-[17px]
-                        text-modura-white
+                        text-MVNL-white
                     "
                 />
 
@@ -535,7 +535,7 @@ export default function AnimatedButton({
                         opacity-0
 
                         text-[17px]
-                        text-modura-white
+                        text-MVNL-white
                     "
                 />
             </span>
@@ -558,7 +558,7 @@ export default function AnimatedButton({
                     h-[2px]
                     w-[11px]
 
-                    bg-modura-secondary-light
+                    bg-MVNL-secondary-light
                 "
             />
 
@@ -583,7 +583,7 @@ export default function AnimatedButton({
                     origin-bottom
                     scale-y-0
 
-                    bg-modura-secondary-light
+                    bg-MVNL-secondary-light
                 "
             />
         </Link>

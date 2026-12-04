@@ -135,13 +135,13 @@ uppercase
 tracking-[5px]
 text-xs
 font-bold
-text-modura-secondary
+text-MVNL-secondary
 mb-4
 ">
 <DraftingCompass
 size={24}
 className="
-text-modura-secondary
+text-MVNL-secondary
 "
 />
 
@@ -159,7 +159,7 @@ font-heading
 text-lg
 lg:text-5xl
 font-semibold
-text-modura-primary
+text-MVNL-primary
 ">
 
 
@@ -168,7 +168,7 @@ Building Tomorrow
 <br/>
 
 <span className="
-text-modura-secondary
+text-MVNL-secondary
 ">
 
 Through Smart Design
@@ -188,11 +188,11 @@ mt-6
 max-w-xl
 leading-8
 font-body
-text-modura-gray-600
+text-MVNL-gray-600
 ">
 
 
-MODURA Design Group is a multidisciplinary
+MVNL Architectural and Structural Engineering is a multidisciplinary
 architecture and engineering consultancy
 delivering innovative solutions across
 Architecture, BIM, Structural Design and
