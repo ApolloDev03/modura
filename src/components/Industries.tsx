@@ -18,19 +18,23 @@ const industries = [
   { title: "INFRASTRUCTURE", sub: "Building Connections", image: infrastructure },
   { title: "STEEL & METAL", sub: "Industrial Solutions", image: steel },
   { title: "WATER TREATMENT", sub: "Sustainable Resources", image: water },
-  { title: "TRANSPORTATION", sub: "Moving Forward", image: transport },
   { title: "MANUFACTURING", sub: "Advanced Production", image: manufacturing },
 ];
 
 const icons = [Factory, Building2, Settings, Droplets, Truck, Factory];
 
+
 const circleCards = [
+  // 1. Top Center
   { position: "top-5 left-1/2 -translate-x-1/2", index: 0 },
+  // 2. Upper Right
   { position: "top-32 right-5", index: 1 },
+  // 3. Lower Right
+  { position: "bottom-16 right-5", index: 4 },
+  // 4. Lower Left
+  { position: "bottom-16 left-5", index: 3 },
+  // 5. Upper Left
   { position: "top-32 left-5", index: 2 },
-  { position: "bottom-32 left-5", index: 3 },
-  { position: "bottom-32 right-5", index: 4 },
-  { position: "bottom-5 left-1/2 -translate-x-1/2", index: 5 },
 ];
 
 export default function Industries() {

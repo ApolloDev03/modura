@@ -86,11 +86,11 @@ const companyLinks: CompanyLink[] = [
         href: "/company#quality-policy",
         icon: FiFileText,
     },
-    {
-        title: "Certifications",
-        href: "/company#certifications",
-        icon: FiAward,
-    },
+    // {
+    //     title: "Certifications",
+    //     href: "/company#certifications",
+    //     icon: FiAward,
+    // },
     {
         title: "FAQs",
         href: "/company#faqs",

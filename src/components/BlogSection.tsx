@@ -190,7 +190,7 @@ lg:text-5xl
                     blog-image-shape
                     group
                     relative
-                    h-[230px]
+                    h-[180px]
                     overflow-hidden
                   "
                 >
@@ -203,7 +203,7 @@ lg:text-5xl
                     fill
                     sizes="400px"
                     className="
-                      object-cover
+                      object-contain
                       transition-transform
                       duration-700
                       group-hover:scale-110

@@ -15,18 +15,18 @@ import {
   DraftingCompass,
   Plus, CircleHelp,
    Building2,
-    Award,
-  BadgeCheck,
   RefreshCw,
   Target,
   X,
   BriefcaseBusiness,
   Sparkles,
   ArrowRight,
+  Quote,
 } from "lucide-react";
 gsap.registerPlugin(ScrollTrigger);
 import about_building from "../assets/images/about-building.jpeg";
 import blueprint from "../assets/images/blueprint.jpeg";
+import robDirven from "../assets/images/rob-dirven.jpg";
 import { motion } from "framer-motion";
 import img1 from "../assets/images/why-us1.png";
 import img2 from "../assets/images/why-us2.jpeg";
@@ -495,6 +495,9 @@ useEffect(() => {
     </div>
     </div>
     </section>
+
+    <FounderSection />
+
   <section
       ref={sectionRef}
       className="relative overflow-hidden bg-white py-16"
@@ -1107,7 +1110,7 @@ useEffect(() => {
       </div>
     </section>
 
-<section className="bg-MVNL-light py-16">
+{/* <section className="bg-MVNL-light py-16">
   <div className="mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
 
     <div className="text-center">
@@ -1212,7 +1215,7 @@ useEffect(() => {
         ))}
     </div>
   </div>
-</section>
+</section> */}
 
     <section
   id="faqs"
@@ -1426,14 +1429,14 @@ useEffect(() => {
             >
 
               <div
-                className="group relative h-[230px] overflow-hidden blog-image-shape"
+                className="group relative h-[180px] overflow-hidden blog-image-shape"
               >
                 <Image
                   src={blog.imageUrl}
                   alt={blog.title}
                   fill
                   sizes="400px"
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="object-contain transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
 
@@ -1623,5 +1626,190 @@ function TeamGroup({
         ))}
       </div>
     </div>
+  );
+}
+
+
+
+/* ------------------------------------------------------------------ */
+/*  FOUNDER SECTION – About Rob (CEO & Founder)                        */
+/* ------------------------------------------------------------------ */
+
+const founderTraits = [
+  { title: "Market Pulse", text: "A perfect sense of where the market is heading.", icon: Target },
+  { title: "People Management", text: "Leads and builds strong, dependable teams.", icon: Users },
+  { title: "Drive & Passion", text: "The energy behind the enterprise since 2003.", icon: Sparkles },
+  { title: "Diligence", text: "Consistent, careful effort behind every success.", icon: ShieldCheck },
+];
+
+
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  show: (i: number = 0) => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as const },
+  }),
+};
+
+function FounderSection() {
+  return (
+    <section id="founder" className="relative overflow-hidden bg-[#fafafa] py-20 lg:py-24">
+      {/* soft decoration (behind everything) */}
+      <div className="pointer-events-none absolute -left-24 top-20 h-72 w-72 rotate-45 border border-MVNL-secondary/15" />
+      <div className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-MVNL-secondary/[0.06]" />
+
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        {/* ---------- section heading ---------- */}
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.3 }}
+          className="mb-14 text-center"
+        >
+          <div className="flex items-center justify-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary">
+            <span className="h-[2px] w-8 bg-MVNL-secondary" />
+            About Rob
+            <span className="h-[2px] w-8 bg-MVNL-secondary" />
+          </div>
+          <h2 className="mt-4 font-heading text-[clamp(30px,6vw,48px)] font-semibold uppercase leading-[1.05] text-MVNL-primary">
+            Meet Our <span className="text-MVNL-secondary">Founder</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
+          {/* ================= LEFT: PHOTO ================= */}
+          <motion.div
+            initial={{ opacity: 0, x: -40 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-5"
+          >
+            <div className="relative mx-auto max-w-[440px] pb-6 pl-6 lg:max-w-none">
+              {/* orange offset block */}
+              <div className="absolute bottom-0 left-0 h-[75%] w-[75%] rounded-3xl bg-MVNL-secondary" />
+              {/* dot pattern */}
+              <div
+                className="absolute -right-3 -top-3 h-28 w-28"
+                style={{
+                  backgroundImage: "radial-gradient(rgba(0,0,0,0.18) 1.5px, transparent 1.5px)",
+                  backgroundSize: "14px 14px",
+                }}
+              />
+
+              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-MVNL-light shadow-[0_30px_70px_-25px_rgba(0,0,0,0.35)]">
+                <Image
+                  src={robDirven}
+                  alt="Robert Dirven, CEO and Founder"
+                  fill
+                  placeholder="blur"
+                  sizes="(max-width: 1024px) 90vw, 40vw"
+                  className="object-cover object-[50%_30%] transition-transform duration-1000 hover:scale-105"
+                />
+                {/* since badge – inside photo, top right */}
+                <div className="absolute right-4 top-4 rounded-2xl bg-white/95 px-4 py-3 text-center shadow-lg backdrop-blur">
+                  <p className="font-body text-[9px] font-bold uppercase tracking-[3px] text-MVNL-gray-500">Since</p>
+                  <p className="font-heading text-2xl font-semibold leading-none text-MVNL-secondary">2003</p>
+                </div>
+              </div>
+            </div>
+
+            {/* name card – below photo, never overlapping text */}
+            <div className="relative mx-auto mt-6 flex max-w-[440px] items-center gap-4 rounded-2xl border border-MVNL-gray-200 bg-white p-5 lg:max-w-none">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-MVNL-secondary text-white">
+                <BriefcaseBusiness size={22} strokeWidth={1.5} />
+              </span>
+              <div className="min-w-0">
+                <p className="font-heading text-xl font-semibold uppercase leading-none text-MVNL-primary">
+                  Robert Dirven
+                </p>
+                <p className="mt-1.5 font-body text-[11px] font-bold uppercase leading-5 tracking-[1.5px] text-MVNL-secondary">
+                  CEO and Founder
+                </p>
+                <p className="font-body text-[12px] leading-5 text-MVNL-gray-600">
+                  MV Engineering and MVNL Engineering India
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* ================= RIGHT: CONTENT ================= */}
+          <div className="lg:col-span-7">
+            <motion.div
+              custom={0}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.3 }}
+              className="relative rounded-2xl border-l-4 border-MVNL-secondary bg-white p-6 shadow-[0_15px_40px_-25px_rgba(0,0,0,0.25)] sm:p-7"
+            >
+              <Quote size={28} className="text-MVNL-secondary/30" />
+              <p className="mt-2 font-heading text-[clamp(20px,2.4vw,28px)] font-semibold leading-snug text-MVNL-primary">
+                A visionary equipped with outstanding{" "}
+                <span className="text-MVNL-secondary">entrepreneurial capabilities</span>.
+              </p>
+            </motion.div>
+
+            <motion.div
+              custom={1}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+              className="mt-8 space-y-5 font-body text-[15px] leading-8 text-MVNL-gray-600"
+            >
+              <p>
+                <strong className="font-semibold text-MVNL-primary">Robert Dirven</strong> is the CEO and Founder of
+                MV Engineering, which made its inception in 2003 in the Netherlands. The Dutch enterprise has
+                numerous successful railway projects to its credit across Europe and other major regions of the
+                world.
+              </p>
+              <p>
+                Rob and his teams are known for a perfect sense of the market pulse and people management skills.
+                Owing to his drive, passion, and diligence, he has made vital contributions to the success of the
+                enterprise.
+              </p>
+              <p>
+                MV Engineering started its operations in India under its latest venture,{" "}
+                <strong className="font-semibold text-MVNL-primary">MVNL Engineering India LLP</strong>.
+              </p>
+            </motion.div>
+
+            {/* traits 2 x 2 */}
+            <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              {founderTraits.map((t, i) => {
+                const Icon = t.icon;
+                return (
+                  <motion.div
+                    key={t.title}
+                    custom={i}
+                    variants={fadeUp}
+                    initial="hidden"
+                    whileInView="show"
+                    viewport={{ once: true, amount: 0.3 }}
+                    className="group relative flex items-start gap-4 overflow-hidden rounded-2xl border border-MVNL-gray-200 bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-MVNL-secondary hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.2)]"
+                  >
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-MVNL-secondary/10 text-MVNL-secondary transition-colors duration-500 group-hover:bg-MVNL-secondary group-hover:text-white">
+                      <Icon size={20} strokeWidth={1.5} />
+                    </span>
+                    <div>
+                      <h3 className="font-heading text-base font-semibold uppercase leading-tight text-MVNL-primary">
+                        {t.title}
+                      </h3>
+                      <p className="mt-1.5 font-body text-[13px] leading-6 text-MVNL-gray-600">{t.text}</p>
+                    </div>
+                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover:w-full" />
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
   );
 }
