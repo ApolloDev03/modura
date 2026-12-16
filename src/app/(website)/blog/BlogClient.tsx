@@ -163,7 +163,7 @@ export default function BlogSection() {
       <Breadcrumb title="Blog" />
       <section
         ref={sectionRef}
-        className="relative overflow-hidden bg-modura-off-white py-16"
+        className="relative overflow-hidden bg-MVNL-off-white py-16"
       >
         <div
           className="relative z-10 mx-auto max-w-7xl px-6"
@@ -173,27 +173,27 @@ export default function BlogSection() {
           >
             <div>
               <div
-                className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-modura-secondary"
+                className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-MVNL-secondary"
               >
                 <DraftingCompass
                   size={20}
                   strokeWidth={1.5}
-                  className="text-modura-secondary"
+                  className="text-MVNL-secondary"
                 />
                 <span>OUR BLOG</span>
               </div>
               <h2
-                className="mt-4 font-heading text-5xl font-semibold leading-none text-modura-primary lg:text-6xl"
+                className="mt-4 font-heading text-5xl font-semibold leading-none text-MVNL-primary lg:text-6xl"
               >
                 Engineering
-                <span className="ml-2 text-modura-secondary">
+                <span className="ml-2 text-MVNL-secondary">
                   Insights
                 </span>
               </h2>
             </div>
             <div className="lg:flex lg:justify-end">
               <p
-                className="max-w-md border-l-2 border-modura-secondary pl-5 font-body text-sm leading-7 text-modura-gray-600"
+                className="max-w-md border-l-2 border-MVNL-secondary pl-5 font-body text-sm leading-7 text-MVNL-gray-600"
               >
                 Explore our latest engineering insights, industry trends and
                 practical ideas covering BIM, architecture, construction and
@@ -215,14 +215,14 @@ export default function BlogSection() {
           )}
           {!loading && error && (
             <div className="py-16 text-center">
-              <p className="font-body text-modura-gray-600">
+              <p className="font-body text-MVNL-gray-600">
                 {error}
               </p>
             </div>
           )}
           {!loading && !error && blogs.length === 0 && (
             <div className="py-16 text-center">
-              <p className="font-body text-modura-gray-600">
+              <p className="font-body text-MVNL-gray-600">
                 No blogs found.
               </p>
             </div>
@@ -270,25 +270,25 @@ export default function BlogSection() {
                         className="px-8 py-5"
                       >
                         <div
-                          className="mb-2 font-heading text-lg font-bold tracking-wide text-modura-black"
+                          className="mb-2 font-heading text-lg font-bold tracking-wide text-MVNL-black"
                         >
                           {date.day} {date.month} {date.year}
                         </div>
                         <h3
-                          className="font-heading text-[20px] font-semibold leading-tight text-modura-secondary"
+                          className="font-heading text-[20px] font-semibold leading-tight text-MVNL-secondary"
                         >
                           {blog.title}
                         </h3>
                         <p
-                          className="mt-2 font-body text-sm leading-7 text-modura-black"
+                          className="mt-2 font-body text-sm leading-7 text-MVNL-black"
                         >
                           {getShortDescription(blog.description, 85)}
                         </p>
                         <div
-                          className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden border-2 border-modura-secondary bg-modura-white px-7 font-body font-semibold text-modura-primary clip-read-btn transition-all duration-500"
+                          className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden border-2 border-MVNL-secondary bg-MVNL-white px-7 font-body font-semibold text-MVNL-primary clip-read-btn transition-all duration-500"
                         >
                           <span
-                            className="absolute inset-0 translate-y-full bg-modura-secondary transition-transform duration-500 ease-out group-hover:translate-y-0"
+                            className="absolute inset-0 translate-y-full bg-MVNL-secondary transition-transform duration-500 ease-out group-hover:translate-y-0"
                           />
                           <span
                             className="relative z-10 transition-all duration-500 group-hover:tracking-wider"
@@ -296,7 +296,7 @@ export default function BlogSection() {
                             Read More
                           </span>
                           <span
-                            className="relative z-10 flex h-10 w-12 items-center justify-center bg-modura-secondary text-modura-primary clip-arrow-box transition-all duration-500 group-hover:rotate-12 group-hover:translate-x-1 group-hover:bg-modura-primary group-hover:text-white"
+                            className="relative z-10 flex h-10 w-12 items-center justify-center bg-MVNL-secondary text-MVNL-primary clip-arrow-box transition-all duration-500 group-hover:rotate-12 group-hover:translate-x-1 group-hover:bg-MVNL-primary group-hover:text-white"
                           >
                             <ArrowRight
                               size={18}

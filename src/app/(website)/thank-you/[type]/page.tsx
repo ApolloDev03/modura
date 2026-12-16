@@ -41,7 +41,7 @@ export default function ThankYouPage() {
         items-center
         justify-center
         overflow-hidden
-        bg-modura-off-white
+        bg-MVNL-off-white
         px-4
         py-10
         sm:min-h-[calc(100svh-90px)]
@@ -111,7 +111,7 @@ export default function ThankYouPage() {
                 letterSpacing: "-4px",
               }}
               fill="none"
-              stroke="var(--modura-secondary)"
+              stroke="var(--MVNL-secondary)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -156,7 +156,7 @@ export default function ThankYouPage() {
                 letterSpacing: "-3px",
               }}
               fill="none"
-              stroke="var(--modura-secondary)"
+              stroke="var(--MVNL-secondary)"
               strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -197,7 +197,7 @@ export default function ThankYouPage() {
                   635 310
               "
               fill="none"
-              stroke="var(--modura-secondary)"
+              stroke="var(--MVNL-secondary)"
               strokeWidth="2"
               strokeLinecap="round"
               initial={{
@@ -225,7 +225,7 @@ export default function ThankYouPage() {
                   485 325
               "
               fill="none"
-              stroke="var(--modura-primary)"
+              stroke="var(--MVNL-primary)"
               strokeWidth="1"
               strokeLinecap="round"
               initial={{
@@ -270,7 +270,7 @@ export default function ThankYouPage() {
             font-normal
             leading-6
             tracking-[0.01em]
-            text-modura-gray-600
+            text-MVNL-gray-600
             sm:mt-6
             sm:text-[15px]
             sm:leading-7

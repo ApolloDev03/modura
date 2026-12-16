@@ -229,14 +229,14 @@ export default function GetInTouch() {
                     ? "Thank You"
                     : "Something Went Wrong"}
                 </p>
-                <p className="mt-1 font-body text-sm leading-6 text-modura-primary">
+                <p className="mt-1 font-body text-sm leading-6 text-MVNL-primary">
                   {toast.message}
                 </p>
               </div>
               <button
                 type="button"
                 onClick={() => setToast(null)}
-                className="text-modura-gray-400 hover:text-modura-primary"
+                className="text-MVNL-gray-400 hover:text-MVNL-primary"
               >
                 <X size={16} />
               </button>
@@ -250,10 +250,10 @@ export default function GetInTouch() {
   rel="noopener noreferrer"
   aria-label="Chat with MVNL Engineering on WhatsApp"
   title="Chat on WhatsApp"
-  className="group fixed bottom-[105px] right-4 z-[999] block h-[58px] w-[58px] overflow-hidden bg-modura-primary text-white shadow-xl transition-all duration-500 sm:bottom-[112px] sm:right-6 sm:h-[64px] sm:w-[64px] md:hover:w-[245px] clip-whatsapp"
+  className="group fixed bottom-[105px] right-4 z-[999] block h-[58px] w-[58px] overflow-hidden bg-MVNL-primary text-white shadow-xl transition-all duration-500 sm:bottom-[112px] sm:right-6 sm:h-[64px] sm:w-[64px] md:hover:w-[245px] clip-whatsapp"
 >
   <span
-    className="pointer-events-none absolute right-0 top-0 h-[18px] w-[18px] bg-modura-secondary transition-all duration-500 group-hover:h-[4px] group-hover:w-full"
+    className="pointer-events-none absolute right-0 top-0 h-[18px] w-[18px] bg-MVNL-secondary transition-all duration-500 group-hover:h-[4px] group-hover:w-full"
   />
   <span
     className="pointer-events-none absolute inset-[5px] border border-white/15"
@@ -283,7 +283,7 @@ export default function GetInTouch() {
     </span>
     <ArrowUpRight
       size={17}
-      className="text-modura-secondary"
+      className="text-MVNL-secondary"
     />
   </span>
   <span
@@ -297,10 +297,10 @@ export default function GetInTouch() {
         className="fixed right-6 bottom-8 z-[999] group"
       >
         <div
-          className="relative h-[64px] w-[64px] overflow-hidden bg-modura-primary shadow-xl transition-all duration-700 group-hover:w-[210px] cta-blueprint"
+          className="relative h-[64px] w-[64px] overflow-hidden bg-MVNL-primary shadow-xl transition-all duration-700 group-hover:w-[210px] cta-blueprint"
         >
           <div
-            className="absolute right-0 top-0 h-[30px] w-[30px] bg-modura-secondary transition-all duration-700 group-hover:h-[4px] group-hover:w-full"
+            className="absolute right-0 top-0 h-[30px] w-[30px] bg-MVNL-secondary transition-all duration-700 group-hover:h-[4px] group-hover:w-full"
           />
           <div
             className="absolute inset-3 border border-white/10"
@@ -310,7 +310,7 @@ export default function GetInTouch() {
             />
           </div>
           <div
-            className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-modura-secondary text-xl text-modura-secondary transition-all duration-500 group-hover:bg-modura-secondary group-hover:text-white"
+            className="absolute left-3 top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-MVNL-secondary text-xl text-MVNL-secondary transition-all duration-500 group-hover:bg-MVNL-secondary group-hover:text-white"
           >
             +
           </div>
@@ -342,7 +342,7 @@ export default function GetInTouch() {
                 duration: 0.6,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="fixed left-0 top-0 z-[1001] h-screen w-full overflow-y-auto bg-modura-primary text-white shadow-2xl sm:w-[460px] lg:w-[500px] scrollbar-hide clip-form"
+              className="fixed left-0 top-0 z-[1001] h-screen w-full overflow-y-auto bg-MVNL-primary text-white shadow-2xl sm:w-[460px] lg:w-[500px] scrollbar-hide clip-form"
               onClick={(event) =>
                 event.stopPropagation()
               }
@@ -353,7 +353,7 @@ export default function GetInTouch() {
                 <div className="flex items-start justify-between gap-5">
                   <div>
                     <p
-                      className="font-body text-[11px] font-semibold uppercase tracking-[5px] text-modura-secondary"
+                      className="font-body text-[11px] font-semibold uppercase tracking-[5px] text-MVNL-secondary"
                     >
                       START PROJECT
                     </p>
@@ -364,7 +364,7 @@ export default function GetInTouch() {
                       <br />
                       Something
                       <br />
-                      <span className="text-modura-secondary">
+                      <span className="text-MVNL-secondary">
                         Remarkable
                       </span>
                     </h2>
@@ -373,13 +373,13 @@ export default function GetInTouch() {
                     type="button"
                     onClick={() => setOpen(false)}
                     aria-label="Close form"
-                    className="flex h-10 w-10 shrink-0 items-center justify-center border border-white/20 text-white transition-all duration-300 hover:rotate-90 hover:border-modura-secondary hover:bg-modura-secondary"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center border border-white/20 text-white transition-all duration-300 hover:rotate-90 hover:border-MVNL-secondary hover:bg-MVNL-secondary"
                   >
                     <X size={19} />
                   </button>
                 </div>
                 <p
-                  className="mt-6 max-w-[390px] font-body text-sm leading-6 text-modura-gray-400"
+                  className="mt-6 max-w-[390px] font-body text-sm leading-6 text-MVNL-gray-400"
                 >
                   Share your project requirements and our
                   engineering team will get back to you.
@@ -429,16 +429,16 @@ export default function GetInTouch() {
                   />
                   <div>
                     <p
-                      className="mb-2 font-body text-[10px] uppercase tracking-[2px] text-modura-gray-400"
+                      className="mb-2 font-body text-[10px] uppercase tracking-[2px] text-MVNL-gray-400"
                     >
                       PROJECT DETAILS
                     </p>
                     <div
-                      className="flex items-start gap-3 border-b border-white/20 pb-4 transition focus-within:border-modura-secondary"
+                      className="flex items-start gap-3 border-b border-white/20 pb-4 transition focus-within:border-MVNL-secondary"
                     >
                       <MessageSquare
                         size={18}
-                        className="mt-1 shrink-0 text-modura-secondary"
+                        className="mt-1 shrink-0 text-MVNL-secondary"
                       />
                       <textarea
                         name="projectDetails"
@@ -446,7 +446,7 @@ export default function GetInTouch() {
                         onChange={handleChange}
                         placeholder="Tell us about your project"
                         maxLength={1000}
-                        className="h-24 w-full resize-none bg-transparent font-body text-sm text-white outline-none placeholder:text-modura-gray-500"
+                        className="h-24 w-full resize-none bg-transparent font-body text-sm text-white outline-none placeholder:text-MVNL-gray-500"
                       />
                     </div>
                     <div className="mt-1 flex justify-between">
@@ -457,7 +457,7 @@ export default function GetInTouch() {
                       ) : (
                         <span />
                       )}
-                      <span className="font-body text-[9px] text-modura-gray-500">
+                      <span className="font-body text-[9px] text-MVNL-gray-500">
                         {formData.projectDetails.length}/1000
                       </span>
                     </div>
@@ -465,10 +465,10 @@ export default function GetInTouch() {
                   <button
                     type="submit"
                     disabled={loading}
-                    className="group relative mt-2 flex h-[48px] w-[185px] items-center justify-center gap-3 overflow-hidden bg-modura-secondary font-body text-[12px] font-bold tracking-[2px] text-white transition-all duration-300 hover:w-[200px] disabled:cursor-not-allowed disabled:opacity-60"
+                    className="group relative mt-2 flex h-[48px] w-[185px] items-center justify-center gap-3 overflow-hidden bg-MVNL-secondary font-body text-[12px] font-bold tracking-[2px] text-white transition-all duration-300 hover:w-[200px] disabled:cursor-not-allowed disabled:opacity-60"
                   >
                     <span
-                      className="absolute inset-0 translate-x-[-105%] bg-modura-primary transition-transform duration-500 group-hover:translate-x-0"
+                      className="absolute inset-0 translate-x-[-105%] bg-MVNL-primary transition-transform duration-500 group-hover:translate-x-0"
                     />
                     <span className="relative z-10">
                       {loading
@@ -477,7 +477,7 @@ export default function GetInTouch() {
                     </span>
                     {!loading && (
                       <span
-                        className="relative z-10 flex h-7 w-8 items-center justify-center bg-white text-modura-primary transition-all duration-500 group-hover:translate-x-2 group-hover:bg-modura-secondary group-hover:text-white"
+                        className="relative z-10 flex h-7 w-8 items-center justify-center bg-white text-MVNL-primary transition-all duration-500 group-hover:translate-x-2 group-hover:bg-MVNL-secondary group-hover:text-white"
                       >
                         <ArrowRight size={15} />
                       </span>
@@ -516,15 +516,15 @@ function Input({
   return (
     <div>
       <p
-        className="mb-2 font-body text-[10px] uppercase tracking-[2px] text-modura-gray-400"
+        className="mb-2 font-body text-[10px] uppercase tracking-[2px] text-MVNL-gray-400"
       >
         {label}
       </p>
       <div
-        className={`group flex items-center gap-3 border-b pb-4 transition-all duration-300 focus-within:border-modura-secondary ${ error ? "border-red-400" : "border-white/20" }`}
+        className={`group flex items-center gap-3 border-b pb-4 transition-all duration-300 focus-within:border-MVNL-secondary ${ error ? "border-red-400" : "border-white/20" }`}
       >
         <span
-          className="shrink-0 text-modura-gray-400 transition-colors duration-300 group-focus-within:text-modura-secondary"
+          className="shrink-0 text-MVNL-gray-400 transition-colors duration-300 group-focus-within:text-MVNL-secondary"
         >
           {icon}
         </span>
@@ -538,7 +538,7 @@ function Input({
           placeholder={placeholder}
           value={value}
           onChange={onChange}
-          className="w-full bg-transparent font-body text-sm text-white outline-none placeholder:text-modura-gray-500"
+          className="w-full bg-transparent font-body text-sm text-white outline-none placeholder:text-MVNL-gray-500"
         />
       </div>
       {error && (

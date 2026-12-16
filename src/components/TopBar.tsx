@@ -6,7 +6,7 @@ import { FaLinkedinIn, FaInstagram, FaFacebookF } from "react-icons/fa6";
 
 export default function TopBar() {
   return (
-    <div className="relative hidden overflow-hidden bg-modura-primary text-white lg:block">
+    <div className="relative hidden overflow-hidden bg-MVNL-primary text-white lg:block">
       {/* Decorative architecture lines */}
       <div className="pointer-events-none absolute left-0 top-0 h-full w-[260px] opacity-[0.06]">
         <div className="absolute left-10 top-0 h-full w-px bg-white" />
@@ -18,14 +18,14 @@ export default function TopBar() {
         <div className="flex h-[46px] items-center justify-between">
           {/* LEFT */}
           <div className="relative flex h-full items-center">
-            <div className="mr-5 h-[1px] w-8 bg-modura-secondary-light" />
+            <div className="mr-5 h-[1px] w-8 bg-MVNL-secondary-light" />
             <p className="text-[12px] font-medium tracking-[0.07em] text-white/80">
               Architecture
-              <span className="mx-3 text-modura-secondary-light">•</span>
+              <span className="mx-3 text-MVNL-secondary-light">•</span>
               Engineering
-              <span className="mx-3 text-modura-secondary-light">•</span>
+              <span className="mx-3 text-MVNL-secondary-light">•</span>
               Project Management
-              <span className="mx-3 text-modura-secondary-light">•</span>
+              <span className="mx-3 text-MVNL-secondary-light">•</span>
               Valuation
             </p>
           </div>
@@ -34,9 +34,9 @@ export default function TopBar() {
           <div className="flex h-full items-center">
             {/* Contact Area */}
             <div className="relative flex h-full items-center gap-7 bg-[#a57952] pl-16 pr-8 before:absolute before:-left-[28px] before:top-0 before:h-full before:w-[58px] before:-skew-x-[32deg] before:bg-[#a57952]">
-              <a href="mailto:info@moduragroup.in" className="group flex items-center gap-2.5 text-[12px] font-medium text-white/90 transition-colors hover:text-white">
+              <a href="mailto:info@mvnlengineering.in" className="group flex items-center gap-2.5 text-[12px] font-medium text-white/90 transition-colors hover:text-white">
                 <FiMail className="text-[16px]" />
-                <span>info@moduragroup.in</span>
+                <span>info@mvnlengineering.in</span>
               </a>
 
               <span className="h-4 w-px bg-white/25" />
@@ -48,10 +48,10 @@ export default function TopBar() {
             </div>
 
             {/* Social */}
-            <div className="flex h-full items-center gap-1 bg-modura-primary-dark pl-5">
-              <SocialLink href="#" label="LinkedIn"><FaLinkedinIn /></SocialLink>
-              <SocialLink href="#" label="Instagram"><FaInstagram /></SocialLink>
-              <SocialLink href="#" label="Facebook"><FaFacebookF /></SocialLink>
+            <div className="flex h-full items-center gap-1 bg-MVNL-primary-dark pl-5">
+              <SocialLink href="https://www.linkedin.com/company/91120919/admin/dashboard/" label="LinkedIn"><FaLinkedinIn /></SocialLink>
+              <SocialLink href="https://www.instagram.com/mvnlengineering" label="Instagram"><FaInstagram /></SocialLink>
+              <SocialLink href="https://www.facebook.com/mvnlengineering/" label="Facebook"><FaFacebookF /></SocialLink>
             </div>
           </div>
         </div>

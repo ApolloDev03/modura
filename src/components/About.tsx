@@ -1,6 +1,6 @@
 import Image from "next/image";
 import {
-  DraftingCompass,
+    DraftingCompass,
 } from "lucide-react";
 
 import about_building from "../app/(website)/assets/images/about-building.jpeg";
@@ -10,13 +10,13 @@ import AnimatedButton from "./AnimatedButton";
 
 export default function About() {
 
-return (
+    return (
 
-<section className="relative overflow-hidden bg-white py-16">
+        <section className="relative overflow-hidden bg-white py-16">
 
 
 
-<div className="
+            <div className="
 mx-auto
 max-w-7xl
 px-6
@@ -24,7 +24,7 @@ lg:px-10
 ">
 
 
-<div className="
+                <div className="
 grid
 items-center
 gap-12
@@ -35,18 +35,18 @@ lg:grid-cols-2
 
 
 
-{/* LEFT */}
+                    {/* LEFT */}
 
-<div className="
+                    <div className="
 relative
 h-[500px]
 ">
 
 
 
-{/* Main Image */}
+                        {/* Main Image */}
 
-<div className="
+                        <div className="
 absolute
 left-16
 top-0
@@ -57,30 +57,30 @@ clip-main
 ">
 
 
-<Image
+                            <Image
 
-src={about_building}
+                                src={about_building}
 
-alt="building"
+                                alt="building"
 
-fill
+                                fill
 
-className="
+                                className="
 object-cover
 "
 
-/>
+                            />
 
 
-</div>
+                        </div>
 
 
 
 
 
-{/* Blueprint */}
+                        {/* Blueprint */}
 
-<div className="
+                        <div className="
 absolute
 bottom-5
 left-5
@@ -94,40 +94,40 @@ clip-blueprint
 ">
 
 
-<Image
+                            <Image
 
-src={blueprint}
+                                src={blueprint}
 
-alt="blueprint"
+                                alt="blueprint"
 
-fill
+                                fill
 
-className="object-cover"
+                                className="object-cover"
 
-/>
-
-
-</div>
+                            />
 
 
-
-
-
-</div>
+                        </div>
 
 
 
 
 
+                    </div>
 
 
-{/* RIGHT */}
 
 
-<div>
 
 
-<div className="
+
+                    {/* RIGHT */}
+
+
+                    <div>
+
+
+                        <div className="
 flex
 items-center
 gap-3
@@ -135,97 +135,97 @@ uppercase
 tracking-[5px]
 text-xs
 font-bold
-text-modura-secondary
+text-MVNL-secondary
 mb-4
 ">
-<DraftingCompass
-size={24}
-className="
-text-modura-secondary
+                            <DraftingCompass
+                                size={24}
+                                className="
+text-MVNL-secondary
 "
-/>
+                            />
 
-About Us
+                            About Us
 
-</div>
-
-
+                        </div>
 
 
 
-<h2 className="
+
+
+                        <h2 className="
 mt-4
 font-heading
 text-lg
 lg:text-5xl
 font-semibold
-text-modura-primary
+text-MVNL-primary
 ">
 
 
-Building Tomorrow
+                            Building Tomorrow
 
-<br/>
+                            <br />
 
-<span className="
-text-modura-secondary
+                            <span className="
+text-MVNL-secondary
 ">
 
-Through Smart Design
+                                Through Smart Design
 
-</span>
-
-
-</h2>
+                            </span>
 
 
+                        </h2>
 
 
 
 
-<p className="
+
+
+                        <p className="
 mt-6
 max-w-xl
 leading-8
 font-body
-text-modura-gray-600
+text-MVNL-gray-600
 ">
 
 
-MODURA Design Group is a multidisciplinary
-architecture and engineering consultancy
-delivering innovative solutions across
-Architecture, BIM, Structural Design and
-Project Management.
+                            MVNL Architectural and Structural Engineering is a multidisciplinary
+                            architecture and engineering consultancy
+                            delivering innovative solutions across
+                            Architecture, BIM, Structural Design and
+                            Project Management.
 
 
-<br/><br/>
+                            <br /><br />
 
 
-We combine creativity, technology and
-technical expertise to create functional,
-sustainable and future-ready spaces.
+                            We combine creativity, technology and
+                            technical expertise to create functional,
+                            sustainable and future-ready spaces.
 
 
-</p>
+                        </p>
 
-<div
-    className="
+                        <div
+                            className="
         hero-button
         mt-8
         w-fit
     "
->
-    <AnimatedButton
-        href="/about"
-        title="Learn More"
-    />
-</div>
-</div>
-</div>
-</div>
-</section>
+                        >
+                            <AnimatedButton
+                                href="/company#about"
+                                title="Learn More"
+                            />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-)
+    )
 
 }

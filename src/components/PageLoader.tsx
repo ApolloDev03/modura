@@ -48,7 +48,7 @@ export default function PageLoader() {
             duration: 1,
             ease: [0.76, 0, 0.24, 1],
           }}
-          className="fixed inset-0 z-[99999] overflow-hidden bg-modura-primary-dark text-white"
+          className="fixed inset-0 z-[99999] overflow-hidden bg-MVNL-primary-dark text-white"
         >
           <motion.div
             initial={{
@@ -63,7 +63,7 @@ export default function PageLoader() {
               duration: 3,
               ease: "easeOut",
             }}
-            className="pointer-events-none absolute left-1/2 top-[42%] h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-modura-secondary blur-[150px]"
+            className="pointer-events-none absolute left-1/2 top-[42%] h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-MVNL-secondary blur-[150px]"
           />
           <motion.div
             initial={{
@@ -92,7 +92,7 @@ export default function PageLoader() {
                 duration: 1,
                 repeat: Infinity,
               }}
-              className="h-1.5 w-1.5 rounded-full bg-modura-secondary"
+              className="h-1.5 w-1.5 rounded-full bg-MVNL-secondary"
             />
             PROJECT INITIALIZING
           </div>
@@ -115,7 +115,7 @@ export default function PageLoader() {
               </div>
             </div>
             <p
-              className="mt-4 writing-mode font-body text-[7px] uppercase tracking-[3px] text-modura-secondary/60"
+              className="mt-4 writing-mode font-body text-[7px] uppercase tracking-[3px] text-MVNL-secondary/60"
             >
               Elevation
             </p>
@@ -198,7 +198,7 @@ export default function PageLoader() {
               duration: 1.3,
               ease: [0.76, 0, 0.24, 1],
             }}
-            className="absolute bottom-[119px] left-1/2 h-[2px] w-[900px] max-w-[92vw] -translate-x-1/2 origin-center bg-modura-secondary"
+            className="absolute bottom-[119px] left-1/2 h-[2px] w-[900px] max-w-[92vw] -translate-x-1/2 origin-center bg-MVNL-secondary"
           />
           <div
             className="absolute left-1/2 top-[38%] z-40 -translate-x-1/2 -translate-y-1/2 text-center"
@@ -220,16 +220,16 @@ export default function PageLoader() {
               className="relative mx-auto mb-3 h-[58px] w-[125px]"
             >
               <div
-                className="absolute bottom-0 left-[40px] h-[55px] w-[42px] bg-gradient-to-t from-modura-secondary-dark via-modura-secondary to-modura-secondary-light"
+                className="absolute bottom-0 left-[40px] h-[55px] w-[42px] bg-gradient-to-t from-MVNL-secondary-dark via-MVNL-secondary to-MVNL-secondary-light"
               />
               <div
-                className="absolute bottom-0 left-[57px] h-[58px] w-[22px] bg-modura-secondary-light"
+                className="absolute bottom-0 left-[57px] h-[58px] w-[22px] bg-MVNL-secondary-light"
               />
               <div
-                className="absolute bottom-0 right-[17px] h-[40px] w-[28px] bg-gradient-to-t from-modura-secondary-dark to-modura-secondary"
+                className="absolute bottom-0 right-[17px] h-[40px] w-[28px] bg-gradient-to-t from-MVNL-secondary-dark to-MVNL-secondary"
               />
               <div
-                className="absolute bottom-0 left-[15px] h-[27px] w-[25px] bg-modura-secondary-dark"
+                className="absolute bottom-0 left-[15px] h-[27px] w-[25px] bg-MVNL-secondary-dark"
               />
               {[0, 1, 2, 3].map((item) => (
                 <motion.span
@@ -251,7 +251,7 @@ export default function PageLoader() {
                 />
               ))}
               <div
-                className="absolute bottom-0 left-[70px] h-[32px] w-[9px] bg-modura-primary-dark"
+                className="absolute bottom-0 left-[70px] h-[32px] w-[9px] bg-MVNL-primary-dark"
               />
             </motion.div>
             <motion.div
@@ -290,7 +290,7 @@ export default function PageLoader() {
               className="mt-1 flex items-center justify-center gap-3"
             >
               <span
-                className="h-[2px] w-6 bg-modura-secondary"
+                className="h-[2px] w-6 bg-MVNL-secondary"
               />
               <span
                 className="font-body text-[9px] font-semibold uppercase tracking-[0.55em] text-white/90"
@@ -298,7 +298,7 @@ export default function PageLoader() {
                 ENGINEERING
               </span>
               <span
-                className="h-[2px] w-6 bg-modura-secondary"
+                className="h-[2px] w-6 bg-MVNL-secondary"
               />
             </motion.div>
             <motion.p
@@ -337,7 +337,7 @@ export default function PageLoader() {
               repeat: Infinity,
               ease: "linear",
             }}
-            className="pointer-events-none absolute left-0 right-0 top-0 z-[60] h-px bg-gradient-to-r from-transparent via-modura-secondary to-transparent opacity-70"
+            className="pointer-events-none absolute left-0 right-0 top-0 z-[60] h-px bg-gradient-to-r from-transparent via-MVNL-secondary to-transparent opacity-70"
           />
         </motion.div>
       )}
@@ -390,7 +390,7 @@ function LoaderBuilding({
           delay: delay + 0.75,
           duration: 0.5,
         }}
-        className="absolute left-0 right-0 top-0 h-[2px] origin-left bg-modura-secondary"
+        className="absolute left-0 right-0 top-0 h-[2px] origin-left bg-MVNL-secondary"
       />
       <div
         className="absolute bottom-0 left-1/2 top-0 w-px bg-white/[0.05]"
@@ -432,7 +432,7 @@ function LoaderBuilding({
                 index * 0.05,
               duration: 0.22,
             }}
-            className="border border-modura-secondary/20 bg-modura-secondary/[0.08]"
+            className="border border-MVNL-secondary/20 bg-MVNL-secondary/[0.08]"
           />
         ))}
       </div>
@@ -445,7 +445,7 @@ function LoaderBuilding({
             duration: 2,
             repeat: Infinity,
           }}
-          className="absolute inset-0 bg-modura-secondary/[0.08]"
+          className="absolute inset-0 bg-MVNL-secondary/[0.08]"
         />
       )}
     </motion.div>
@@ -483,13 +483,13 @@ function LoaderCrane({
       className="absolute bottom-[210px] z-30 hidden h-[220px] w-[150px] lg:block"
     >
       <div
-        className={`absolute bottom-0 h-full w-[2px] bg-modura-secondary/70 ${reverse ? "right-5" : "left-5"}`}
+        className={`absolute bottom-0 h-full w-[2px] bg-MVNL-secondary/70 ${reverse ? "right-5" : "left-5"}`}
       />
       <div
-        className={`absolute top-0 h-[2px] w-[145px] bg-modura-secondary ${reverse ? "right-5" : "left-5"}`}
+        className={`absolute top-0 h-[2px] w-[145px] bg-MVNL-secondary ${reverse ? "right-5" : "left-5"}`}
       />
       <div
-        className={`absolute top-0 h-[205px] w-px origin-top rotate-[32deg] bg-modura-secondary/35 ${reverse ? "right-5" : "left-5"}`}
+        className={`absolute top-0 h-[205px] w-px origin-top rotate-[32deg] bg-MVNL-secondary/35 ${reverse ? "right-5" : "left-5"}`}
       />
       <motion.div
         animate={{
@@ -505,7 +505,7 @@ function LoaderCrane({
         className="absolute left-1/2 top-0 h-[95px] w-px bg-white/20"
       >
         <div
-          className="absolute bottom-0 -left-3 h-5 w-7 border border-modura-secondary bg-modura-secondary/10"
+          className="absolute bottom-0 -left-3 h-5 w-7 border border-MVNL-secondary bg-MVNL-secondary/10"
         />
       </motion.div>
     </motion.div>

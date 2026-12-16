@@ -15,18 +15,18 @@ import {
   DraftingCompass,
   Plus, CircleHelp,
    Building2,
-    Award,
-  BadgeCheck,
   RefreshCw,
   Target,
   X,
   BriefcaseBusiness,
   Sparkles,
   ArrowRight,
+  Quote,
 } from "lucide-react";
 gsap.registerPlugin(ScrollTrigger);
 import about_building from "../assets/images/about-building.jpeg";
 import blueprint from "../assets/images/blueprint.jpeg";
+import robDirven from "../assets/images/rob-dirven.jpg";
 import { motion } from "framer-motion";
 import img1 from "../assets/images/why-us1.png";
 import img2 from "../assets/images/why-us2.jpeg";
@@ -456,22 +456,22 @@ useEffect(() => {
     </div>
 
     <div>
-    <div className="flex items-center gap-3 uppercase tracking-[5px] text-xs font-bold text-modura-secondary mb-4">
+    <div className="flex items-center gap-3 uppercase tracking-[5px] text-xs font-bold text-MVNL-secondary mb-4">
     <DraftingCompass
     size={24}
-    className="text-modura-secondary"
+    className="text-MVNL-secondary"
     />
     About Us
     </div>
-    <h2 className="mt-4 font-heading text-[clamp(32px,8vw,48px)] lg:text-5xl font-semibold leading-[1.1] text-modura-primary">
+    <h2 className="mt-4 font-heading text-[clamp(32px,8vw,48px)] lg:text-5xl font-semibold leading-[1.1] text-MVNL-primary">
     Building Tomorrow
     <br/>
-    <span className="text-modura-secondary">
+    <span className="text-MVNL-secondary">
     Through Smart Design
     </span>
     </h2>
-    <p className="mt-6 max-w-xl leading-8 font-body text-modura-gray-600">
-    MODURA Design Group is a multidisciplinary
+    <p className="mt-6 max-w-xl leading-8 font-body text-MVNL-gray-600">
+    MVNL Architectural and Structural Engineering is a multidisciplinary
     architecture and engineering consultancy
     delivering innovative solutions across
     Architecture, BIM, Structural Design and
@@ -495,34 +495,37 @@ useEffect(() => {
     </div>
     </div>
     </section>
+
+    <FounderSection />
+
   <section
       ref={sectionRef}
       className="relative overflow-hidden bg-white py-16"
     >
       <div className="pointer-events-none absolute right-0 top-0 h-full w-[35%] opacity-[0.035]">
         <div
-          className="absolute right-[-120px] top-20 h-[400px] w-[400px] rotate-45 border border-modura-primary"
+          className="absolute right-[-120px] top-20 h-[400px] w-[400px] rotate-45 border border-MVNL-primary"
         />
         <div
-          className="absolute right-[-30px] top-48 h-[260px] w-[260px] rotate-45 border border-modura-secondary"
+          className="absolute right-[-30px] top-48 h-[260px] w-[260px] rotate-45 border border-MVNL-secondary"
         />
       </div>
       <div className="relative mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
 
         <div className="mb-14">
           <div
-            className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+            className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
           >
-            <span className="h-[2px] w-12 bg-modura-secondary" />
+            <span className="h-[2px] w-12 bg-MVNL-secondary" />
             <span>
               Our Direction
             </span>
           </div>
           <h2
-            className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold leading-[0.9] text-modura-primary lg:text-5xl"
+            className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold leading-[0.9] text-MVNL-primary lg:text-5xl"
           >
             Vision
-            <span className="text-modura-secondary">
+            <span className="text-MVNL-secondary">
               {" "} & Mission
             </span>
           </h2>
@@ -533,26 +536,26 @@ useEffect(() => {
         >
 
           <div
-            className="vision-mission-item group relative min-h-[390px] overflow-hidden bg-modura-off-white clip-vm-card"
+            className="vision-mission-item group relative min-h-[390px] overflow-hidden bg-MVNL-off-white clip-vm-card"
           >
 
             <span
-              className="pointer-events-none absolute bottom-[-60px] right-[-5px] font-heading text-[250px] font-bold leading-none text-modura-primary/[0.025] transition-all duration-700 group-hover:text-modura-secondary/[0.07]"
+              className="pointer-events-none absolute bottom-[-60px] right-[-5px] font-heading text-[250px] font-bold leading-none text-MVNL-primary/[0.025] transition-all duration-700 group-hover:text-MVNL-secondary/[0.07]"
             >
               V
             </span>
 
             <div
-              className="absolute left-0 top-0 h-full w-1 bg-modura-secondary transition-all duration-500 group-hover:w-2"
+              className="absolute left-0 top-0 h-full w-1 bg-MVNL-secondary transition-all duration-500 group-hover:w-2"
             />
             <div className="relative z-10 flex h-full flex-col justify-between p-8 sm:p-10 lg:p-12">
               <div>
 
                 <div
-                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                 >
                   <span
-                    className="flex h-8 w-8 items-center justify-center bg-modura-primary text-white clip-vm-icon"
+                    className="flex h-8 w-8 items-center justify-center bg-MVNL-primary text-white clip-vm-icon"
                   >
                     <Sparkles size={14} />
                   </span>
@@ -561,17 +564,17 @@ useEffect(() => {
                   </span>
                 </div>
                 <h3
-                  className="mt-7 max-w-md font-heading text-[clamp(28px,7vw,36px)] font-semibold leading-[0.95] text-modura-primary sm:text-"
+                  className="mt-7 max-w-md font-heading text-[clamp(28px,7vw,36px)] font-semibold leading-[0.95] text-MVNL-primary sm:text-"
                 >
                   Engineering
-                  <span className="text-modura-secondary">
+                  <span className="text-MVNL-secondary">
                     {" "}Beyond
                   </span>
                   <br />
                   Boundaries
                 </h3>
                 <p
-                  className="mt-6 max-w-xl font-body text-sm leading-7 text-modura-gray-600"
+                  className="mt-6 max-w-xl font-body text-sm leading-7 text-MVNL-gray-600"
                 >
                   Our vision is to continually push the
                   boundaries of engineering by embracing
@@ -587,16 +590,16 @@ useEffect(() => {
               <div className="mt-8 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <span
-                    className="h-[2px] w-10 bg-modura-secondary transition-all duration-500 group-hover:w-16"
+                    className="h-[2px] w-10 bg-MVNL-secondary transition-all duration-500 group-hover:w-16"
                   />
                   <span
-                    className="font-body text-[9px] uppercase tracking-[3px] text-modura-gray-400"
+                    className="font-body text-[9px] uppercase tracking-[3px] text-MVNL-gray-400"
                   >
                     Direction 01
                   </span>
                 </div>
                 <div
-                  className="flex h-10 w-10 items-center justify-center border border-modura-primary/15 text-modura-primary transition-all duration-500 group-hover:rotate-45 group-hover:border-modura-secondary group-hover:bg-modura-secondary group-hover:text-white clip-vm-arrow"
+                  className="flex h-10 w-10 items-center justify-center border border-MVNL-primary/15 text-MVNL-primary transition-all duration-500 group-hover:rotate-45 group-hover:border-MVNL-secondary group-hover:bg-MVNL-secondary group-hover:text-white clip-vm-arrow"
                 >
                   <ArrowUpRight
                     size={17}
@@ -608,26 +611,26 @@ useEffect(() => {
           </div>
 
           <div
-            className="vision-mission-item group relative min-h-[390px] overflow-hidden bg-modura-primary text-white clip-vm-card-reverse"
+            className="vision-mission-item group relative min-h-[390px] overflow-hidden bg-MVNL-primary text-white clip-vm-card-reverse"
           >
 
             <span
-              className="pointer-events-none absolute bottom-[-60px] right-[-10px] font-heading text-[250px] font-bold leading-none text-white/[0.035] transition-all duration-700 group-hover:text-modura-secondary/[0.09]"
+              className="pointer-events-none absolute bottom-[-60px] right-[-10px] font-heading text-[250px] font-bold leading-none text-white/[0.035] transition-all duration-700 group-hover:text-MVNL-secondary/[0.09]"
             >
               M
             </span>
 
             <div
-              className="absolute right-0 top-0 h-full w-1 bg-modura-secondary transition-all duration-500 group-hover:w-2"
+              className="absolute right-0 top-0 h-full w-1 bg-MVNL-secondary transition-all duration-500 group-hover:w-2"
             />
             <div className="relative z-10 flex h-full flex-col justify-between p-8 sm:p-10 lg:p-12">
               <div>
 
                 <div
-                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                  className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                 >
                   <span
-                    className="flex h-8 w-8 items-center justify-center bg-modura-secondary text-white clip-vm-icon"
+                    className="flex h-8 w-8 items-center justify-center bg-MVNL-secondary text-white clip-vm-icon"
                   >
                     <Sparkles size={14} />
                   </span>
@@ -639,7 +642,7 @@ useEffect(() => {
                   className="mt-7 max-w-md font-heading text-[clamp(28px,7vw,36px)] font-semibold leading-[0.95] text-white"
                 >
                   Creating
-                  <span className="text-modura-secondary">
+                  <span className="text-MVNL-secondary">
                     {" "}Value
                   </span>
                   <br />
@@ -661,7 +664,7 @@ useEffect(() => {
               <div className="mt-8 flex items-center justify-between">
                 <div className="flex items-center gap-3">
                   <span
-                    className="h-[2px] w-10 bg-modura-secondary transition-all duration-500 group-hover:w-16"
+                    className="h-[2px] w-10 bg-MVNL-secondary transition-all duration-500 group-hover:w-16"
                   />
                   <span
                     className="font-body text-[9px] uppercase tracking-[3px] text-white/40"
@@ -670,7 +673,7 @@ useEffect(() => {
                   </span>
                 </div>
                 <div
-                  className="flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-all duration-500 group-hover:rotate-45 group-hover:border-modura-secondary group-hover:bg-modura-secondary clip-vm-arrow"
+                  className="flex h-10 w-10 items-center justify-center border border-white/20 text-white transition-all duration-500 group-hover:rotate-45 group-hover:border-MVNL-secondary group-hover:bg-MVNL-secondary clip-vm-arrow"
                 >
                   <ArrowUpRight
                     size={17}
@@ -694,14 +697,14 @@ useEffect(() => {
       >
 
         <div
-          className="absolute right-[-80px] top-[-100px] h-[480px] w-[480px] rotate-45 border border-modura-gray-200 opacity-40"
+          className="absolute right-[-80px] top-[-100px] h-[480px] w-[480px] rotate-45 border border-MVNL-gray-200 opacity-40"
         />
         <div
-          className="absolute right-[40px] top-[80px] h-[280px] w-[280px] rotate-45 border border-modura-secondary opacity-10"
+          className="absolute right-[40px] top-[80px] h-[280px] w-[280px] rotate-45 border border-MVNL-secondary opacity-10"
         />
 
         <div
-          className="absolute right-[40px] top-0 h-[120px] w-[180px] bg-modura-secondary opacity-[0.08] clip-why-orange"
+          className="absolute right-[40px] top-0 h-[120px] w-[180px] bg-MVNL-secondary opacity-[0.08] clip-why-orange"
         />
       </div>
       <div className="relative mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
@@ -713,29 +716,29 @@ useEffect(() => {
           <div className="lg:col-span-6">
 
             <div
-              className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+              className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
             >
-              <span className="h-[2px] w-10 bg-modura-secondary" />
+              <span className="h-[2px] w-10 bg-MVNL-secondary" />
               <span>
                 Why Us
               </span>
             </div>
 
             <h2
-              className="mt-6 max-w-2xl font-heading text-[clamp(38px,10vw,58px)] font-semibold uppercase leading-[0.82] tracking-tight text-modura-primary sm:text-[75px] lg:text-[84px]"
+              className="mt-6 max-w-2xl font-heading text-[clamp(38px,10vw,58px)] font-semibold uppercase leading-[0.82] tracking-tight text-MVNL-primary sm:text-[75px] lg:text-[84px]"
             >
               Why Choose
               <br />
-              <span className="text-modura-secondary">
+              <span className="text-MVNL-secondary">
                 MVNL
               </span>
               {" "}Engineering?
             </h2>
 
             <div className="mt-7 flex items-center gap-4">
-              <span className="h-[1px] w-14 bg-modura-primary" />
+              <span className="h-[1px] w-14 bg-MVNL-primary" />
               <span
-                className="font-body text-[9px] font-semibold uppercase tracking-[3px] text-modura-gray-400"
+                className="font-body text-[9px] font-semibold uppercase tracking-[3px] text-MVNL-gray-400"
               >
                 Built on expertise • Driven by trust
               </span>
@@ -748,7 +751,7 @@ useEffect(() => {
                 className="mb-6 flex items-center gap-4"
               >
                 <div
-                  className="flex h-12 w-12 shrink-0 items-center justify-center bg-modura-primary text-white clip-why-icon"
+                  className="flex h-12 w-12 shrink-0 items-center justify-center bg-MVNL-primary text-white clip-why-icon"
                 >
                   <DraftingCompass
                     size={22}
@@ -757,19 +760,19 @@ useEffect(() => {
                 </div>
                 <div>
                   <p
-                    className="font-heading text-xl font-semibold uppercase text-modura-primary"
+                    className="font-heading text-xl font-semibold uppercase text-MVNL-primary"
                   >
                     Our Advantage
                   </p>
                   <p
-                    className="font-body text-[12px] uppercase tracking-[3px] text-modura-black"
+                    className="font-body text-[12px] uppercase tracking-[3px] text-MVNL-black"
                   >
                     Engineering Excellence
                   </p>
                 </div>
               </div>
               <p
-                className="font-body text-sm leading-7 text-modura-gray-600 sm:text-[15px]"
+                className="font-body text-sm leading-7 text-MVNL-gray-600 sm:text-[15px]"
               >
                 In a market where price volatility and inflation
                 threaten profit margins, MVNL Engineering stands
@@ -784,10 +787,10 @@ useEffect(() => {
 
               <button
                 type="button"
-                className="group relative mt-7 flex h-12 items-center gap-5 overflow-hidden bg-modura-primary px-6 font-body text-xs font-semibold text-white clip-why-button"
+                className="group relative mt-7 flex h-12 items-center gap-5 overflow-hidden bg-MVNL-primary px-6 font-body text-xs font-semibold text-white clip-why-button"
               >
                 <span
-                  className="absolute inset-0 origin-left scale-x-0 bg-modura-secondary transition-transform duration-500 group-hover:scale-x-100"
+                  className="absolute inset-0 origin-left scale-x-0 bg-MVNL-secondary transition-transform duration-500 group-hover:scale-x-100"
                 />
                 <span className="relative z-10">
                   Get a free consultation
@@ -813,7 +816,7 @@ useEffect(() => {
             return (
               <article
                 key={index}
-                className="why-card group relative min-h-[300px] overflow-hidden border border-modura-gray-200 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)]"
+                className="why-card group relative min-h-[300px] overflow-hidden border border-MVNL-gray-200 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)]"
               >
 
                 <div
@@ -826,16 +829,16 @@ useEffect(() => {
                 >
 
                   <div
-                    className="absolute inset-0 bg-white/20 transition-all duration-500 group-hover:bg-modura-secondary/10"
+                    className="absolute inset-0 bg-white/20 transition-all duration-500 group-hover:bg-MVNL-secondary/10"
                   />
                 </div>
 
                 <div
-                  className="absolute right-[39%] top-[55px] h-[90px] w-[65px] rotate-45 border border-modura-secondary opacity-40 transition-all duration-500 group-hover:scale-110 group-hover:opacity-70"
+                  className="absolute right-[39%] top-[55px] h-[90px] w-[65px] rotate-45 border border-MVNL-secondary opacity-40 transition-all duration-500 group-hover:scale-110 group-hover:opacity-70"
                 />
 
                 <div
-                  className="relative z-10 mt-14 flex h-12 w-12 items-center justify-center bg-modura-primary text-white transition-all duration-500 group-hover:bg-modura-secondary clip-why-icon"
+                  className="relative z-10 mt-14 flex h-12 w-12 items-center justify-center bg-MVNL-primary text-white transition-all duration-500 group-hover:bg-MVNL-secondary clip-why-icon"
                 >
                   <Icon
                     size={21}
@@ -845,12 +848,12 @@ useEffect(() => {
 
                 <div className="relative z-10 mt-7 pr-2">
                   <h3
-                    className="font-heading text-xl 2xl:text-3xl font-semibold uppercase leading-none text-modura-primary transition-colors duration-500 group-hover:text-modura-secondary"
+                    className="font-heading text-xl 2xl:text-3xl font-semibold uppercase leading-none text-MVNL-primary transition-colors duration-500 group-hover:text-MVNL-secondary"
                   >
                     {item.title}
                   </h3>
                   <p
-                    className="mt-4 font-body text-[13px] leading-6 text-modura-gray-600"
+                    className="mt-4 font-body text-[13px] leading-6 text-MVNL-gray-600"
                   >
                     {item.text}
                   </p>
@@ -871,9 +874,9 @@ useEffect(() => {
     <div className="grid items-end gap-10 lg:grid-cols-[1fr_0.8fr]">
       <div>
         <div
-          className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+          className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
         >
-          <span className="h-[2px] w-10 bg-modura-secondary" />
+          <span className="h-[2px] w-10 bg-MVNL-secondary" />
           <Users
             size={18}
             strokeWidth={1.5}
@@ -881,19 +884,19 @@ useEffect(() => {
           Our People
         </div>
         <h2
-          className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-[0.88] text-modura-primary md:text-5xl"
+          className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-[0.88] text-MVNL-primary md:text-5xl"
         >
           People Behind
           <br />
-          <span className="text-modura-secondary">
+          <span className="text-MVNL-secondary">
             Precision
           </span>
         </h2>
       </div>
       <div className="lg:pb-2">
-        <div className="border-l-2 border-modura-secondary pl-6">
+        <div className="border-l-2 border-MVNL-secondary pl-6">
           <p
-            className="max-w-md font-body text-sm leading-7 text-modura-gray-600"
+            className="max-w-md font-body text-sm leading-7 text-MVNL-gray-600"
           >
             Our strength lies in our people. Engineers,
             designers, coordinators and business
@@ -908,9 +911,9 @@ useEffect(() => {
       <div className="mt-20 flex justify-center py-20">
         <div className="flex items-center gap-3">
           <div
-            className="h-5 w-5 animate-spin rounded-full border-2 border-modura-gray-300 border-t-modura-secondary"
+            className="h-5 w-5 animate-spin rounded-full border-2 border-MVNL-gray-300 border-t-MVNL-secondary"
           />
-          <span className="font-body text-sm text-modura-gray-500">
+          <span className="font-body text-sm text-MVNL-gray-500">
             Loading team...
           </span>
         </div>
@@ -923,7 +926,7 @@ useEffect(() => {
       />
     ) : (
       <div className="mt-20 py-16 text-center">
-        <p className="font-body text-sm text-modura-gray-500">
+        <p className="font-body text-sm text-MVNL-gray-500">
           No team members available.
         </p>
       </div>
@@ -933,7 +936,7 @@ useEffect(() => {
 
          {selectedMember && (
            <div
-             className="fixed inset-0 z-[9999] flex items-center justify-center bg-modura-primary/70 overflow-y-auto overscroll-contain px-3 py-3 sm:px-5 sm:py-6 backdrop-blur-md"
+             className="fixed inset-0 z-[9999] flex items-center justify-center bg-MVNL-primary/70 overflow-y-auto overscroll-contain px-3 py-3 sm:px-5 sm:py-6 backdrop-blur-md"
              onClick={() => setSelectedMember(null)}
            >
              <div
@@ -941,20 +944,20 @@ useEffect(() => {
                onClick={(e) => e.stopPropagation()}
              >
 
-               <div className="h-1 w-full bg-modura-secondary" />
+               <div className="h-1 w-full bg-MVNL-secondary" />
 
                <button
                  type="button"
                  onClick={() => setSelectedMember(null)}
                  aria-label="Close biography"
-                 className="absolute right-3 top-3 z-30 sm:right-5 sm:top-5 flex h-10 w-10 items-center justify-center bg-modura-primary text-white transition-all duration-300 hover:bg-modura-secondary"
+                 className="absolute right-3 top-3 z-30 sm:right-5 sm:top-5 flex h-10 w-10 items-center justify-center bg-MVNL-primary text-white transition-all duration-300 hover:bg-MVNL-secondary"
                >
                  <X size={19} />
                </button>
 
                <div className="grid min-w-0 grid-cols-1 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
 
-                 <div className="relative h-[190px] min-w-0 bg-modura-light min-[400px]:h-[230px] sm:h-[280px] md:h-auto md:min-h-[430px] lg:min-h-[500px]">
+                 <div className="relative h-[190px] min-w-0 bg-MVNL-light min-[400px]:h-[230px] sm:h-[280px] md:h-auto md:min-h-[430px] lg:min-h-[500px]">
                    <Image
                      src={selectedMember.photoUrl || (selectedMember.photo?.startsWith("http") ? selectedMember.photo : `https://admin.mvnlengineering.in/${(selectedMember.photo || "").replace(/^\/+/, "")}`)}
                      alt={selectedMember.name}
@@ -965,7 +968,7 @@ useEffect(() => {
                    />
 
                    <div
-                     className="absolute inset-0 bg-gradient-to-t from-modura-primary/80 via-transparent to-transparent"
+                     className="absolute inset-0 bg-gradient-to-t from-MVNL-primary/80 via-transparent to-transparent"
                    />
 
                    <div className="absolute bottom-4 left-4 right-4 sm:bottom-7 sm:left-7">
@@ -973,7 +976,7 @@ useEffect(() => {
                        className="mb-2 flex items-center gap-2 font-body text-[10px] font-bold uppercase tracking-[3px] text-white"
                      >
                        <BriefcaseBusiness size={13} />
-                       Modura Team
+                       MVNL Team
                      </div>
                      <p
                        className="max-w-xs font-body text-lg font-semibold uppercase tracking-[1px] text-white"
@@ -986,38 +989,38 @@ useEffect(() => {
                  <div className="relative flex min-w-0 flex-col justify-center p-5 sm:p-8 md:p-10 lg:p-14">
 
                    <div
-                     className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+                     className="flex items-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
                    >
-                     <span className="h-[2px] w-8 bg-modura-secondary" />
+                     <span className="h-[2px] w-8 bg-MVNL-secondary" />
                      Team Profile
                    </div>
 
                    <h3
-                     className="mt-5 max-w-xl font-heading break-words text-[clamp(25px,7vw,36px)] font-semibold uppercase leading-[1.05] text-modura-primary sm:text-[clamp(28px,7vw,36px)] md:text-[clamp(32px,8vw,48px)]"
+                     className="mt-5 max-w-xl font-heading break-words text-[clamp(25px,7vw,36px)] font-semibold uppercase leading-[1.05] text-MVNL-primary sm:text-[clamp(28px,7vw,36px)] md:text-[clamp(32px,8vw,48px)]"
                    >
                      {selectedMember.name}
                    </h3>
 
                    <p
-                     className="mt-4 font-body break-words text-[11px] font-bold uppercase tracking-[1px] text-modura-secondary sm:text-xs sm:tracking-[2px]"
+                     className="mt-4 font-body break-words text-[11px] font-bold uppercase tracking-[1px] text-MVNL-secondary sm:text-xs sm:tracking-[2px]"
                    >
                      {selectedMember.designation}
                    </p>
 
-                   <div className="my-5 h-px w-full bg-modura-gray-200 sm:my-7" />
+                   <div className="my-5 h-px w-full bg-MVNL-gray-200 sm:my-7" />
 
                    <p
-                     className="max-w-xl break-words font-body text-[13px] leading-6 text-modura-gray-600 sm:text-sm sm:leading-8"
+                     className="max-w-xl break-words font-body text-[13px] leading-6 text-MVNL-gray-600 sm:text-sm sm:leading-8"
                    >
                      {selectedMember.bio}
                    </p>
 
                    <div
-                     className="mt-5 flex items-center sm:mt-8 gap-3 border-t border-modura-gray-200 pt-5"
+                     className="mt-5 flex items-center sm:mt-8 gap-3 border-t border-MVNL-gray-200 pt-5"
                    >
-                     <span className="h-[3px] w-10 bg-modura-secondary" />
+                     <span className="h-[3px] w-10 bg-MVNL-secondary" />
                      <span
-                       className="font-body text-[9px] font-bold uppercase tracking-[3px] text-modura-gray-400"
+                       className="font-body text-[9px] font-bold uppercase tracking-[3px] text-MVNL-gray-400"
                      >
                        Engineering With Precision
                      </span>
@@ -1025,7 +1028,7 @@ useEffect(() => {
                  </div>
                </div>
 
-               <div className="h-[3px] w-full bg-modura-secondary" />
+               <div className="h-[3px] w-full bg-MVNL-secondary" />
              </div>
            </div>
          )}
@@ -1035,24 +1038,24 @@ useEffect(() => {
 
      <div className="mx-auto text-center">
   <div className="flex items-center justify-center gap-3">
-    <span className="h-[2px] w-10 bg-modura-secondary" />
+    <span className="h-[2px] w-10 bg-MVNL-secondary" />
     <span
-      className="font-body text-[11px] font-bold uppercase tracking-[4px] text-modura-secondary"
+      className="font-body text-[11px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
     >
       Our Commitment
     </span>
-    <span className="h-[2px] w-10 bg-modura-secondary" />
+    <span className="h-[2px] w-10 bg-MVNL-secondary" />
   </div>
   <h2
-    className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-[0.95] text-modura-primary md:text-5xl"
+    className="mt-5 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-[0.95] text-MVNL-primary md:text-5xl"
   >
     Quality
-    <span className="ml-2 text-modura-secondary">
+    <span className="ml-2 text-MVNL-secondary">
       Policy
     </span>
   </h2>
   <p
-    className="mx-auto mt-6 max-w-5xl font-body text-sm leading-7 text-modura-gray-600"
+    className="mx-auto mt-6 max-w-5xl font-body text-sm leading-7 text-MVNL-gray-600"
   >
     We are committed to maintaining high standards of
     quality, accuracy and reliability throughout every
@@ -1070,17 +1073,17 @@ useEffect(() => {
             return (
               <div
                 key={item.title}
-                className="group relative flex min-h-[250px] flex-col overflow-hidden border border-modura-gray-200 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:border-modura-secondary hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)]"
+                className="group relative flex min-h-[250px] flex-col overflow-hidden border border-MVNL-gray-200 bg-white p-7 transition-all duration-500 hover:-translate-y-2 hover:border-MVNL-secondary hover:shadow-[0_20px_50px_rgba(0,0,0,0.08)]"
               >
 
                 <div
-                  className="absolute left-0 top-0 h-[4px] w-0 bg-modura-secondary transition-all duration-500 group-hover:w-full"
+                  className="absolute left-0 top-0 h-[4px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover:w-full"
                 />
 
                 <div className="flex items-start justify-end">
 
                   <div
-                    className="flex h-14 w-14 items-center justify-center border border-modura-gray-200 bg-modura-light text-modura-secondary transition-all duration-500 group-hover:border-modura-secondary group-hover:bg-modura-secondary group-hover:text-white group-hover:rotate-6"
+                    className="flex h-14 w-14 items-center justify-center border border-MVNL-gray-200 bg-MVNL-light text-MVNL-secondary transition-all duration-500 group-hover:border-MVNL-secondary group-hover:bg-MVNL-secondary group-hover:text-white group-hover:rotate-6"
                   >
                     <Icon
                       size={25}
@@ -1090,13 +1093,13 @@ useEffect(() => {
                 </div>
 
                 <h3
-                  className="mt-3 font-heading text-lg 2xl:text-2xl font-semibold uppercase leading-[1] text-modura-primary"
+                  className="mt-3 font-heading text-lg 2xl:text-2xl font-semibold uppercase leading-[1] text-MVNL-primary"
                 >
                   {item.title}
                 </h3>
 
                 <p
-                  className="mt-5 font-body text-sm leading-7 text-modura-gray-600"
+                  className="mt-5 font-body text-sm leading-7 text-MVNL-gray-600"
                 >
                   {item.description}
                 </p>
@@ -1107,28 +1110,28 @@ useEffect(() => {
       </div>
     </section>
 
-<section className="bg-modura-light py-16">
+{/* <section className="bg-MVNL-light py-16">
   <div className="mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16">
 
     <div className="text-center">
       <div
-        className="flex items-center justify-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-modura-secondary"
+        className="flex items-center justify-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
       >
-        <span className="h-[2px] w-8 bg-modura-secondary" />
+        <span className="h-[2px] w-8 bg-MVNL-secondary" />
         <BadgeCheck
           size={17}
           strokeWidth={1.5}
         />
         <span>Standards</span>
-        <span className="h-[2px] w-8 bg-modura-secondary" />
+        <span className="h-[2px] w-8 bg-MVNL-secondary" />
       </div>
       <h2
-        className="mt-4 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-none text-modura-primary lg:text-5xl"
+        className="mt-4 font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-none text-MVNL-primary lg:text-5xl"
       >
         Certifications
       </h2>
       <p
-        className="mx-auto mt-5 max-w-2xl font-body text-sm leading-7 text-modura-gray-700"
+        className="mx-auto mt-5 max-w-2xl font-body text-sm leading-7 text-MVNL-gray-700"
       >
         Our commitment to quality, technical standards and
         professional excellence supports reliable project delivery.
@@ -1145,10 +1148,10 @@ useEffect(() => {
         >
           <div className="flex items-center gap-3">
             <div
-              className="h-5 w-5 animate-spin rounded-full border-2 border-modura-gray-300 border-t-modura-secondary"
+              className="h-5 w-5 animate-spin rounded-full border-2 border-MVNL-gray-300 border-t-MVNL-secondary"
             />
             <span
-              className="font-body text-sm text-modura-gray-600"
+              className="font-body text-sm text-MVNL-gray-600"
             >
               Loading certifications...
             </span>
@@ -1160,7 +1163,7 @@ useEffect(() => {
         <div
           className="col-span-full py-10 text-center"
         >
-          <p className="font-body text-sm text-modura-gray-500">
+          <p className="font-body text-sm text-MVNL-gray-500">
             No certifications available.
           </p>
         </div>
@@ -1174,7 +1177,7 @@ useEffect(() => {
           >
 
             <div
-              className="flex h-14 w-14 items-center justify-center bg-modura-primary text-modura-secondary transition-all duration-300 group-hover:bg-modura-secondary group-hover:text-white"
+              className="flex h-14 w-14 items-center justify-center bg-MVNL-primary text-MVNL-secondary transition-all duration-300 group-hover:bg-MVNL-secondary group-hover:text-white"
             >
               <Award
                 size={28}
@@ -1186,25 +1189,25 @@ useEffect(() => {
               className="mt-5 flex items-center justify-between gap-3"
             >
               <span
-                className="font-body text-[10px] font-bold uppercase tracking-[2px] text-modura-secondary"
+                className="font-body text-[10px] font-bold uppercase tracking-[2px] text-MVNL-secondary"
               >
                 {item.issuedBy}
               </span>
               <span
-                className="font-body text-[10px] font-bold tracking-[2px] text-modura-gray-500"
+                className="font-body text-[10px] font-bold tracking-[2px] text-MVNL-gray-500"
               >
                 {item.year}
               </span>
             </div>
 
             <h3
-              className="mt-3 font-heading text-xl 2xl:text-2xl font-semibold uppercase leading-tight text-modura-primary"
+              className="mt-3 font-heading text-xl 2xl:text-2xl font-semibold uppercase leading-tight text-MVNL-primary"
             >
               {item.title}
             </h3>
 
             <p
-              className="mt-4 font-body text-sm leading-7 text-modura-gray-600"
+              className="mt-4 font-body text-sm leading-7 text-MVNL-gray-600"
             >
               {item.description}
             </p>
@@ -1212,7 +1215,7 @@ useEffect(() => {
         ))}
     </div>
   </div>
-</section>
+</section> */}
 
     <section
   id="faqs"
@@ -1222,42 +1225,42 @@ useEffect(() => {
 
     <div className="mb-12 text-center">
       <div
-        className="mb-4 flex items-center justify-center gap-3 font-body text-[11px] font-bold uppercase tracking-[4px] text-modura-secondary"
+        className="mb-4 flex items-center justify-center gap-3 font-body text-[11px] font-bold uppercase tracking-[4px] text-MVNL-secondary"
       >
-        <span className="h-[2px] w-8 bg-modura-secondary" />
+        <span className="h-[2px] w-8 bg-MVNL-secondary" />
         <DraftingCompass
           size={20}
-          className="text-modura-secondary"
+          className="text-MVNL-secondary"
         />
         <span>FAQ</span>
-        <span className="h-[2px] w-8 bg-modura-secondary" />
+        <span className="h-[2px] w-8 bg-MVNL-secondary" />
       </div>
       <h2
-        className="font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-none text-modura-primary lg:text-5xl"
+        className="font-heading text-[clamp(32px,8vw,48px)] font-semibold uppercase leading-none text-MVNL-primary lg:text-5xl"
       >
         Frequently Asked
-        <span className="text-modura-secondary">
+        <span className="text-MVNL-secondary">
           {" "}Questions
         </span>
       </h2>
       <p
-        className="mx-auto mt-5 max-w-2xl font-body text-sm leading-7 text-modura-gray-700"
+        className="mx-auto mt-5 max-w-2xl font-body text-sm leading-7 text-MVNL-gray-700"
       >
         Find answers to some of the most common questions
         about our services and project process.
       </p>
     </div>
 
-    <div className="border-t border-modura-gray-200">
+    <div className="border-t border-MVNL-gray-200">
 
       {faqLoading && (
         <div className="flex items-center justify-center py-16">
           <div className="flex items-center gap-3">
             <div
-              className="h-5 w-5 animate-spin rounded-full border-2 border-modura-gray-200 border-t-modura-secondary"
+              className="h-5 w-5 animate-spin rounded-full border-2 border-MVNL-gray-200 border-t-MVNL-secondary"
             />
             <span
-              className="font-body text-sm text-modura-gray-500"
+              className="font-body text-sm text-MVNL-gray-500"
             >
               Loading FAQs...
             </span>
@@ -1268,7 +1271,7 @@ useEffect(() => {
       {!faqLoading && faqError && (
         <div className="py-12 text-center">
           <p
-            className="font-body text-sm text-modura-gray-500"
+            className="font-body text-sm text-MVNL-gray-500"
           >
             Unable to load FAQs.
           </p>
@@ -1278,7 +1281,7 @@ useEffect(() => {
       {!faqLoading && !faqError && faqs.length === 0 && (
         <div className="py-12 text-center">
           <p
-            className="font-body text-sm text-modura-gray-500"
+            className="font-body text-sm text-MVNL-gray-500"
           >
             No FAQs available.
           </p>
@@ -1292,11 +1295,11 @@ useEffect(() => {
           return (
             <div
               key={faq.id}
-              className="relative border-b border-modura-gray-200"
+              className="relative border-b border-MVNL-gray-200"
             >
 
               <span
-                className={`absolute left-0 top-0 h-full w-[3px] origin-top bg-modura-secondary transition-transform duration-300 ${ isOpen ? "scale-y-100" : "scale-y-0" }`}
+                className={`absolute left-0 top-0 h-full w-[3px] origin-top bg-MVNL-secondary transition-transform duration-300 ${ isOpen ? "scale-y-100" : "scale-y-0" }`}
               />
 
               <button
@@ -1304,11 +1307,11 @@ useEffect(() => {
                 onClick={() =>
                   setActive(isOpen ? null : index)
                 }
-                className="group flex w-full items-center gap-5 px-5 py-6 text-left transition-all duration-300 hover:bg-modura-off-white md:px-7"
+                className="group flex w-full items-center gap-5 px-5 py-6 text-left transition-all duration-300 hover:bg-MVNL-off-white md:px-7"
               >
 
                 <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center transition-all duration-300 ${ isOpen ? "bg-modura-secondary text-white" : "bg-modura-light text-modura-gray-500" }`}
+                  className={`flex h-9 w-9 shrink-0 items-center justify-center transition-all duration-300 ${ isOpen ? "bg-MVNL-secondary text-white" : "bg-MVNL-light text-MVNL-gray-500" }`}
                 >
                   <CircleHelp
                     size={17}
@@ -1318,13 +1321,13 @@ useEffect(() => {
                 </span>
 
                 <span
-                  className={`flex-1 font-heading text-xl font-semibold uppercase leading-tight transition-colors duration-300 lg:text-xl ${ isOpen ? "text-modura-primary" : "text-modura-primary/80" }`}
+                  className={`flex-1 font-heading text-xl font-semibold uppercase leading-tight transition-colors duration-300 lg:text-xl ${ isOpen ? "text-MVNL-primary" : "text-MVNL-primary/80" }`}
                 >
                   {faq.question}
                 </span>
 
                 <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center border transition-all duration-300 ${ isOpen ? "border-modura-secondary bg-modura-secondary text-white" : "border-modura-gray-300 text-modura-primary" }`}
+                  className={`flex h-9 w-9 shrink-0 items-center justify-center border transition-all duration-300 ${ isOpen ? "border-MVNL-secondary bg-MVNL-secondary text-white" : "border-MVNL-gray-300 text-MVNL-primary" }`}
                 >
                   <Plus
                     size={17}
@@ -1342,7 +1345,7 @@ useEffect(() => {
                     className="pb-7 pl-[60px] pr-14 md:pl-[75px] md:pr-20"
                   >
                     <div
-                      className="max-w-3xl font-body text-sm leading-7 text-modura-gray-600"
+                      className="max-w-3xl font-body text-sm leading-7 text-MVNL-gray-600"
                       dangerouslySetInnerHTML={{
                         __html: faq.answer,
                       }}
@@ -1359,7 +1362,7 @@ useEffect(() => {
 <section
   id="blog"
   ref={sectionblogRef}
-  className="relative overflow-hidden bg-modura-off-white py-16"
+  className="relative overflow-hidden bg-MVNL-off-white py-16"
 >
   <div
     className="relative z-10 mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16"
@@ -1371,22 +1374,22 @@ useEffect(() => {
 
       <div>
         <div
-          className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-modura-secondary"
+          className="flex items-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-MVNL-secondary"
         >
           <DraftingCompass
             size={20}
             strokeWidth={1.5}
-            className="text-modura-secondary"
+            className="text-MVNL-secondary"
           />
           <span>
             OUR BLOG
           </span>
         </div>
         <h2
-          className="mt-4 font-heading text-[clamp(32px,8vw,48px)] font-semibold leading-none text-modura-primary lg:text-5xl"
+          className="mt-4 font-heading text-[clamp(32px,8vw,48px)] font-semibold leading-none text-MVNL-primary lg:text-5xl"
         >
           Engineering
-          <span className="ml-3 text-modura-secondary">
+          <span className="ml-3 text-MVNL-secondary">
             Insights
           </span>
         </h2>
@@ -1401,7 +1404,7 @@ useEffect(() => {
     </div>
    { blogs.length === 0 ? (
       <div
-        className="py-16 text-center font-body text-sm text-modura-gray-600"
+        className="py-16 text-center font-body text-sm text-MVNL-gray-600"
       >
         No blogs available.
       </div>
@@ -1426,14 +1429,14 @@ useEffect(() => {
             >
 
               <div
-                className="group relative h-[230px] overflow-hidden blog-image-shape"
+                className="group relative h-[180px] overflow-hidden blog-image-shape"
               >
                 <Image
                   src={blog.imageUrl}
                   alt={blog.title}
                   fill
                   sizes="400px"
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="object-contain transition-transform duration-700 group-hover:scale-110"
                 />
               </div>
 
@@ -1442,7 +1445,7 @@ useEffect(() => {
               >
 
                 <div
-                  className="mb-3 font-heading text-lg font-bold tracking-wide text-modura-black"
+                  className="mb-3 font-heading text-lg font-bold tracking-wide text-MVNL-black"
                 >
                   {new Date(blog.publishedAt).toLocaleDateString(
                     "en-GB",
@@ -1455,13 +1458,13 @@ useEffect(() => {
                 </div>
 
                 <h3
-                  className="font-heading text-[20px] font-semibold leading-tight text-modura-secondary"
+                  className="font-heading text-[20px] font-semibold leading-tight text-MVNL-secondary"
                 >
                   {blog.title}
                 </h3>
 
                 <p
-                  className="mt-3 font-body text-sm leading-7 text-modura-black"
+                  className="mt-3 font-body text-sm leading-7 text-MVNL-black"
                 >
                   {getShortDescription(
                     (blog as Blog & {
@@ -1471,11 +1474,11 @@ useEffect(() => {
                 </p>
 
                 <div
-                  className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden border-2 border-modura-secondary bg-modura-white px-7 font-body font-semibold text-modura-primary clip-read-btn transition-all duration-500"
+                  className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden border-2 border-MVNL-secondary bg-MVNL-white px-7 font-body font-semibold text-MVNL-primary clip-read-btn transition-all duration-500"
                 >
 
                   <span
-                    className="absolute inset-0 translate-y-full bg-modura-secondary transition-transform duration-500 ease-out group-hover:translate-y-0"
+                    className="absolute inset-0 translate-y-full bg-MVNL-secondary transition-transform duration-500 ease-out group-hover:translate-y-0"
                   />
 
                   <span
@@ -1485,7 +1488,7 @@ useEffect(() => {
                   </span>
 
                   <span
-                    className="relative z-10 flex h-10 w-12 items-center justify-center bg-modura-secondary text-modura-primary clip-arrow-box transition-all duration-500 group-hover:translate-x-1 group-hover:rotate-12 group-hover:bg-modura-primary group-hover:text-white"
+                    className="relative z-10 flex h-10 w-12 items-center justify-center bg-MVNL-secondary text-MVNL-primary clip-arrow-box transition-all duration-500 group-hover:translate-x-1 group-hover:rotate-12 group-hover:bg-MVNL-primary group-hover:text-white"
                   >
                     <ArrowRight
                       size={18}
@@ -1513,15 +1516,15 @@ function Feature({
 }) {
   return (
     <div
-      className="flex items-center gap-4 border border-modura-gray-200 p-4 transition-all duration-300 hover:border-modura-secondary"
+      className="flex items-center gap-4 border border-MVNL-gray-200 p-4 transition-all duration-300 hover:border-MVNL-secondary"
     >
       <div
-        className="flex h-11 w-11 shrink-0 items-center justify-center bg-modura-light text-modura-secondary"
+        className="flex h-11 w-11 shrink-0 items-center justify-center bg-MVNL-light text-MVNL-secondary"
       >
         <Icon size={20} strokeWidth={1.5} />
       </div>
       <span
-        className="font-heading text-lg 2xl:text-xl font-semibold uppercase text-modura-primary"
+        className="font-heading text-lg 2xl:text-xl font-semibold uppercase text-MVNL-primary"
       >
         {title}
       </span>
@@ -1542,15 +1545,15 @@ function TeamGroup({
 
       <div className="mb-8 flex items-center justify-between">
         <div className="flex items-center gap-4">
-          <span className="h-[3px] w-10 bg-modura-secondary" />
+          <span className="h-[3px] w-10 bg-MVNL-secondary" />
           <h3
-            className="font-heading text-3xl font-semibold uppercase leading-none text-modura-primary"
+            className="font-heading text-3xl font-semibold uppercase leading-none text-MVNL-primary"
           >
             {title}
           </h3>
         </div>
         <span
-          className="hidden font-body text-[9px] font-bold uppercase tracking-[3px] text-modura-gray-400 sm:block"
+          className="hidden font-body text-[9px] font-bold uppercase tracking-[3px] text-MVNL-gray-400 sm:block"
         >
           {String(members.length).padStart(2, "0")} Members
         </span>
@@ -1562,7 +1565,7 @@ function TeamGroup({
         {members.map((member) => (
           <article
             key={member.id}
-            className="group relative overflow-hidden bg-modura-light transition-all duration-500 hover:-translate-y-2 hover:shadow-xl"
+            className="group relative overflow-hidden bg-MVNL-light transition-all duration-500 hover:-translate-y-2 hover:shadow-xl"
           >
 
             <div
@@ -1577,11 +1580,11 @@ function TeamGroup({
               />
 
               <div
-                className="absolute inset-0 bg-gradient-to-t from-modura-primary/90 via-modura-primary/10 to-transparent"
+                className="absolute inset-0 bg-gradient-to-t from-MVNL-primary/90 via-MVNL-primary/10 to-transparent"
               />
 
               <div
-                className="absolute right-0 top-0 h-16 w-16 bg-modura-secondary"
+                className="absolute right-0 top-0 h-16 w-16 bg-MVNL-secondary"
                 style={{
                   clipPath:
                     "polygon(100% 0, 100% 100%, 0 0)",
@@ -1591,7 +1594,7 @@ function TeamGroup({
               <button
                 type="button"
                 onClick={() => onViewBio(member)}
-                className="absolute bottom-5 right-5 flex h-11 w-11 items-center justify-center bg-white text-modura-primary transition-all duration-300 hover:bg-modura-secondary hover:text-white"
+                className="absolute bottom-5 right-5 flex h-11 w-11 items-center justify-center bg-white text-MVNL-primary transition-all duration-300 hover:bg-MVNL-secondary hover:text-white"
                 aria-label={`View bio of ${member.name}`}
               >
                 <ArrowUpRight
@@ -1609,7 +1612,7 @@ function TeamGroup({
                   {member.name}
                 </h4>
                 <p
-                  className="mt-2 font-body text-[10px] font-bold uppercase tracking-[1.5px] text-modura-secondary"
+                  className="mt-2 font-body text-[10px] font-bold uppercase tracking-[1.5px] text-MVNL-secondary"
                 >
                   {member.designation}
                 </p>
@@ -1617,11 +1620,196 @@ function TeamGroup({
             </div>
 
             <div
-              className="h-[3px] w-0 bg-modura-secondary transition-all duration-500 group-hover:w-full"
+              className="h-[3px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover:w-full"
             />
           </article>
         ))}
       </div>
     </div>
+  );
+}
+
+
+
+/* ------------------------------------------------------------------ */
+/*  FOUNDER SECTION – About Rob (CEO & Founder)                        */
+/* ------------------------------------------------------------------ */
+
+const founderTraits = [
+  { title: "Market Pulse", text: "A perfect sense of where the market is heading.", icon: Target },
+  { title: "People Management", text: "Leads and builds strong, dependable teams.", icon: Users },
+  { title: "Drive & Passion", text: "The energy behind the enterprise since 2003.", icon: Sparkles },
+  { title: "Diligence", text: "Consistent, careful effort behind every success.", icon: ShieldCheck },
+];
+
+
+
+const fadeUp = {
+  hidden: { opacity: 0, y: 30 },
+  show: (i: number = 0) => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, delay: i * 0.1, ease: [0.22, 1, 0.36, 1] as const },
+  }),
+};
+
+function FounderSection() {
+  return (
+    <section id="founder" className="relative overflow-hidden bg-[#fafafa] py-20 lg:py-24">
+      {/* soft decoration (behind everything) */}
+      <div className="pointer-events-none absolute -left-24 top-20 h-72 w-72 rotate-45 border border-MVNL-secondary/15" />
+      <div className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-MVNL-secondary/[0.06]" />
+
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+        {/* ---------- section heading ---------- */}
+        <motion.div
+          variants={fadeUp}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.3 }}
+          className="mb-14 text-center"
+        >
+          <div className="flex items-center justify-center gap-3 font-body text-[10px] font-bold uppercase tracking-[4px] text-MVNL-secondary">
+            <span className="h-[2px] w-8 bg-MVNL-secondary" />
+            About Rob
+            <span className="h-[2px] w-8 bg-MVNL-secondary" />
+          </div>
+          <h2 className="mt-4 font-heading text-[clamp(30px,6vw,48px)] font-semibold uppercase leading-[1.05] text-MVNL-primary">
+            Meet Our <span className="text-MVNL-secondary">Founder</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
+          {/* ================= LEFT: PHOTO ================= */}
+          <motion.div
+            initial={{ opacity: 0, x: -40 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            className="lg:col-span-5"
+          >
+            <div className="relative mx-auto max-w-[440px] pb-6 pl-6 lg:max-w-none">
+              {/* orange offset block */}
+              <div className="absolute bottom-0 left-0 h-[75%] w-[75%] rounded-3xl bg-MVNL-secondary" />
+              {/* dot pattern */}
+              <div
+                className="absolute -right-3 -top-3 h-28 w-28"
+                style={{
+                  backgroundImage: "radial-gradient(rgba(0,0,0,0.18) 1.5px, transparent 1.5px)",
+                  backgroundSize: "14px 14px",
+                }}
+              />
+
+              <div className="relative aspect-[4/5] overflow-hidden rounded-3xl bg-MVNL-light shadow-[0_30px_70px_-25px_rgba(0,0,0,0.35)]">
+                <Image
+                  src={robDirven}
+                  alt="Robert Dirven, CEO and Founder"
+                  fill
+                  placeholder="blur"
+                  sizes="(max-width: 1024px) 90vw, 40vw"
+                  className="object-cover object-[50%_30%] transition-transform duration-1000 hover:scale-105"
+                />
+                {/* since badge – inside photo, top right */}
+                <div className="absolute right-4 top-4 rounded-2xl bg-white/95 px-4 py-3 text-center shadow-lg backdrop-blur">
+                  <p className="font-body text-[9px] font-bold uppercase tracking-[3px] text-MVNL-gray-500">Since</p>
+                  <p className="font-heading text-2xl font-semibold leading-none text-MVNL-secondary">2003</p>
+                </div>
+              </div>
+            </div>
+
+            {/* name card – below photo, never overlapping text */}
+            <div className="relative mx-auto mt-6 flex max-w-[440px] items-center gap-4 rounded-2xl border border-MVNL-gray-200 bg-white p-5 lg:max-w-none">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-MVNL-secondary text-white">
+                <BriefcaseBusiness size={22} strokeWidth={1.5} />
+              </span>
+              <div className="min-w-0">
+                <p className="font-heading text-xl font-semibold uppercase leading-none text-MVNL-primary">
+                  Robert Dirven
+                </p>
+                <p className="mt-1.5 font-body text-[11px] font-bold uppercase leading-5 tracking-[1.5px] text-MVNL-secondary">
+                  CEO and Founder
+                </p>
+                <p className="font-body text-[12px] leading-5 text-MVNL-gray-600">
+                  MV Engineering and MVNL Engineering India
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* ================= RIGHT: CONTENT ================= */}
+          <div className="lg:col-span-7">
+            <motion.div
+              custom={0}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.3 }}
+              className="relative rounded-2xl border-l-4 border-MVNL-secondary bg-white p-6 shadow-[0_15px_40px_-25px_rgba(0,0,0,0.25)] sm:p-7"
+            >
+              <Quote size={28} className="text-MVNL-secondary/30" />
+              <p className="mt-2 font-heading text-[clamp(20px,2.4vw,28px)] font-semibold leading-snug text-MVNL-primary">
+                A visionary equipped with outstanding{" "}
+                <span className="text-MVNL-secondary">entrepreneurial capabilities</span>.
+              </p>
+            </motion.div>
+
+            <motion.div
+              custom={1}
+              variants={fadeUp}
+              initial="hidden"
+              whileInView="show"
+              viewport={{ once: true, amount: 0.2 }}
+              className="mt-8 space-y-5 font-body text-[15px] leading-8 text-MVNL-gray-600"
+            >
+              <p>
+                <strong className="font-semibold text-MVNL-primary">Robert Dirven</strong> is the CEO and Founder of
+                MV Engineering, which made its inception in 2003 in the Netherlands. The Dutch enterprise has
+                numerous successful railway projects to its credit across Europe and other major regions of the
+                world.
+              </p>
+              <p>
+                Rob and his teams are known for a perfect sense of the market pulse and people management skills.
+                Owing to his drive, passion, and diligence, he has made vital contributions to the success of the
+                enterprise.
+              </p>
+              <p>
+                MV Engineering started its operations in India under its latest venture,{" "}
+                <strong className="font-semibold text-MVNL-primary">MVNL Engineering India LLP</strong>.
+              </p>
+            </motion.div>
+
+            {/* traits 2 x 2 */}
+            <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              {founderTraits.map((t, i) => {
+                const Icon = t.icon;
+                return (
+                  <motion.div
+                    key={t.title}
+                    custom={i}
+                    variants={fadeUp}
+                    initial="hidden"
+                    whileInView="show"
+                    viewport={{ once: true, amount: 0.3 }}
+                    className="group relative flex items-start gap-4 overflow-hidden rounded-2xl border border-MVNL-gray-200 bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-MVNL-secondary hover:shadow-[0_20px_40px_-20px_rgba(0,0,0,0.2)]"
+                  >
+                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-MVNL-secondary/10 text-MVNL-secondary transition-colors duration-500 group-hover:bg-MVNL-secondary group-hover:text-white">
+                      <Icon size={20} strokeWidth={1.5} />
+                    </span>
+                    <div>
+                      <h3 className="font-heading text-base font-semibold uppercase leading-tight text-MVNL-primary">
+                        {t.title}
+                      </h3>
+                      <p className="mt-1.5 font-body text-[13px] leading-6 text-MVNL-gray-600">{t.text}</p>
+                    </div>
+                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-MVNL-secondary transition-all duration-500 group-hover:w-full" />
+                  </motion.div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
   );
 }

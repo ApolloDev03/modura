@@ -101,7 +101,7 @@ function formatDate(date?: string) {
         }
     );
 }
-const SERVICE_RICH_CONTENT_CLASSES = `service-rich-html min-w-0 w-full max-w-full break-words font-body text-[14px] leading-[1.85] text-modura-gray-600 sm:text-[16px] sm:leading-[1.9] [&_p]:mb-4 [&_p]:max-w-full [&_p]:break-words [&_p]:text-[14px] [&_p]:leading-[1.85] sm:[&_p]:text-[16px] sm:[&_p]:leading-[1.9] [&_p:last-child]:mb-0 [&_.ql-align-justify]:text-justify [&_.ql-align-center]:text-center [&_.ql-align-right]:text-right [&_h1]:mb-4 [&_h1]:mt-6 [&_h1]:break-words [&_h1]:font-heading [&_h1]:text-[30px] [&_h1]:font-bold [&_h1]:leading-[1.2] [&_h1]:text-modura-primary sm:[&_h1]:text-[38px] [&_h2]:mb-4 [&_h2]:mt-7 [&_h2]:break-words [&_h2]:border-l-[3px] [&_h2]:border-modura-secondary [&_h2]:pl-4 [&_h2]:font-heading [&_h2]:text-[24px] [&_h2]:font-bold [&_h2]:leading-[1.3] [&_h2]:text-modura-primary sm:[&_h2]:text-[30px] [&_h3]:mb-3 [&_h3]:mt-6 [&_h3]:break-words [&_h3]:font-heading [&_h3]:text-[21px] [&_h3]:font-bold [&_h3]:leading-[1.35] [&_h3]:text-modura-secondary sm:[&_h3]:text-[25px] [&_h4]:mb-3 [&_h4]:mt-5 [&_h4]:font-heading [&_h4]:text-[19px] [&_h4]:font-semibold [&_h4]:text-modura-primary [&_h5]:mb-3 [&_h5]:mt-4 [&_h5]:font-heading [&_h5]:text-[17px] [&_h5]:font-semibold [&_h5]:text-modura-primary [&_h6]:mb-3 [&_h6]:mt-4 [&_h6]:font-heading [&_h6]:text-[15px] [&_h6]:font-bold [&_h6]:text-modura-secondary [&_ul]:mb-4 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-6 [&_ul]:marker:text-modura-secondary sm:[&_ul]:pl-8 [&_ol]:mb-4 [&_ol]:mt-3 [&_ol]:list-decimal [&_ol]:space-y-1 [&_ol]:pl-6 [&_ol]:marker:font-bold [&_ol]:marker:text-modura-secondary sm:[&_ol]:pl-8 [&_li]:break-words [&_li]:pl-1 [&_li]:leading-[1.8] [&_li_p]:mb-1 [&_li_ul]:mb-2 [&_li_ol]:mb-2 [&_strong]:font-bold [&_strong]:text-modura-primary [&_b]:font-bold [&_b]:text-modura-primary [&_em]:italic [&_i]:italic [&_u]:underline [&_a]:break-all [&_a]:font-medium [&_a]:text-modura-secondary [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-modura-primary [&_blockquote]:my-5 [&_blockquote]:border-l-4 [&_blockquote]:border-modura-secondary [&_blockquote]:bg-modura-off-white [&_blockquote]:px-5 [&_blockquote]:py-4 [&_blockquote]:italic [&_blockquote]:text-modura-primary [&_img]:my-5 [&_img]:block [&_img]:h-auto [&_img]:max-w-full [&_figure]:my-5 [&_figure]:max-w-full [&_figcaption]:mt-2 [&_figcaption]:text-center [&_figcaption]:text-xs [&_figcaption]:text-modura-gray-500 [&_table]:my-6 [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_table]:border-collapse [&_th]:border [&_th]:border-modura-gray-200 [&_th]:bg-modura-primary [&_th]:px-4 [&_th]:py-3 [&_th]:text-left [&_th]:text-sm [&_th]:font-semibold [&_th]:text-white [&_td]:border [&_td]:border-modura-gray-200 [&_td]:px-4 [&_td]:py-3 [&_td]:align-top [&_hr]:my-8 [&_hr]:border-modura-gray-200 [&_pre]:my-5 [&_pre]:max-w-full [&_pre]:overflow-x-auto [&_pre]:bg-modura-primary [&_pre]:p-5 [&_pre]:text-white [&_code]:break-words [&_code]:font-mono [&_code]:text-[13px] [&_div]:max-w-full [&_h1:first-child]:mt-0 [&_h2:first-child]:mt-0 [&_h3:first-child]:mt-0`;
+const SERVICE_RICH_CONTENT_CLASSES = `service-rich-html min-w-0 w-full max-w-full break-words font-body text-[14px] leading-[1.85] text-MVNL-gray-600 sm:text-[16px] sm:leading-[1.9] [&_p]:mb-4 [&_p]:max-w-full [&_p]:break-words [&_p]:text-[14px] [&_p]:leading-[1.85] sm:[&_p]:text-[16px] sm:[&_p]:leading-[1.9] [&_p:last-child]:mb-0 [&_.ql-align-justify]:text-justify [&_.ql-align-center]:text-center [&_.ql-align-right]:text-right [&_h1]:mb-4 [&_h1]:mt-6 [&_h1]:break-words [&_h1]:font-heading [&_h1]:text-[30px] [&_h1]:font-bold [&_h1]:leading-[1.2] [&_h1]:text-MVNL-primary sm:[&_h1]:text-[38px] [&_h2]:mb-4 [&_h2]:mt-7 [&_h2]:break-words [&_h2]:border-l-[3px] [&_h2]:border-MVNL-secondary [&_h2]:pl-4 [&_h2]:font-heading [&_h2]:text-[24px] [&_h2]:font-bold [&_h2]:leading-[1.3] [&_h2]:text-MVNL-primary sm:[&_h2]:text-[30px] [&_h3]:mb-3 [&_h3]:mt-6 [&_h3]:break-words [&_h3]:font-heading [&_h3]:text-[21px] [&_h3]:font-bold [&_h3]:leading-[1.35] [&_h3]:text-MVNL-secondary sm:[&_h3]:text-[25px] [&_h4]:mb-3 [&_h4]:mt-5 [&_h4]:font-heading [&_h4]:text-[19px] [&_h4]:font-semibold [&_h4]:text-MVNL-primary [&_h5]:mb-3 [&_h5]:mt-4 [&_h5]:font-heading [&_h5]:text-[17px] [&_h5]:font-semibold [&_h5]:text-MVNL-primary [&_h6]:mb-3 [&_h6]:mt-4 [&_h6]:font-heading [&_h6]:text-[15px] [&_h6]:font-bold [&_h6]:text-MVNL-secondary [&_ul]:mb-4 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-1 [&_ul]:pl-6 [&_ul]:marker:text-MVNL-secondary sm:[&_ul]:pl-8 [&_ol]:mb-4 [&_ol]:mt-3 [&_ol]:list-decimal [&_ol]:space-y-1 [&_ol]:pl-6 [&_ol]:marker:font-bold [&_ol]:marker:text-MVNL-secondary sm:[&_ol]:pl-8 [&_li]:break-words [&_li]:pl-1 [&_li]:leading-[1.8] [&_li_p]:mb-1 [&_li_ul]:mb-2 [&_li_ol]:mb-2 [&_strong]:font-bold [&_strong]:text-MVNL-primary [&_b]:font-bold [&_b]:text-MVNL-primary [&_em]:italic [&_i]:italic [&_u]:underline [&_a]:break-all [&_a]:font-medium [&_a]:text-MVNL-secondary [&_a]:underline [&_a]:underline-offset-4 hover:[&_a]:text-MVNL-primary [&_blockquote]:my-5 [&_blockquote]:border-l-4 [&_blockquote]:border-MVNL-secondary [&_blockquote]:bg-MVNL-off-white [&_blockquote]:px-5 [&_blockquote]:py-4 [&_blockquote]:italic [&_blockquote]:text-MVNL-primary [&_img]:my-5 [&_img]:block [&_img]:h-auto [&_img]:max-w-full [&_figure]:my-5 [&_figure]:max-w-full [&_figcaption]:mt-2 [&_figcaption]:text-center [&_figcaption]:text-xs [&_figcaption]:text-MVNL-gray-500 [&_table]:my-6 [&_table]:block [&_table]:max-w-full [&_table]:overflow-x-auto [&_table]:border-collapse [&_th]:border [&_th]:border-MVNL-gray-200 [&_th]:bg-MVNL-primary [&_th]:px-4 [&_th]:py-3 [&_th]:text-left [&_th]:text-sm [&_th]:font-semibold [&_th]:text-white [&_td]:border [&_td]:border-MVNL-gray-200 [&_td]:px-4 [&_td]:py-3 [&_td]:align-top [&_hr]:my-8 [&_hr]:border-MVNL-gray-200 [&_pre]:my-5 [&_pre]:max-w-full [&_pre]:overflow-x-auto [&_pre]:bg-MVNL-primary [&_pre]:p-5 [&_pre]:text-white [&_code]:break-words [&_code]:font-mono [&_code]:text-[13px] [&_div]:max-w-full [&_h1:first-child]:mt-0 [&_h2:first-child]:mt-0 [&_h3:first-child]:mt-0`;
 function getContentImageUrl(src: string) {
     if (/^(https?:)?\/\//i.test(src) || /^(data:|blob:)/i.test(src)) return src;
     return `https://admin.mvnlengineering.in/${src.replace(/^\/+/, "")}`;
@@ -204,7 +204,7 @@ function cleanDescription(
 
     return (
         <main
-            className="min-h-screen w-full min-w-0 overflow-x-clip bg-modura-off-white"
+            className="min-h-screen w-full min-w-0 overflow-x-clip bg-MVNL-off-white"
         >
             <Breadcrumb
                 title={service.title}
@@ -223,24 +223,26 @@ function cleanDescription(
                                 className="flex items-center gap-3"
                             >
                                 <span
-                                    className="h-[2px] w-10 bg-modura-secondary"
+                                    className="h-[2px] w-10 bg-MVNL-secondary"
                                 />
                                 <span
-                                    className="font-body text-[13px] font-bold uppercase tracking-[0.3em] text-modura-secondary"
+                                    className="font-body text-[13px] font-bold uppercase tracking-[0.3em] text-MVNL-secondary"
                                 >
                                     Service
                                 </span>
                             </div>
                             <h1
-                                className="mt-6 font-heading text-[clamp(2.5rem,7vw,3.25rem)] font-bold leading-[0.9] tracking-[-0.055em] text-modura-primary sm:text-[50px]"
+                                className="mt-6 font-heading text-[clamp(2.5rem,7vw,3.25rem)] font-bold leading-[0.9] tracking-[-0.055em] text-MVNL-primary sm:text-[50px]"
                             >
                                 {service.title}
                             </h1>
                         </div>
                   
 <div
-  className="relative mt-6 aspect-[3/2] w-full overflow-hidden bg-modura-light sm:mt-8 lg:mt-10"
+  className="relative mt-6 aspect-[3/2] w-full overflow-hidden bg-MVNL-light sm:mt-8 lg:mt-10"
 >
+
+
   <Image
     src={
       service.imageUrl || ""
@@ -248,37 +250,38 @@ function cleanDescription(
     alt={service.title}
     fill
     priority
+    unoptimized
     sizes="(max-width: 1536px) 100vw, 1440px"
     className="object-contain object-center transition-transform duration-[1400ms] hover:scale-[1.025]"
   />
   
   <div
-    className="absolute bottom-0 left-0 h-1 w-20 bg-modura-secondary sm:w-28 lg:w-36"
+    className="absolute bottom-0 left-0 h-1 w-20 bg-MVNL-secondary sm:w-28 lg:w-36"
   />
 </div>
                 </div>
             </section>
             <section
-                className="bg-modura-off-white"
+                className="bg-MVNL-off-white"
             >
                 <div
                     className="mx-auto max-w-[1280px] px-5 py-10 sm:px-8 sm:py-10 lg:px-10"
                 >
                     <div
-                        className="mb-8 grid gap-6 border-b border-modura-gray-300 pb-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.65fr)] lg:items-start"
+                        className="mb-8 grid gap-6 border-b border-MVNL-gray-300 pb-7 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.65fr)] lg:items-start"
                     >
                         <div>
                             <span
-                                className="font-body text-[13px] font-bold uppercase tracking-[0.3em] text-modura-secondary"
+                                className="font-body text-[13px] font-bold uppercase tracking-[0.3em] text-MVNL-secondary"
                             >
                                 Service Overview
                             </span>
                             <h2
-                                className="mt-5 max-w-[800px] font-heading text-4xl font-bold leading-[0.95] tracking-[-0.04em] text-modura-primary sm:text-5xl"
+                                className="mt-5 max-w-[800px] font-heading text-4xl font-bold leading-[0.95] tracking-[-0.04em] text-MVNL-primary sm:text-5xl"
                             >
                                 Professional solutions.
                                 <span
-                                    className="text-modura-secondary"
+                                    className="text-MVNL-secondary"
                                 >
                                     {" "}
                                     Built around your project.
@@ -286,7 +289,7 @@ function cleanDescription(
                             </h2>
                         </div>
                         <p
-                            className="max-w-[400px] font-body text-sm leading-7 text-modura-gray-500"
+                            className="max-w-[400px] font-body text-sm leading-7 text-MVNL-gray-500"
                         >
                             {service.shortDescription ||
                                 "A complete approach to professional project delivery, documentation and coordination."}
@@ -296,7 +299,7 @@ function cleanDescription(
                         <ServiceRichHTML html={service.description} />
                     ) : (
                         <p
-                            className="text-sm text-modura-gray-500"
+                            className="text-sm text-MVNL-gray-500"
                         >
                             No description available.
                         </p>
@@ -306,7 +309,7 @@ function cleanDescription(
             {service.faqs &&
                 service.faqs.length > 0 && (
                     <section
-                        className="bg-modura-off-white"
+                        className="bg-MVNL-off-white"
                     >
                         <div
                             className="mx-auto max-w-5xl px-5 py-10 sm:px-8 lg:px-10"
@@ -319,7 +322,7 @@ function cleanDescription(
                                         className="flex items-center justify-center gap-3"
                                     >
                                         <span
-                                            className="flex h-6 w-6 shrink-0 items-center justify-center text-modura-secondary"
+                                            className="flex h-6 w-6 shrink-0 items-center justify-center text-MVNL-secondary"
                                         >
                                             <DraftingCompass
                                                 size={19}
@@ -327,17 +330,17 @@ function cleanDescription(
                                             />
                                         </span>
                                         <span
-                                            className="font-body text-[12px] font-bold uppercase tracking-[0.3em] text-modura-secondary"
+                                            className="font-body text-[12px] font-bold uppercase tracking-[0.3em] text-MVNL-secondary"
                                         >
                                             FAQ
                                         </span>
                                     </div>
                                     <h2
-                                        className="mt-5 text-center font-heading font-bold leading-[0.92] tracking-[-0.045em] text-modura-primary text-lg lg:text-5xl"
+                                        className="mt-5 text-center font-heading font-bold leading-[0.92] tracking-[-0.045em] text-MVNL-primary text-lg lg:text-5xl"
                                     >
                                         Questions
                                         <span
-                                            className="text-modura-secondary"
+                                            className="text-MVNL-secondary"
                                         >
                                             {" "}
                                             explained.
@@ -346,7 +349,7 @@ function cleanDescription(
                                 </div>
                             </div>
                             <div
-                                className="overflow-hidden border-t border-modura-primary bg-white"
+                                className="overflow-hidden border-t border-MVNL-primary bg-white"
                             >
                                 {service.faqs.map(
                                     (
@@ -363,10 +366,10 @@ function cleanDescription(
                                                     faq.question ??
                                                     index
                                                 }
-                                                className={`relative border-b border-modura-gray-200 transition-all duration-500 ${ active ? "bg-modura-light" : "bg-white" }`}
+                                                className={`relative border-b border-MVNL-gray-200 transition-all duration-500 ${ active ? "bg-MVNL-light" : "bg-white" }`}
                                             >
                                                 <span
-                                                    className={`absolute left-0 top-0 h-full bg-modura-secondary transition-all duration-500 ${ active ? "w-[3px]" : "w-0" }`}
+                                                    className={`absolute left-0 top-0 h-full bg-MVNL-secondary transition-all duration-500 ${ active ? "w-[3px]" : "w-0" }`}
                                                 />
                                                 <button
                                                     type="button"
@@ -380,17 +383,17 @@ function cleanDescription(
                                                     className="group flex min-h-[72px] w-full items-center gap-5 px-5 py-4 text-left sm:min-h-[78px] sm:px-8"
                                                 >
                                                     <span
-                                                        className={`relative flex h-7 w-7 shrink-0 items-center justify-center border transition-all duration-500 ${ active ? "rotate-45 border-modura-secondary bg-modura-secondary" : "border-modura-gray-300 bg-white group-hover:border-modura-secondary" }`}
+                                                        className={`relative flex h-7 w-7 shrink-0 items-center justify-center border transition-all duration-500 ${ active ? "rotate-45 border-MVNL-secondary bg-MVNL-secondary" : "border-MVNL-gray-300 bg-white group-hover:border-MVNL-secondary" }`}
                                                     >
                                                         <span
-                                                            className={`absolute h-px w-3 ${ active ? "bg-white" : "bg-modura-primary" }`}
+                                                            className={`absolute h-px w-3 ${ active ? "bg-white" : "bg-MVNL-primary" }`}
                                                         />
                                                         <span
-                                                            className={`absolute h-3 w-px transition-transform duration-300 ${ active ? "scale-y-0 bg-white" : "bg-modura-primary" }`}
+                                                            className={`absolute h-3 w-px transition-transform duration-300 ${ active ? "scale-y-0 bg-white" : "bg-MVNL-primary" }`}
                                                         />
                                                     </span>
                                                     <span
-                                                        className={`flex-1 font-heading text-[15px] font-semibold leading-6 transition-all duration-300 sm:text-[17px] ${ active ? "translate-x-1 text-modura-primary" : "text-modura-gray-700 group-hover:translate-x-1 group-hover:text-modura-primary" }`}
+                                                        className={`flex-1 font-heading text-[15px] font-semibold leading-6 transition-all duration-300 sm:text-[17px] ${ active ? "translate-x-1 text-MVNL-primary" : "text-MVNL-gray-700 group-hover:translate-x-1 group-hover:text-MVNL-primary" }`}
                                                     >
                                                         {
                                                             faq.question
@@ -398,7 +401,7 @@ function cleanDescription(
                                                     </span>
                                                     <ChevronDown
                                                         size={18}
-                                                        className={`transition-transform duration-300 ${ active ? "rotate-180 text-modura-secondary" : "text-modura-gray-400" }`}
+                                                        className={`transition-transform duration-300 ${ active ? "rotate-180 text-MVNL-secondary" : "text-MVNL-gray-400" }`}
                                                     />
                                                 </button>
                                                 <div
@@ -411,10 +414,10 @@ function cleanDescription(
                                                             className="flex gap-5 px-5 pb-6 pl-[60px] sm:px-8 sm:pb-7 sm:pl-[76px]"
                                                         >
                                                             <div
-                                                                className="max-w-[760px] border-l border-modura-secondary pl-5"
+                                                                className="max-w-[760px] border-l border-MVNL-secondary pl-5"
                                                             >
                                                                 <p
-                                                                    className="font-body text-[13px] leading-6 text-modura-gray-600 sm:text-sm sm:leading-7"
+                                                                    className="font-body text-[13px] leading-6 text-MVNL-gray-600 sm:text-sm sm:leading-7"
                                                                 >
                                                                     {
                                                                         faq.answer
@@ -436,7 +439,7 @@ function cleanDescription(
                 service.blogs.length > 0 && (
                     <section
                         ref={sectionRef}
-                        className="relative overflow-hidden bg-modura-off-white py-10"
+                        className="relative overflow-hidden bg-MVNL-off-white py-10"
                     >
                         <div
                             className="relative z-10 mx-auto max-w-full px-4 md:px-6 lg:px-10 2xl:px-16"
@@ -445,7 +448,7 @@ function cleanDescription(
                                 className="mb-8 text-center"
                             >
                                 <div
-                                    className="flex items-center justify-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-modura-secondary"
+                                    className="flex items-center justify-center gap-3 font-body text-xs font-bold uppercase tracking-[5px] text-MVNL-secondary"
                                 >
                                     <DraftingCompass
                                         size={20}
@@ -456,11 +459,11 @@ function cleanDescription(
                                     </span>
                                 </div>
                                 <h2
-                                    className="mt-4 font-heading font-semibold text-modura-primary text-lg lg:text-5xl"
+                                    className="mt-4 font-heading font-semibold text-MVNL-primary text-lg lg:text-5xl"
                                 >
                                     Engineering
                                     <span
-                                        className="ml-2 text-modura-secondary"
+                                        className="ml-2 text-MVNL-secondary"
                                     >
                                         Insights
                                     </span>
@@ -510,7 +513,7 @@ function cleanDescription(
                                                 className="px-8 py-5"
                                             >
                                                 <div
-                                                    className="mb-2 font-heading text-sm font-bold uppercase tracking-wide text-modura-black"
+                                                    className="mb-2 font-heading text-sm font-bold uppercase tracking-wide text-MVNL-black"
                                                 >
                                                     {
                                                         formatDate(
@@ -519,7 +522,7 @@ function cleanDescription(
                                                     }
                                                 </div>
                                                 <h3
-                                                    className="font-heading text-[20px] font-semibold leading-tight text-modura-secondary"
+                                                    className="font-heading text-[20px] font-semibold leading-tight text-MVNL-secondary"
                                                 >
                                                     {
                                                         blog.title
@@ -527,16 +530,16 @@ function cleanDescription(
                                                 </h3>
                                                 {blog.description && (
             <p
-                className="mt-3 font-body text-sm leading-7 text-modura-black"
+                className="mt-3 font-body text-sm leading-7 text-MVNL-black"
             >
                 {cleanDescription(blog.description, 90)}
             </p>
         )}
                   <button
-                                 className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden bg-modura-white px-7 font-body font-semibold text-modura-primary clip-read-btn transition-all duration-500 border-2 border-modura-secondary"
+                                 className="group relative mt-3 flex h-[58px] w-[200px] items-center justify-between overflow-hidden bg-MVNL-white px-7 font-body font-semibold text-MVNL-primary clip-read-btn transition-all duration-500 border-2 border-MVNL-secondary"
                               >
                                  <span
-                                    className="absolute inset-0 bg-modura-secondary translate-y-full transition-transform duration-500 ease-out group-hover:translate-y-0"
+                                    className="absolute inset-0 bg-MVNL-secondary translate-y-full transition-transform duration-500 ease-out group-hover:translate-y-0"
                                  />
                                  <span
                                     className="relative z-10 transition-all duration-500 group-hover:tracking-wider"
@@ -544,7 +547,7 @@ function cleanDescription(
                                     Read More
                                  </span>
                                  <span
-                                    className="relative z-10 flex h-10 w-12 items-center justify-center bg-modura-secondary text-modura-primary clip-arrow-box transition-all duration-500 group-hover:rotate-12 group-hover:translate-x-1 group-hover:bg-modura-primary group-hover:text-white"
+                                    className="relative z-10 flex h-10 w-12 items-center justify-center bg-MVNL-secondary text-MVNL-primary clip-arrow-box transition-all duration-500 group-hover:rotate-12 group-hover:translate-x-1 group-hover:bg-MVNL-primary group-hover:text-white"
                                  >
                                     <ArrowRight
                                        size={18}
@@ -615,19 +618,19 @@ export default function ServiceDetailPage() {
   }, [slug]);
   if (loading) {
     return (
-      <main className="flex min-h-[55vh] items-center justify-center bg-modura-off-white px-4 font-body text-modura-primary">
+      <main className="flex min-h-[55vh] items-center justify-center bg-MVNL-off-white px-4 font-body text-MVNL-primary">
         Loading service details...
       </main>
     );
   }
   if (!service) {
     return (
-      <main className="min-h-[55vh] bg-modura-off-white">
+      <main className="min-h-[55vh] bg-MVNL-off-white">
         <Breadcrumb title="Service" />
         <div className="flex flex-col items-center justify-center gap-5 px-4 py-14 text-center">
-          <h1 className="font-heading text-3xl font-bold text-modura-primary">Service Not Found</h1>
-          <p className="text-modura-gray-600">{error || "The requested service could not be found."}</p>
-          <Link href="/services" className="bg-modura-primary px-6 py-3 font-body text-sm text-white">Back To Services</Link>
+          <h1 className="font-heading text-3xl font-bold text-MVNL-primary">Service Not Found</h1>
+          <p className="text-MVNL-gray-600">{error || "The requested service could not be found."}</p>
+          <Link href="/services" className="bg-MVNL-primary px-6 py-3 font-body text-sm text-white">Back To Services</Link>
         </div>
       </main>
     );

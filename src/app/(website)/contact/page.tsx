@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import {
   getPageSeo,
   buildPageMetadata,
-  extractJsonLd,
 } from "@/lib/pageSeo";
 import ContactClient from "./ContactClient";
 
@@ -16,19 +15,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function ContactPage() {
   const seo = await getPageSeo("contact-us");
-  const schemas = extractJsonLd(seo);
 
   return (
     <>
-      {schemas.map((schema, index) => (
-        <script
-          key={`contact-schema-${index}`}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
-          }}
-        />
-      ))}
       <ContactClient />
     </>
   );

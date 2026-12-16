@@ -457,7 +457,7 @@ export default function Hero() {
             }
         };
     }, [changeSlide]);
-    return (<section ref={heroRef} className="relative isolate overflow-hidden bg-modura-primary-dark min-h-[540px] sm:min-h-[565px] lg:min-h-[590px] xl:min-h-[610px]">
+    return (<section ref={heroRef} className="relative isolate overflow-hidden bg-MVNL-primary-dark min-h-[540px] sm:min-h-[565px] lg:min-h-[590px] xl:min-h-[610px]">
             <div className="absolute inset-0">
                 {previousSlide && (<div className="hero-previous-image absolute inset-0 z-[1]">
                         <Image src={previousSlide.image} alt="" fill sizes="100vw" className="object-cover object-center"/>
@@ -468,50 +468,50 @@ export default function Hero() {
                 <div className="pointer-events-none absolute inset-0 z-[3]" style={{
             background: "linear-gradient(90deg, rgba(0,0,0,0.98) 0%, rgba(17,17,17,0.95) 17%, rgba(17,17,17,0.84) 32%, rgba(17,17,17,0.58) 46%, rgba(17,17,17,0.28) 60%, rgba(17,17,17,0.08) 74%, rgba(17,17,17,0) 88%)",
         }}/>
-                <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[4] h-[100px] bg-gradient-to-t from-modura-primary-dark to-transparent"/>
-                <div className="pointer-events-none absolute inset-0 z-[4] bg-modura-primary-dark/40 lg:hidden"/>
+                <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-[4] h-[100px] bg-gradient-to-t from-MVNL-primary-dark to-transparent"/>
+                <div className="pointer-events-none absolute inset-0 z-[4] bg-MVNL-primary-dark/40 lg:hidden"/>
             </div>
             <div className="relative z-20 mx-auto flex min-h-[540px] max-w-[1600px] items-center px-[64px] py-[55px] sm:min-h-[565px] sm:px-[90px] sm:py-[60px] lg:min-h-[590px] lg:px-[6%] lg:py-[65px] xl:min-h-[610px] xl:py-[70px]">
                 <div key={`hero-content-${active}`} className="w-full max-w-[860px]">
                     <div className="hero-kicker mb-5 flex items-center gap-3">
-                        <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center bg-modura-secondary text-modura-white backdrop-blur-sm">
+                        <div className="flex h-[38px] w-[38px] shrink-0 items-center justify-center bg-MVNL-secondary text-MVNL-white backdrop-blur-sm">
                             <SlideIcon className="text-[17px]"/>
                         </div>
                         <div>
-                            <span className="block text-[9px] font-bold uppercase tracking-[0.24em] text-modura-secondary-light sm:text-[10px]">
-                                Modura Design Group
+                            <span className="block text-[9px] font-bold uppercase tracking-[0.24em] text-MVNL-secondary-light sm:text-[10px]">
+                                MVNL Architectural and Structural Engineering
                             </span>
-                            <span className="mt-[3px] block text-[11px] font-semibold uppercase tracking-[0.12em] text-modura-gray-200 sm:text-[12px]">
+                            <span className="mt-[3px] block text-[11px] font-semibold uppercase tracking-[0.12em] text-MVNL-gray-200 sm:text-[12px]">
                                 {slide.kicker}
                             </span>
                         </div>
                     </div>
                     <div className="relative max-w-[860px]">
                         <div className="overflow-hidden">
-                            <h1 className="hero-title-part font-heading text-[40px] font-medium uppercase leading-[0.9] tracking-[-0.025em] text-modura-white sm:text-[50px] md:text-[56px] lg:text-[62px] xl:text-[66px]">
+                            <h1 className="hero-title-part font-heading text-[40px] font-medium uppercase leading-[0.9] tracking-[-0.025em] text-MVNL-white sm:text-[50px] md:text-[56px] lg:text-[62px] xl:text-[66px]">
                                 {slide.smallTitle}
                             </h1>
                         </div>
                         <div className="overflow-hidden pb-[6px]">
-                            <h2 className="hero-title-part font-heading text-[58px] font-bold uppercase leading-[0.82] tracking-[-0.045em] text-modura-secondary-light sm:text-[72px] md:text-[82px] lg:text-[88px] xl:text-[94px]">
+                            <h2 className="hero-title-part font-heading text-[58px] font-bold uppercase leading-[0.82] tracking-[-0.045em] text-MVNL-secondary-light sm:text-[72px] md:text-[82px] lg:text-[88px] xl:text-[94px]">
                                 {slide.focusTitle}
                             </h2>
                         </div>
                         <div className="mt-2 sm:ml-[65px] lg:ml-[95px]">
                             <div className="overflow-hidden">
-                                <h3 className="hero-title-part font-heading text-[28px] font-medium uppercase leading-none tracking-[-0.015em] text-modura-gray-300 sm:text-[34px] lg:text-[38px]">
+                                <h3 className="hero-title-part font-heading text-[28px] font-medium uppercase leading-none tracking-[-0.015em] text-MVNL-gray-300 sm:text-[34px] lg:text-[38px]">
                                     {slide.bottomTitle}
                                 </h3>
                             </div>
                             <div className="overflow-hidden">
-                                <h3 className="hero-title-part font-heading text-[42px] font-semibold uppercase leading-[0.88] tracking-[-0.03em] text-modura-white sm:text-[50px] lg:text-[56px]">
+                                <h3 className="hero-title-part font-heading text-[42px] font-semibold uppercase leading-[0.88] tracking-[-0.03em] text-MVNL-white sm:text-[50px] lg:text-[56px]">
                                     {slide.bottomFocus}
                                 </h3>
                             </div>
                         </div>
                     </div>
                     <div className="hero-description mt-5 max-w-[550px] sm:mt-6">
-                        <p className="text-[13px] leading-[1.75] text-modura-gray-300 sm:text-[14px]">
+                        <p className="text-[13px] leading-[1.75] text-MVNL-gray-300 sm:text-[14px]">
                             {slide.description}
                         </p>
                     </div>
@@ -540,16 +540,16 @@ function EdgeArrow({ direction, onClick, disabled, }: {
     return (<button type="button" onClick={onClick} disabled={disabled} aria-label={isLeft
             ? "Previous slide"
             : "Next slide"} className="group/nav relative flex h-[54px] w-[54px] items-center justify-center rounded-full disabled:pointer-events-none disabled:opacity-40 sm:h-[58px] sm:w-[58px]">
-            <span className="absolute inset-[-5px] rounded-full bg-modura-primary-dark/30 backdrop-blur-[2px] transition-all duration-500 group-hover/nav:inset-[-7px] group-hover/nav:bg-modura-primary-dark/30"/>
-            <span className="absolute inset-0 rounded-full border border-modura-secondary-light transition-all duration-700 ease-[cubic-bezier(.76,0,.24,1)] group-hover/nav:rotate-180 group-hover/nav:border-modura-secondary-light"/>
-            <span className="absolute inset-[5px] rounded-full border border-modura-secondary/60 transition-transform duration-700 ease-[cubic-bezier(.76,0,.24,1)] group-hover/nav:-rotate-[135deg]" style={{
+            <span className="absolute inset-[-5px] rounded-full bg-MVNL-primary-dark/30 backdrop-blur-[2px] transition-all duration-500 group-hover/nav:inset-[-7px] group-hover/nav:bg-MVNL-primary-dark/30"/>
+            <span className="absolute inset-0 rounded-full border border-MVNL-secondary-light transition-all duration-700 ease-[cubic-bezier(.76,0,.24,1)] group-hover/nav:rotate-180 group-hover/nav:border-MVNL-secondary-light"/>
+            <span className="absolute inset-[5px] rounded-full border border-MVNL-secondary/60 transition-transform duration-700 ease-[cubic-bezier(.76,0,.24,1)] group-hover/nav:-rotate-[135deg]" style={{
             clipPath: "polygon(0 0, 68% 0, 68% 18%, 100% 18%, 100% 82%, 68% 82%, 68% 100%, 0 100%, 0 72%, 18% 72%, 18% 28%, 0 28%)",
         }}/>
-            <span className="absolute inset-[9px] rounded-full bg-modura-primary shadow-[0_5px_20px_rgba(6,19,34,0.35)] backdrop-blur-md transition-all duration-500 group-hover/nav:scale-[1.08] group-hover/nav:bg-modura-secondary"/>
-            <span className="absolute left-1/2 top-[-2px] z-10 h-[5px] w-[5px] -translate-x-1/2 rounded-full bg-modura-gray-200 transition-all duration-700 group-hover/nav:top-[calc(100%-3px)]"/>
+            <span className="absolute inset-[9px] rounded-full bg-MVNL-primary shadow-[0_5px_20px_rgba(6,19,34,0.35)] backdrop-blur-md transition-all duration-500 group-hover/nav:scale-[1.08] group-hover/nav:bg-MVNL-secondary"/>
+            <span className="absolute left-1/2 top-[-2px] z-10 h-[5px] w-[5px] -translate-x-1/2 rounded-full bg-MVNL-gray-200 transition-all duration-700 group-hover/nav:top-[calc(100%-3px)]"/>
             <span className="relative z-20 h-[22px] w-[25px] overflow-hidden">
-                <Icon className={`absolute left-1/2 top-1/2 text-[17px] text-modura-white -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-[cubic-bezier(.76,0,.24,1)] ${isLeft ? "group-hover/nav:-translate-x-[32px] group-hover/nav:opacity-0" : "group-hover/nav:translate-x-[16px] group-hover/nav:opacity-0"}`}/>
-                <Icon className={`absolute top-1/2 -translate-y-1/2 text-[17px] text-modura-white opacity-0 transition-all duration-500 ease-[cubic-bezier(.76,0,.24,1)] ${isLeft ? "left-[35px] group-hover/nav:left-1/2 group-hover/nav:-translate-x-1/2 group-hover/nav:opacity-100" : "-left-[15px] group-hover/nav:left-1/2 group-hover/nav:-translate-x-1/2 group-hover/nav:opacity-100"}`}/>
+                <Icon className={`absolute left-1/2 top-1/2 text-[17px] text-MVNL-white -translate-x-1/2 -translate-y-1/2 transition-all duration-500 ease-[cubic-bezier(.76,0,.24,1)] ${isLeft ? "group-hover/nav:-translate-x-[32px] group-hover/nav:opacity-0" : "group-hover/nav:translate-x-[16px] group-hover/nav:opacity-0"}`}/>
+                <Icon className={`absolute top-1/2 -translate-y-1/2 text-[17px] text-MVNL-white opacity-0 transition-all duration-500 ease-[cubic-bezier(.76,0,.24,1)] ${isLeft ? "left-[35px] group-hover/nav:left-1/2 group-hover/nav:-translate-x-1/2 group-hover/nav:opacity-100" : "-left-[15px] group-hover/nav:left-1/2 group-hover/nav:-translate-x-1/2 group-hover/nav:opacity-100"}`}/>
             </span>
         </button>);
 }

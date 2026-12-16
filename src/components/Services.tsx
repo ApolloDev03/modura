@@ -26,20 +26,20 @@ export default function Services({ services }: ServicesProps) {
   if (!services || services.length === 0) return null;
 
   return (
-    <section className="w-full overflow-hidden bg-modura-off-white py-12 sm:py-14 lg:py-16">
+    <section className="w-full overflow-hidden bg-MVNL-off-white py-12 sm:py-14 lg:py-16">
       <div className="mx-auto w-full max-w-full px-4 md:px-6 lg:grid-cols-2 lg:gap-12 lg:px-10 xl:gap-16 2xl:px-16">
         {/* HEADING + BUTTON */}
         <div className="mb-8 flex flex-col items-start gap-6 sm:mb-10 lg:mb-12 lg:flex-row lg:items-end lg:justify-between">
           {/* HEADING */}
           <div className="min-w-0 w-full lg:w-auto">
-            <div className="flex items-center gap-2.5 font-body text-[10px] font-semibold uppercase tracking-[2px] text-modura-secondary sm:gap-3 sm:text-xs sm:tracking-[4px] lg:tracking-[5px]">
-              <DraftingCompass size={20} strokeWidth={1.5} className="shrink-0 text-modura-secondary" />
+            <div className="flex items-center gap-2.5 font-body text-[10px] font-semibold uppercase tracking-[2px] text-MVNL-secondary sm:gap-3 sm:text-xs sm:tracking-[4px] lg:tracking-[5px]">
+              <DraftingCompass size={20} strokeWidth={1.5} className="shrink-0 text-MVNL-secondary" />
               <span>Our Expertise</span>
             </div>
 
-            <h2 className="mt-4 font-heading text-[36px] font-semibold leading-[1.05] text-modura-primary min-[400px]:text-[42px] sm:text-5xl lg:text-6xl">
+            <h2 className="mt-4 font-heading text-[36px] font-semibold leading-[1.05] text-MVNL-primary min-[400px]:text-[42px] sm:text-5xl lg:text-6xl">
               <span>Our</span>
-              <span className="ml-2 text-modura-secondary">Services</span>
+              <span className="ml-2 text-MVNL-secondary">Services</span>
             </h2>
           </div>
 
@@ -86,14 +86,14 @@ export default function Services({ services }: ServicesProps) {
                   />
 
                   {/* OVERLAY */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-modura-primary/90 via-modura-primary/20 to-transparent transition duration-700 group-hover:from-modura-primary" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-MVNL-primary/90 via-MVNL-primary/20 to-transparent transition duration-700 group-hover:from-MVNL-primary" />
 
                   {/* CONTENT */}
                   <div className="absolute bottom-0 left-0 right-0 p-5 transition-all duration-700 group-hover:-translate-y-2 sm:p-6 lg:p-7">
                     <h3 className="break-words font-heading text-[20px] font-semibold leading-[1.15] text-white sm:text-[22px] lg:text-2xl">
                       {item.title}
                     </h3>
-                    <div className="mt-3 h-[2px] w-10 bg-modura-secondary transition-all duration-500 group-hover:w-20" />
+                    <div className="mt-3 h-[2px] w-10 bg-MVNL-secondary transition-all duration-500 group-hover:w-20" />
                   </div>
                 </div>
               </Link>

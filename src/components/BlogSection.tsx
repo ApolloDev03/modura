@@ -72,7 +72,7 @@ const getShortDescription = (html: string, limit = 80) => {
       className="
         relative
         overflow-hidden
-        bg-modura-off-white
+        bg-MVNL-off-white
        py-10
         lg:py-16
       "
@@ -111,14 +111,14 @@ const getShortDescription = (html: string, limit = 80) => {
               font-bold
               uppercase
               tracking-[5px]
-              text-modura-secondary
+              text-MVNL-secondary
             "
           >
             <DraftingCompass
               size={20}
               strokeWidth={1.5}
               className="
-                text-modura-secondary
+                text-MVNL-secondary
               "
             />
 
@@ -134,7 +134,7 @@ const getShortDescription = (html: string, limit = 80) => {
            text-lg
 lg:text-5xl
               font-semibold
-              text-modura-primary
+              text-MVNL-primary
             
             "
           >
@@ -143,7 +143,7 @@ lg:text-5xl
             <span
               className="
                 ml-2
-                text-modura-secondary
+                text-MVNL-secondary
               "
             >
               Insights
@@ -190,7 +190,7 @@ lg:text-5xl
                     blog-image-shape
                     group
                     relative
-                    h-[230px]
+                    h-[180px]
                     overflow-hidden
                   "
                 >
@@ -203,7 +203,7 @@ lg:text-5xl
                     fill
                     sizes="400px"
                     className="
-                      object-cover
+                      object-contain
                       transition-transform
                       duration-700
                       group-hover:scale-110
@@ -228,7 +228,7 @@ lg:text-5xl
                       text-lg
                       font-bold
                       tracking-wide
-                      text-modura-black
+                      text-MVNL-black
                     "
                   >
                     {new Date(
@@ -251,7 +251,7 @@ lg:text-5xl
                       text-[20px]
                       font-semibold
                       leading-tight
-                      text-modura-secondary
+                      text-MVNL-secondary
                     "
                   >
                     {blog.title}
@@ -264,7 +264,7 @@ lg:text-5xl
                       font-body
                       text-sm
                       leading-7
-                      text-modura-black
+                      text-MVNL-black
                     "
                   >
                    {getShortDescription(blog.description, 80)}
@@ -284,12 +284,12 @@ lg:text-5xl
                       justify-between
                       overflow-hidden
                       border-2
-                      border-modura-secondary
-                      bg-modura-white
+                      border-MVNL-secondary
+                      bg-MVNL-white
                       px-7
                       font-body
                       font-semibold
-                      text-modura-primary
+                      text-MVNL-primary
                       clip-read-btn
                       transition-all
                       duration-500
@@ -302,7 +302,7 @@ lg:text-5xl
                         absolute
                         inset-0
                         translate-y-full
-                        bg-modura-secondary
+                        bg-MVNL-secondary
                         transition-transform
                         duration-500
                         ease-out
@@ -335,14 +335,14 @@ lg:text-5xl
                         w-12
                         items-center
                         justify-center
-                        bg-modura-secondary
-                        text-modura-primary
+                        bg-MVNL-secondary
+                        text-MVNL-primary
                         clip-arrow-box
                         transition-all
                         duration-500
                         group-hover:translate-x-1
                         group-hover:rotate-12
-                        group-hover:bg-modura-primary
+                        group-hover:bg-MVNL-primary
                         group-hover:text-white
                       "
                     >

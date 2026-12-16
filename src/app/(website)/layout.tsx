@@ -24,9 +24,62 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
-  title: "Modura Design Group",
+  metadataBase: new URL("https://mvnlengineering.in"),
+
+  title: {
+    default: "MVNL Architectural and Structural Engineering",
+    template: "%s | MVNL Architectural and Structural Engineering",
+  },
+
   description:
     "Architecture, Engineering, BIM, Structural Design and Outsourcing Services.",
+
+  keywords: [
+    "Architecture",
+    "Engineering",
+    "BIM",
+    "Structural Design",
+    "Architectural Drafting",
+    "3D Modeling",
+    "Engineering Services",
+    "Outsourcing Services",
+  ],
+
+  icons: {
+    icon: "/og-logo.png",
+    shortcut: "/og-logo.png",
+    apple: "/og-logo.png",
+  },
+
+  openGraph: {
+    type: "website",
+    url: "https://mvnlengineering.in",
+    siteName: "MVNL Architectural and Structural Engineering",
+    title: "MVNL Architectural and Structural Engineering",
+    description:
+      "Architecture, Engineering, BIM, Structural Design and Outsourcing Services.",
+    images: [
+      {
+        url: "/og-logo.png",
+        width: 1200,
+        height: 630,
+        alt: "MVNL Architectural and Structural Engineering",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "MVNL Architectural and Structural Engineering",
+    description:
+      "Architecture, Engineering, BIM, Structural Design and Outsourcing Services.",
+    images: ["/og-logo.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function WebsiteLayout({
